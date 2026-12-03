@@ -36,25 +36,35 @@ The third floor.
 
 An armored hatch split the floor, guarded by two TPV soldiers with wind-up crossbows and a biometric lock that no longer worked. The door had been pried open by hand, using whatever tools the men could scavenge.
 
-"The SDD sections," he said. "Comms, command, and what's left of our supply. We never got the power back down here, so we forced this door open manually with everything we could find. The backup cells aren't enough to run up the communication systems."
+"The SDD sections," he said. "Comms, command, and what's left of our supply. We never got the power back down here, so we forced this door open manually with everything we could find. The backup cells aren't enough to run the communication systems."
 
 Beyond the hatch, barely audible through the plating, a faint hum pulsed—then died, then pulsed again. The comms equipment was alive, but barely. Not enough to respond. Not enough to connect.
 
-Iris spoke in Kael's mind. "The hatch's authentication subsystem is offline. The terminal beyond it retains a partial power state — one communication line, weak, and unresponsive to manual input."
+Iris spoke in Kael's mind.
 
-Ariga spoke, his eyes on the dead hatch. "The soldiers have been attempting a connection to the Regional Command in Kyoto for weeks now, using every way they could think of. But—" He shook his head.
+"The hatch's authentication subsystem is offline. The terminal beyond it retains a partial power state—one communication line, weak, and unresponsive to manual input."
+
+Ariga spoke, his eyes on the dead hatch.
+
+"The soldiers have been attempting a connection to the Regional Command in Kyoto for weeks now, using every way they could think of. But—"
+
+He shook his head.
 
 "They are broadcasting across every standard band and receiving nothing," Iris finished in Kael's mind. "Their signal never leaves the shelter."
 
 Kael said nothing.
 
-"I can do it differently." Her voice was quieter now. "The terminal's communication line carries the shelter's registered signal data and its encryption keys. I can intercept that data as it cycles, and transmit through my own system — using the shelter's identity, but carried on my own connection. Kyoto will receive it as a legitimate shelter status report. The soldiers will never know it wasn't routed through their own dead equipment."
+"I can do it differently." Her voice was quieter now. "The terminal's communication line carries the shelter's registered signal data and its encryption keys. I can intercept that data as it cycles and transmit through my own system, using the shelter's identity but carrying the message over my own connection. Kyoto will receive it as a legitimate shelter status report. The soldiers will never know it wasn't routed through their own equipment."
+
+She paused.
+
+"This will be a covert transmission. No changes to the terminal's records, no visible activity on the shelter's communication system."
 
 She waited.
 
 "I will need your approval. This is not an authorized use of my systems."
 
-Kael looked at the sleeping, dying floors above them.
+Kael stayed silent for a moment. He looked up at the floors above them filled with people sufferring and dying.
 
 "Do it," he said quietly.
 
@@ -64,11 +74,13 @@ He could feel her work—not through the terminal's circuits, but around them. P
 
 A single transmission, brief and clean, left the shelter minutes later.
 
-Kael turned to Ariga. "How long can we hold on?"
+Kael turned to Ariga.
+
+"How long can we hold on?"
 
 "With our remaining resources? Not even a single day," Ariga replied. "The number of injured and ill keeps climbing, and we have nothing left to treat them. We're running out of everything."
 
-Before Kael can respond, a soldier rushed toward them.
+Before Kael could respond, a soldier rushed toward them.
 
 "Captain! Movement detected along the perimeter!"
 
@@ -76,202 +88,190 @@ Outside, the mutated animals started attacking again.
 
 ---
 
-Mutated raccoon dogs, wild boars, hares, weasels, badgers, martens, red squirrels, crows, serows. A tide of twisted fur and muscle surged out of the dying afternoon light against the two rings of High Mobility Vehicles Ariga's men had raised.
+Mutated raccoon dogs, wild boars, hares, weasels, badgers, martens, red squirrels, crows, and serows. A tide of twisted fur and muscle surged out of the dying afternoon light, crashing toward the two defensive rings of High Mobility Vehicles.
 
-Dusk bled into night, and the siege settled into a brutal rhythm.
+The SDD defenders had positioned the twelve-ton HMVs before Kael arrived. Two overlapping rings formed a defensive funnel around the shelter's outer approach, forcing the animals into exposed corridors where the defenders could concentrate their fire. Ariga's men had used every surviving vehicle they could move, turning the armored hulls into a makeshift fortress.
 
-The two rings of HMVs had been Ariga's work—twelve-ton vehicles angled into overlapping choke points, with firing gaps cut between bumpers and hulls. The SDD defenders cycled in shifts behind the steel walls, firing wind-up crossbows and air rifles in tight volleys, rationing every bolt and pellet. Kael didn't cycle. He stayed at the barricade line, and for the first hour the soldiers watched him like a stray wolf that might turn on them at any second.
+Kael studied the arrangement for only a moment.
 
-But a month on Mount Myōken had beaten the recklessness out of him.
+Hares and weasels scrambled over the HMV hoods, only to be met with crossbow bolts and air-rifle volleys. Mutated crows swooped toward the firing positions, but the soldiers kept their weapons raised and drove them back.
 
-He didn't charge blindly into the swarm. He read the formation Ariga's men had built and moved through it.
+Kael didn't remain behind the barricade. His eyes tracked the larger shapes moving through the swarm.
 
-"Iris," he said under his breath. "Call them out."
+He ignored the smaller creatures. The soldiers could handle those.
 
-"Mutated hares and weasels—low threat. Leave them to the line," Iris replied in his mind. "Mutated serow, front right—high mass, horn-thrust threat. Mutated wild boar, center—priority. Mutated black-furred mountain dog pack, left gap—fast, coordinated."
+His attention stayed on anything capable of breaking through the barricade.
 
-Kael moved the moment she identified them.
+"Black bear, rear left," Iris warned directly inside his head.
 
-He let the hares and weasels scramble over the HMV hoods, leaving them for the SDD crossbows and air rifles to pick apart. When the serow charged the right gap, Kael rushed past the barricade and met it head-on, driving his spear low to deflect its horns into the armored bumper before punching the point through its throat. When a wild boar barreled toward the center, he was already there, using the angle of the HMVs Ariga's soldiers had set to trap its momentum and finish it with a clean thrust.
+The bear appeared a moment later.
 
-Cherry moved with him like a white ghost. When Iris marked a fast target slipping through a gap, Cherry was already lunging from beneath the undercarriage, tearing into it before it could reach the firing line.
+Its massive body shoved through the smaller animals, sending two raccoon dogs tumbling aside. Its claws tore through the dirt as it charged the nearest firing position.
 
-By the time the floodlights carved harsh white pools across the clearing, the SDD line had quietly changed. The soldiers held their positions and kept the weaker mutants off the barricades, while Kael and Cherry threw themselves at the larger, more dangerous beasts that could break the formation. A rifleman on his left began calling out targets over his shoulder; two crossbowmen shifted their stance to cover his blind side whenever he pulled his spear free. Without a word spoken, the line learned how to fight around him.
+Kael abandoned his position and sprinted toward it.
 
----
+Cherry moved with him like a white ghost.
+
+Under the floodlights, the SDD line settled into a new rhythm. The soldiers concentrated on the weaker mutants, while Kael and Cherry intercepted the larger threats before they could reach the vehicles.
+
+But the first wave kept coming.
+
+By the middle of the attack, the defenders had exhausted nearly all their mechanical weapons. Air-rifle ammunition ran out first. The remaining bolts were rationed, and several weapons had jammed or broken after hours of use. The soldiers could no longer rely on the equipment that had given them an advantage at the start.
+
+They resorted to whatever they could find.
+
+Metal pipes, utility knives, broken vehicle components, and lengths of scavenged steel became their weapons. A soldier swung a pipe at a raccoon dog climbing over an HMV. Another finished a wounded hare with a knife, while two men used metal plating as a shield against a pack of weasels.
+
+Without enough ammunition, the defenders had to let the smaller creatures approach before engaging them. Every breach forced someone away from the safety of the vehicles, exposing them to bites and claws. Kael and Cherry intercepted the larger mutants, but they couldn't be everywhere. He had to choose which threat posed the greatest danger and trust Ariga's men to hold the rest.
+
+By the time the first wave finally began to thin, several defenders were bleeding. Others had injuries to their arms and legs, and almost everyone was struggling to remain on their feet.
 
 The first lull came at 22:00.
 
-The last of the immediate wave collapsed at the edge of the barricade, leaving only the crackle of emergency flares and the distant rustle of movement in the dark tree line. Kael crouched beside the inner bumper and dragged over a mutated wild boar he had dropped minutes earlier—a clean spear through the neck. One of Ariga's soldiers hesitated, then silently passed him a heavy utility knife.
+The last of the immediate wave collapsed at the edge of the barricade. For a few moments, the clearing held only the crackle of emergency flares and the distant rustling of movement in the dark tree line.
 
-Kael worked fast.
+Soldiers sank against the HMV wheels, checked their wounds, or helped injured comrades. Bent pipes, bloodied knives, broken crossbows, and empty air rifles lay scattered around them.
 
-He skinned a haunch away from the carcass, cutting through fur, muscle, and bone with quick, practiced motions. Blood pooled across the gravel and seeped into the dirt. More carcasses lay scattered beyond the barricades, split open by bolts, harpoons, and Kael's spear. The clearing reeked of iron, sweat, and raw meat.
+Ariga moved along the line, checking his men. The first wave had been stopped, but too many soldiers were injured to defend the perimeter at full strength.
 
-Kael scraped a shallow pit in the dead soil, fed it kindling torn from a shattered vehicle's housing, and balanced the meat over a low, smoldering flame.
+Kael crouched beside the inner bumper and dragged over a mutated wild boar he had brought down minutes earlier with a clean spear thrust through its neck. One of Ariga's soldiers hesitated before silently handing him a heavy utility knife.
 
-The smell of roasting fat drifted down the barricade.
+Kael scraped a shallow pit into the dead soil, fed it with kindling torn from a shattered vehicle's housing, and balanced the meat over a low, smoldering flame.
 
-Several soldiers stepped back, faces twisting in revulsion. For ordinary citizens, real meat was a relic—a luxury reserved for the upper castes of the Citadel. Everyone on this line had spent their lives chewing gray synthetic ration bars.
+The smell of roasting meat drifted down the barricade.
 
-"You're actually eating that?" a young trooper asked quietly, his rifle hanging loose at his side.
+The reaction was immediate.
 
-Kael didn't look up from the fire. "It's meat. Why wouldn't I?"
+The soldiers nearby recoiled. One turned his face away and covered his nose. Another stepped backward, nearly bumping into the vehicle behind him. A third muttered something before moving farther down the line.
 
-The soldier swallowed hard. "We haven't eaten anything like that since the outbreak. The briefings say the mutated tissue is toxic—cellular rot. You'll turn, or your organs will fail."
+Even the defenders eating nutrient bars looked at Kael with visible discomfort. They hadn't believed his claims that mutated meat made him stronger. And even if they had, none intended to eat it. They had energy bars and synthetic food—the only kind most of them had known.
 
-"Hasn't killed me yet," Kael said, turning the haunch with the tip of his knife.
+Kael ate quickly, burning his fingers as he tore strips of meat from the bone.
 
-Further down the line, an older soldier stared at the sizzling fat, his jaw clenched tight—a strange, hollow mix of disgust and raw hunger warring across his face. Nobody reached for it. Even starving, the conditioning ran too deep.
+The dead animals were obstructing several firing lanes. Leaving so many carcasses directly against the barricades was becoming dangerous, so the soldiers began shifting them away from the approach.
 
-Kael ate fast, burning his fingers, tearing strips from the bone. When he finished, he checked his makeshift spear. The wooden shaft was spider-webbed with deep fractures from hours of absorbing impacts. He broke it cleanly over his knee, pried a length of hollow steel tubing from the wreckage of a sheared-off roll cage, and lashed the spearhead tight with stripped wiring.
+But the cleanup created its own problems.
 
-Cherry crouched beside him, muzzle stained dark. Kael tossed her a strip of meat. She caught it and tore into it without hesitation.
+Dragging the bodies across the gravel left streaks of blood. Turning the carcasses exposed torn wounds and released more fluids.
 
-Then the wind shifted.
+Iris spoke in Kael's mind.
 
-It carried the smell of blood and cooked meat out past the barricades, past the burning debris, into the dark forest surrounding the town.
+"Multiple new signatures approaching. Their movement is converging on the clearing. The fresh blood and disturbed carcasses appear to be increasing their interest."
 
-Ariga stiffened. "Do you smell that?"
+Kael looked toward the forest.
 
-Kael did.
+"More than the previous wave."
 
-So did the animals.
+A low growl rolled through the trees. Then came the unmistakable sound of heavy bodies pushing through the undergrowth.
 
-A howl answered from the tree line. Then another. Then dozens.
+"Stop moving the carcasses!" Ariga shouted.
 
-The rustling beyond the clearing turned into movement—fast, heavy, spreading in every direction. Shapes appeared between the trees. More eyes reflected the floodlights. The commotion of the battle, the scent of open carcasses, and the smoke from Kael's fire had drawn everything nearby.
+But it was already too late.
+
+The first shapes emerged between the trees.
 
 The lull shattered.
 
 "Back to positions!" Ariga barked.
 
----
+The second wave hit shortly before midnight.
 
-The second wave hit harder than the first.
+It was larger and more intense than the first. Mutated raccoon dogs, boars, and crows came in together, but they were no longer alone. Larger shapes pushed through them—black bears, packs of mountain dogs, and horned serows charging with enough force to scatter the smaller animals.
 
-Mutated raccoon dogs, boars, and crows came in together, but they were no longer alone. Larger shapes pushed through them—mutated black bears, packs of mountain dogs, and horned serows charging with blind force. The animals were not organized, but the noise, blood, and movement dragged more of them into the clearing by the minute.
+The defenders stared at the approaching mass. They had barely recovered from the first attack. Their weapons were exhausted, and most were too injured or tired to fight properly.
 
-Kael met the first boar head-on, his new steel-shafted spear punching through its shoulder. He ripped it free and pivoted into a raccoon dog's leap, slamming the shaft across its jaw before driving the point into its throat.
+"Positions!" Ariga shouted.
+
+The soldiers struggled back toward the barricades, retrieving their pipes, knives, and broken lengths of steel. One man stumbled and had to be hauled upright.
+
+Kael stepped forward with Cherry beside him.
+
+He met the first boar head-on, driving the spear into its shoulder. He wrenched the weapon free and pivoted into a raccoon dog's leap, striking it across the jaw before finishing it with a thrust.
+
+"Iris?"
+
+"Multiple high-threat signatures approaching the center. Two boars, three mountain dogs, and one serow. Additional groups are converging on both flanks."
+
+Kael turned toward the larger shapes.
 
 Cherry vanished into the dark.
 
-A shriek cut through the chaos as she dragged a crow from the air and tore it apart before it could claw at a soldier's face.
+A shriek cut through the chaos as she dragged a crow from the air before it could claw at a soldier's face.
 
-The SDD line fired in disciplined bursts. Crossbow bolts thudded into flesh. Air rifles cracked. Harpoons pinned the larger beasts long enough for Kael to finish them.
+The defenders fought desperately, swinging pipes and stabbing with knives at anything reaching the vehicles, but their movements lacked their earlier strength and coordination.
 
-But for every creature that fell, more came out of the forest.
+A soldier swung at an approaching mountain dog, missed, and stumbled backward. Another defender drove a broken steel rod into the creature's side before it could reach him. Both men fell.
 
-Midnight passed.
+"Hold the gaps!" Ariga shouted. "Don't let them through!"
 
-The battle did not slow.
+The formation began to collapse.
 
-It grew.
+The animals came from every direction, drawn toward the blood-soaked clearing. Even Kael and Cherry struggled to keep them from the barricade.
 
-The floodlights flickered as the generators weakened. Vehicle headlights cut narrow, shaking beams through smoke and dust. The barricade line became a churn of blood, mud, broken bolts, and dead animals. Kael's arms burned. His breathing grew heavier. Every thrust of the spear sent pain up his wrists and shoulders.
+"Two large signatures approaching from the western slope," Iris warned.
 
-Cherry's movements lost their sharpness. Her white coat was soaked dark with blood and dirt. She still fought, still killed, but after each lunge she paused for a fraction longer, chest heaving.
+Kael turned and charged toward them. He intercepted the first mountain dog before it reached the vehicles, driving his spear into its chest. The impact sent him stumbling backward. A second creature lunged from the side, but Cherry struck it before it could reach him.
 
-Kael drove his spear into another boar and felt the steel shaft bend slightly under the impact. He kicked the corpse aside and barely caught a badger before its claws reached his leg.
+"Thanks," Kael muttered.
 
-"They just keep coming!" one soldier shouted.
+Cherry answered with a short, breathless growl.
 
-Ariga fired a bolt into a charging raccoon dog and turned toward the line. "Hold the gaps! Don't break formation!"
+Neither had the energy for more.
 
-But the formation was fraying.
+Ariga looked along the line. His men were running out of strength and room to retreat. A wounded soldier dropped his pipe. Another sank to his knees.
 
-The animals were no longer arriving in scattered groups. The commotion had pulled them from every direction. The clearing around the shelter was becoming a feeding ground, and Kael and the SDD were trapped at its center.
+"We can't hold this!" someone shouted.
 
-By early morning, exhaustion had settled into Kael's bones.
+Kael knew it was true. The second wave was too large, and the defenders were too exhausted to stop it.
 
-A mutated mountain dog slipped past the HMV gap and lunged at him. Kael twisted, but not fast enough. Its claws raked across his side, tearing cloth and skin. He drove his knee into its ribs and impaled it through the neck, but another beast was already on him.
+Then a low, rising howl rolled across the night sky.
 
-Cherry slammed into it, knocking it away, but a crow struck her from above and sent her rolling across the gravel.
+Turbines.
 
-"Cherry!"
+The sound drowned out the snarls and clash of metal. Lights appeared above the treeline.
 
-Kael lunged, speared the crow mid-hop, and pulled Cherry behind the bumper. She snarled, shaken but alive, blood matting the fur around her shoulder.
+Iris spoke immediately.
 
-Kael's vision blurred at the edges. His hands were slick with blood—his own and the animals'. The spear felt heavier with every movement.
+"Multiple aerial signatures approaching. Identification confirmed. SDD transponders."
 
-Ariga dropped beside him, breathing hard. "We can't hold this pace."
+Ariga looked up.
 
-Kael looked past the barricade.
+"Reinforcements..."
 
-More shapes were coming.
+Twenty Omni-Transit Leviathan cruisers swept over the treeline in formation. Behind them descended five TPV Juggernaut Strike-Cruisers, massive slabs of overlapping armor settling above the battlefield.
 
-Not dozens.
+The defenders stared upward, too exhausted to react.
 
-Hundreds of sounds in the dark—scratching, howling, trampling, wings beating against branches. The scent of blood had turned the entire foothill into a hunting ground.
+The Juggernauts opened fire.
 
-Kael tightened his grip on the spear.
+Twin-plasma cannons flashed, striking the densest clusters of mutated animals beyond the barricade. The blasts tore through the swarm, scattering the beasts and breaking the second wave's advance.
 
-Even exhausted, he stepped forward.
+The Leviathan hatches opened. SDD soldiers in exoskeleton combat suits deployed with pulse rifles raised, cutting down the remaining animals in controlled bursts.
 
-Cherry rose beside him, limping, teeth bared.
+Autonomous quadruped platforms leapt from the Juggernauts' rear ramps and surged into the clearing, engaging the larger beasts.
 
-Then the horizon changed.
+The relief force dismantled what Kael, Cherry, and Ariga's exhausted soldiers had struggled to contain. The remaining animals broke. Some fled; others were cut down before they could escape.
 
----
+Within thirty minutes of the reinforcements' arrival, the gunfire stopped.
 
-A low, rising howl rolled across the morning sky—not an animal, but turbines.
+By 00:30 on October 16, the second wave had been completely cleared. Smoke drifted over the broken ground, and the clearing fell silent except for the hum of cooling repulsors.
 
-Mag-lev repulsors.
+Kael stood beside the barricade, his spear planted in the dirt, barely keeping himself upright. Cherry leaned against his leg, breathing hard.
 
-The sound grew louder, deeper, until it drowned out the chaos below. Shapes descended through the pale haze above the treeline, moving fast and in formation.
+The lead Juggernaut lowered its ramp. A Sub-Prime in full field plate stepped out, scanning the ruined clearing.
 
-The Leviathans came first.
-
-Twenty Omni-Transit "Leviathan" cruisers swept over the rooftops, their armored hulls scarred black with boarding-action paint. They moved in a tight echelon, electrified plating humming, hatches open, soldiers silhouetted in every doorway.
-
-Behind them came the Juggernauts.
-
-Five TPV "Juggernaut" Strike-Cruisers dropped through the sky like hovering fortresses. Massive slabs of dark overlapping armor caught the morning light. Their roof-mounted twin-plasma cannons rotated toward the battlefield, and the localized gravity fields beneath their hulls crushed rubble as they settled into position.
-
-The defenders stared up, too exhausted to speak.
-
-"Those are... ours," Ariga breathed.
-
-The Juggernauts fired first.
-
-Twin-plasma cannons flashed, sending blinding arcs of energy into the densest clusters of mutated animals beyond the barricades. The blasts tore through the swarm, vaporizing beasts and scattering the ground beneath them. The shockwaves rolled across the clearing, knocking smaller creatures off their feet.
-
-Before the echoes faded, the Leviathan hatches opened.
-
-TPV soldiers poured out in full exoskeleton combat suits, boots hitting the ground in heavy, synchronized thuds. They fanned out with practiced precision, Halberd-Pattern Pulse Rifles raised. Blue-white pulse discharges cut through the remaining animals with controlled bursts, each shot placed through heads, chests, and joints.
-
-From the rear ramps of the Juggernauts, autonomous quadruped weapon platforms leapt down.
-
-The machines landed hard, metal limbs absorbing the impact, then surged forward into the battlefield. Mounted pulse armament fired in sharp, measured bursts as the platforms tore through the larger beasts, forcing the swarm back from the shelter perimeter.
-
-The battlefield changed in minutes.
-
-What Kael, Cherry, and Ariga's exhausted soldiers had held for hours, the relief force dismantled with overwhelming firepower.
-
-The remaining mutated animals broke.
-
-Some fled into the forest. Others were cut down before they could escape. The quadruped platforms chased the largest survivors beyond the clearing while TPV squads swept the perimeter with pulse rifles.
-
-By 12:30 on October 16, the gunfire stopped.
-
-Smoke drifted over the broken ground. Burned carcasses and shattered trees marked where the Juggernauts had fired. The clearing, once filled with howls and snarls, fell silent except for the low hum of cooling repulsors.
-
-Kael stood at the barricade, spear planted in the ground, barely keeping himself upright.
-
-Cherry leaned against his leg, breathing hard.
-
-The lead Juggernaut lowered its ramp, and a Sub-Prime in full field plate stepped out, scanning the carnage of the killing ground.
-
-"Captain-Prime Ariga," he called across the clearing. "Kyoto received your shelter's status report. Consider this your relief."
+"Captain-Prime Ariga!" he called. "Kyoto received your shelter's status report. Consider this your relief."
 
 Ariga looked at Kael.
 
-Kael said nothing. Ariga said nothing. Neither man acknowledged the transmission that had never been a shelter report at all.
+Kael said nothing.
 
-The Sub-Prime continued, louder now, addressing the war-torn line:
+Neither man acknowledged the transmission that had never been a shelter report at all.
+
+The Sub-Prime turned toward the battered defenders.
 
 "All displaced civilians will be evacuated to the Citadel immediately. We're securing this shelter and rolling it back into active service."
 
-He paused, and looked at the young man with the spear standing at the center of the barricades.
+Then his eyes settled on Kael, the young man still standing at the center of the barricade with a bloodstained spear in his hand.
 
 "Stand down, civilian. Your work here is done."
