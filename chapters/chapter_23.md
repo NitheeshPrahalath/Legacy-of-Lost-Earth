@@ -218,7 +218,7 @@ Cherry answered with a short, breathless growl.
 
 Neither had the energy for more.
 
-Ariga looked along the line. His men were running out of strength and room to retreat. A wounded soldier dropped his pipe. Another sank to his knees.
+Ariga looked along the line. His men were running out of strength and room to retreat. 
 
 "We can't hold this!" someone shouted.
 
@@ -226,19 +226,21 @@ Kael knew it was true. The second wave was too large, and the defenders were too
 
 Then a low, rising howl rolled across the night sky.
 
-Turbines.
-
 The sound drowned out the snarls and clash of metal. Lights appeared above the treeline.
 
 Iris spoke immediately.
 
-"Multiple aerial signatures approaching. Identification confirmed. SDD transponders."
+"Multiple aerial signatures approaching."
+
+Everyone looked up towards the howling sound.
+
+Iris sounded in Kael's mind. "They are the SDD units..."
 
 Ariga looked up.
 
 "Reinforcements..."
 
-Twenty Omni-Transit Leviathan cruisers swept over the treeline in formation. Behind them descended five TPV Juggernaut Strike-Cruisers, massive slabs of overlapping armor settling above the battlefield.
+Five TPV Juggernaut Strike-Cruisers swept over the treeline in the vanguard, their massive slabs of overlapping armor descending toward the battlefield. Behind them followed twenty Omni-Transit Leviathan cruisers, maintaining a tight formation as they approached the clearing.
 
 The defenders stared upward, too exhausted to react.
 
