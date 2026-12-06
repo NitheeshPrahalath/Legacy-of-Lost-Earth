@@ -499,12 +499,12 @@ of someone who had survived countless life-and-death battles. Faded
 scars, old cuts, and skin darkened by weeks beneath the forest sun only
 reinforced the impression.
 
-At first glance, few would mistake him for a first-year university
+At first glance, few would mistake him for a university
 student anymore.
 
 He looked more like a seasoned soldier who had spent years surviving on
 the battlefield than someone who had entered the apocalypse barely over
-a month ago.
+two months ago.
 
 He had fought countless mutated creatures.
 

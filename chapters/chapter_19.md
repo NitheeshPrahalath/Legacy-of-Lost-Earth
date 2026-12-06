@@ -1,6 +1,6 @@
 # Chapter 19
 
-**Mount Myōken, Hyōgo \| September 15, 2120 \| 10:30**
+**Mount Myōken, Hyōgo \| September 15, 2120 \| 12:30**
 
 After Kael regained his hearing and was finally able to move without
 much difficulty, he asked Iris to perform a complete scan of both him
@@ -15,7 +15,7 @@ that had happened beneath the Giant Tree.
 
 **Location:** Mount Myōken, Hyōgo
 
-**Date:** September 15, 2120 \| **Time:** 10:30
+**Date:** September 15, 2120 \| **Time:** 12:30
 
   -----------------------------------------------------------------------
   **Core Attribute**             **Value**
@@ -84,7 +84,7 @@ Moments later another report appeared.
 
 **Location:** Mount Myōken, Hyōgo
 
-**Date:** September 15, 2120 \| **Time:** 10:30
+**Date:** September 15, 2120 \| **Time:** 12:30
 
   -----------------------------------------------------------------------
   **Core Attribute**               **Value**

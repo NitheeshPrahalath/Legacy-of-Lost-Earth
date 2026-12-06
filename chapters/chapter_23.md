@@ -64,7 +64,7 @@ She waited.
 
 "I will need your approval. This is not an authorized use of my systems."
 
-Kael stayed silent for a moment. He looked up at the floors above them filled with people sufferring and dying.
+Kael stayed silent for a moment. He looked up at the floors above them filled with people suffering and dying.
 
 "Do it," he said quietly.
 
@@ -113,6 +113,36 @@ Kael abandoned his position and sprinted toward it.
 Cherry moved with him like a white ghost.
 
 Under the floodlights, the SDD line settled into a new rhythm. The soldiers concentrated on the weaker mutants, while Kael and Cherry intercepted the larger threats before they could reach the vehicles.
+
+Then the tree line split again.
+
+A sika deer stepped into the floodlights.
+
+It stood nearly three meters at the shoulder, its coat matted with old blood. Its antlers had grown into long, blade-like tines, each edge catching the light like polished iron. The mutation had twisted its muzzle into something too wide, too predatory.
+
+"High-threat signature," Iris said. "Blade antlers. Do not let it reach the barricade."
+
+The deer moved.
+
+It crossed the clearing in a blur, antlers lowered, and drove straight through the smaller animals. Two raccoon dogs were thrown aside. A soldier raised a metal pipe; the deer's antler sheared through it and opened his forearm before he could scream.
+
+Kael was already running.
+
+He met it beside the inner HMV, spear braced against the hull. The deer slammed into him, driving the breath from his lungs. One blade-tine raked across his right shoulder, tearing through cloth and skin, and hot blood spilled down his arm.
+
+He twisted with the blow, kept his feet, and jammed the spear butt into the gravel to stop his slide.
+
+The deer wheeled, hooves skidding, and came back around.
+
+Kael dropped low. He let the antlers pass over his head, thrust upward, and drove the spear beneath its chin. The blade punched through the soft underside of the jaw and into the skull. The deer convulsed, legs kicking, and collapsed against the HMV with a heavy crash.
+
+Kael stood over it, shoulder burning, breathing hard.
+
+"High-threat signature eliminated," Iris said. "Your shoulder needs treatment."
+
+"Later," he said.
+
+Cherry appeared beside him, fur streaked with blood, and pressed against his leg for a heartbeat before darting back toward the line.
 
 But the first wave kept coming.
 
@@ -248,7 +278,7 @@ The Juggernauts opened fire.
 
 Twin-plasma cannons flashed, striking the densest clusters of mutated animals beyond the barricade. The blasts tore through the swarm, scattering the beasts and breaking the second wave's advance.
 
-The Leviathan hatches opened. SDD soldiers in exoskeleton combat suits deployed with pulse rifles raised, cutting down the remaining animals in controlled bursts.
+The Leviathan hatches opened. Ninety-four SDD combat troops in exoskeleton suits deployed with pulse rifles raised, cutting down the remaining animals in controlled bursts. Behind them came forty SDD general personnel—medics, engineers, and logistics staff—hauling crates of medical supplies and replacement power cells.
 
 Autonomous quadruped platforms leapt from the Juggernauts' rear ramps and surged into the clearing, engaging the larger beasts.
 

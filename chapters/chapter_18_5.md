@@ -61,7 +61,7 @@ than appointment.
 
 Three of those forty-seven bases now meant something to Kael:
 
--   **Izumo Coastal Base** --- Former station of **Nakamura**, serving
+-   **Izumo Coastal Base** --- Current station of **Nakamura**, serving
     under the **Hydro-Resource Armada**.
 
 -   **Tenri Security Base (Nara)** --- **Verdant Guard** installation.
@@ -132,9 +132,9 @@ now.
 
 ## IV. Transit Systems
 
-Ground vehicles no longer used wheels.
+Modern ground vehicles no longer used wheels.
 
-Every civilian and military vehicle operated through **magnetic
+Every current civilian and military vehicle operated through **magnetic
 levitation**, using **repulsor systems** instead of tires and powered by
 either **hydrogen cells** or **fusion cores**.
 

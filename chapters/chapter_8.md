@@ -78,8 +78,8 @@ strength from the mutated meat. It will only draw danger."
 Kael's arms tightened around Cherry as she nestled closer into his
 chest. He gave a small nod, composing himself before speaking aloud.
 
-"Actually," he said, voice calm, "her name's Cherry. I found her a few
-days ago in a food distribution hub. She's the only normal animal I've
+"Actually," he said, voice calm, "her name's Cherry. I found her about half a
+day ago in a food distribution hub. She's the only normal animal I've
 seen since the world went to hell. I... wanted to protect that little
 bit of sanity left."
 

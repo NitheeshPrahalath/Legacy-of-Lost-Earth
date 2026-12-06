@@ -601,7 +601,7 @@ Kael blinked.
 
 \"\...Interest?\"
 
-\"For the following four days, the library remained sealed.\"
+\"For those four days, the library remained sealed.\"
 
 \"We never approached it.\"
 

@@ -4,7 +4,7 @@
 
 Kael had searched every corner of the food storage hub for hours,
 overturning crates, prying open rusted bins, and digging through spoiled
-remains. But after nearly two hours of relentless effort, he had found
+remains. But after more than two hours of relentless effort, he had found
 nothing. Not a single scrap of food worth saving. His hunger gnawed at
 him, leaving his body heavy and his legs weak.
 
@@ -257,7 +257,7 @@ And for the first time since the fall... hope flickered.
 Age: 21\
 Time Post-Awakening: 1 month\
 Location: Food Distribution Hub, Osaka Ruins\
-Date: September 9, 2120 \| Time: 20:15
+Date: September 9, 2120 \| Time: 22:30
 
 **Physical Capacity Assessment\--**
 

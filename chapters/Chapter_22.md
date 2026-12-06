@@ -1,6 +1,6 @@
 # Chapter 22
 
-**Mountain Foothills base Town, Kyoto \| October 15, 2120 \| 14:30**
+**Mountain Foothills Base Town, Kyoto \| October 15, 2120 \| 14:30**
 
 "Alright. Iris, can you help me find a way underground?"
 
@@ -218,7 +218,7 @@ Behind the barricades, one of the defenders froze.
 
 "Who the hell is that?"
 
-A civilian had just met the boar head-on, held its charge, drawn blood. Half the squad forgot their reloads, staring at the ragged teenager who had done in one blow what their harpoons had failed to do in an hour.
+A civilian had just met the boar head-on, held its charge, drawn blood. Half the squad forgot their reloads, staring at the ragged young man who had done in one blow what their harpoons had failed to do in an hour.
 
 But Kael couldn't finish it.
 
@@ -334,7 +334,7 @@ Kael hesitated—then, deciding trust would cost less than secrecy now, he spoke
 
 A long silence greeted him.
 
-The commander looked around and spoke. "We were stationed at an underground base beneath Mount Myōken. When there was a blast from the south-southwest, a loud one, the ground shook for miles."
+The commander looked around and spoke. "We were stationed at an underground base beneath Mount Myōken. When there was a blast from the south-southeast, a loud one, the ground shook for miles."
 
 "Within a few minutes of the blast, the power died."
 
@@ -348,7 +348,7 @@ Kael listened.
 
 He paused.
 
-"The electrical equipment came back to life a few days later. But this shelter has no connection to any power grid—it threw its own breakers when the whole network collapsed, and there's no way to bring it back up. No way to recharge anything. And what little mechanical power we had left... it's almost gone."
+"The shelter's backup electrical systems came back to life a few days later. But this shelter has no connection to any power grid—it threw its own breakers when the whole network collapsed, and there's no way to bring it back up. No way to recharge anything. And what little mechanical power we had left... it's almost gone."
 
 The soldier in front stepped close.
 

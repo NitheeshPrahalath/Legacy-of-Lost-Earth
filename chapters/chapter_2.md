@@ -77,7 +77,7 @@ foul-smelling. But it wasn't enough. The wound was shallow.
 
 The dog howled, twisting with unnatural speed. Its head whipped around,
 jaws snapping. Kael jerked back, but not fast enough. Its teeth grazed
-his arm, tearing through cloth and skin.
+his shoulder, tearing through cloth and skin.
 
 Pain flared white-hot. He hissed through clenched teeth.
 

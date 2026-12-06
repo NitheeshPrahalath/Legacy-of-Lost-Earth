@@ -212,7 +212,7 @@ riverbank. Rest for five minutes, then move. I'll monitor the area."
 Kael rested for a few minutes, catching his breath before wiped the
 blood from his weapon and pressing on.
 
-One hours later, the streets narrowed again.
+One hour later, the streets narrowed again.
 
 The air was still heavy with ash, each step crunching faintly over
 shattered glass and broken pavement. He had barely crossed two city

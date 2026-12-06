@@ -1,7 +1,7 @@
 # LEGACY OF THE LOST EARTH — Master Reference
 
 > **Purpose:** A single-file handoff so a fresh session (any AI or the author) can continue writing the novel with full context and no re-discovery.
-> **Updated through:** Chapter 23 (end). Story date: October 15, 2120, dawn.
+> **Updated through:** Chapter 23 (end). Story date: October 16, 2120, 00:30.
 
 ---
 
@@ -66,7 +66,7 @@ The protagonists are a small band of Japanese survivors fighting their way from 
 - Ch 1–8: Kael alone in Osaka (survival, IRIS, finding Cherry).
 - Ch 8–15: Meeting the Nakamura group; Yodo River crossing; the cherries-crows incident; camp at the Abandoned Library.
 - Ch 16–20: The Giant Tree (Library attack → wood chamber → fruit → transcendent vision), IRIS status report, and a month of training/travel toward Kyoto.
-- Ch 21–23: Arrival at a base-town at the foot of Mount Myōken; the dome Shelter; the Four-Waves Siege; the Kyoto Black Citadel relief fleet arrives and tells Kael to stand down.
+- Ch 21–23: Arrival at a base-town at the foot of Mount Myōken; the dome Shelter; the two-wave siege; the Kyoto Black Citadel relief fleet arrives and tells Kael to stand down.
 
 **Destination in view:** Kyoto Black Citadel (claimed ~98 km away as of Ch 18 coordinates / map reference).
 
@@ -83,7 +83,7 @@ The protagonists are a small band of Japanese survivors fighting their way from 
 - Beast Energy is the power source of the age; units of it are called **Viraya**. Human civilization runs on Elarion-tier conduits of it.
 - ~4.4 trillion units existed pre-war; by 2120 only ~1.18 trillion remain (dwindling stockpile — a plot weight).
 - Ancient Beasts: **Beast 1–27**. Each carries a ★ rating (power density); elites reach the 50–60★ range. Named examples:
-  - **Beast15-ish / Infernal Phoenix** — Nachi Waterfall, Kii Peninsula. (Its territory & the ≥100 km² "destroyed" radius vs Ch 18's epicenter line is the knowingly-ignored inconsistency — §9.3.)
+  - **Beast15-ish / Infernal Phoenix** — Nachi Waterfall, Kii Peninsula. (Ch 18's ≥100 km destruction radius is correct/intentional; the prelude's "100km2 area" is not a competing radius figure — §9.3.)
   - **Beast25 — Divine Pegasus** — the Alps region, 58★.
   - **Beast26 — Celestial Kraken** — ocean/coastal, 59.5★.
   - **Beast27 — Eclipsing Behemoth** — Antarctica, 60★ (currently the highest known).
@@ -142,12 +142,12 @@ Visual hierarchy = social hierarchy in 2120 Earth.
 | Sept 11 22:00 | Ch 15 — Abandoned Library; group regards Cherry as a friendly mutant |
 | Sept 15 08:20 | Ch 16 — Library attacked by a colossal branch; Emily seized; Cherry's claws fail; Maya pulse-gun |
 | Sept 15 09:00 | Ch 17 — underground wood chamber; fruit scent stirs parents' memories; the tree speaks ("Eat the fruit. Completely. Even the core."); IRIS vows to stay with Kael |
-| Sept 15 | Ch 18 — "Wake up" vision: celestial body, colossal tree at world's core, ancient soil/forests/streams; ~98 km to Kyoto Black Citadel |
-| Sept 15 10:30 | Ch 19 — IRIS status report (stats, 37 days post-awakening) |
-| Sept 15 – Oct 15 | Ch 20 — montage of travel/training; IRIS's lecture on food centralization |
+| Sept 15 09:50–12:15 | Ch 18 — "Wake up" vision: celestial body, colossal tree at world's core, ancient soil/forests/streams; ~98 km to Kyoto Black Citadel |
+| Sept 15 12:30 | Ch 19 — IRIS status report (stats, 37 days post-awakening) |
+| Sept 15 15:30 – Oct 15 | Ch 20 — montage of travel/training; IRIS's lecture on food centralization |
 | Oct 15 12:30 | Ch 21 — foothills of Mount Myōken; town ~4 km away on horizon; abandoned hover-bike etc. |
 | Oct 15 14:30 | Ch 22 — base town; mutated crow/insect activity concentrates; massive circular **dome shelter**; 15 SDD soldiers in heavy combat suits holding a half-closed, malfunctioning entrance |
-| Oct 15 15:40 | Ch 23 — inside the Kyoto Shelter Complex; the Four-Waves Siege; dawn relief fleet from the Black Citadel |
+| Oct 15 15:40 – Oct 16 00:30 | Ch 23 — inside the Kyoto Shelter Complex; the two-wave siege; relief fleet arrives around midnight; cleared by 00:30 |
 
 ---
 
@@ -173,19 +173,19 @@ Visual hierarchy = social hierarchy in 2120 Earth.
 - **Ch 17** — Underground wood chamber, 09:00. The scent of fruit unlocks Kael's buried memories of his parents. The **Giant Tree speaks** (a third voice beyond Kael and IRIS): it brought Kael here for a purpose. Command: **"Eat the fruit. Completely. Even the core."** IRIS declares she will stay beside Kael no matter what.
 - **Ch 18** — "Wake up." Kael enters a vision of deep space: a celestial body with a **colossal tree at the world's core**, ancient soil, forests, running streams. He wakes changed. Map reference: **98 km to the Kyoto Black Citadel**.
 - **Ch 18.5** — "World Data — IRIS Archive Playback": the SDD dossier (five branches, rank ladder, 47 bases → 8 Regional Commands). Pure exposition chapter.
-- **Ch 19** — Mount Myōken, Hyōgo, 10:30. IRIS status report (see §8 character entry — stats ~3× baseline).
-- **Ch 20** — Sept 15 – Oct 15 montage. IRIS narrates history: agriculture failed; Sovereign Nations centralized food; private farming illegal; fruit trees removed; livestock state-owned; regulation of crops; **generations of forgetting**. (Month of training/travel toward Kyoto inside the time skip.)
+- **Ch 19** — Mount Myōken, Hyōgo, 12:30. IRIS status report (see §8 character entry — stats ~3× baseline).
+- **Ch 20** — Sept 15, 15:30 – Oct 15 montage. IRIS narrates history: agriculture failed; Sovereign Nations centralized food; private farming illegal; fruit trees removed; livestock state-owned; regulation of crops; **generations of forgetting**. (Month of training/travel toward Kyoto inside the time skip.)
 - **Ch 21** — Foothills of Mount Myōken, Oct 15 12:30. A town appears ~4 km off through the haze; an elevated roadway, an abandoned hover-bike and other debris mark the edge of civilization.
-- **Ch 22** — Base town at the mountain's foot (header names it "Mountain Foothills, Kyoto"). The party follows **concentrated mutant-animal activity** to a **massive circular dome shelter** with a partially collapsed, malfunctioning entrance. **15 SDD soldiers in heavy combat suits** hold a defensive ring around it.
-- **Ch 23** — **Kyoto Shelter Complex, 15:40.** (Full reading → §7.) Kael & Cherry are admitted with Ariga leading; 14 soldiers hold the entrance. Three 52-meter floors: (1) hundreds of packed, dying civilians (mutation illness — air/water borne, not Beasts), (2) exhausted survivors, empty nutrient pods, a dead man in the aisle, (3) sealed SDD deck — dead biometric lock, corrupted breakers, one dying comms line. IRIS proposes **spoofing a shelter status report to Kyoto** on her own connection, in the shelter's identity, using the shelter's encryption keys — she needs Kael's explicit approval ("This is not an authorized use of my systems"). Kael says *"Do it."* The transmission leaves. At dusk the animals hit: 4 waves in 7 hours (crows by the hundred, then boars & dogs; a midnight third wave; a pre-dawn fourth with a **blade-antlered mutated sika deer** that nearly breaks the line — Kael takes a rake across the shoulder, kills it with an under-the-chin spear thrust). At dawn: **20 repurposed Omni-Transit "Leviathan" cruisers + 5 TPV "Juggernaut" Strike-Cruisers** land — a relief force from the Kyoto Black Citadel (94 combat troops + 40 SDD general personnel). A Sub-Prime addresses **"Captain-Prime Ariga"**: *"Kyoto received your shelter's status report."* Ariga and Kael exchange a knowing silence — nobody acknowledges the transmission was never a shelter report. Civilians to be evacuated to the Citadel; shelter to be recommissioned. To Kael: **"Stand down, civilian. Your work here is done."**
+- **Ch 22** — Base town at the mountain's foot (header names it "Mountain Foothills Base Town, Kyoto"). The party follows **concentrated mutant-animal activity** to a **massive circular dome shelter** with a partially collapsed, malfunctioning entrance. **15 SDD soldiers in heavy combat suits** hold a defensive ring around it.
+- **Ch 23** — **Kyoto Shelter Complex, 15:40.** (Full reading → §7.) Kael & Cherry are admitted with Ariga leading; 14 soldiers hold the entrance. Three 52-meter floors: (1) hundreds of packed, dying civilians (mutation illness — air/water borne, not Beasts), (2) exhausted survivors, empty nutrient pods, a dead man in the aisle, (3) sealed SDD deck — dead biometric lock, corrupted breakers, one dying comms line. IRIS proposes **spoofing a shelter status report to Kyoto** on her own connection, in the shelter's identity, using the shelter's encryption keys — she needs Kael's explicit approval ("This is not an authorized use of my systems"). Kael says *"Do it."* The transmission leaves. At dusk the animals hit in two waves: the first wave includes a **blade-antlered mutated sika deer** that nearly breaks the line — Kael takes a rake across the right shoulder and kills it with an under-the-chin spear thrust — and the first lull comes at 22:00. The second, larger wave hits shortly before midnight. Relief arrives during that second wave: **20 repurposed Omni-Transit "Leviathan" cruisers + 5 TPV "Juggernaut" Strike-Cruisers** from the Kyoto Black Citadel, carrying 94 combat troops + 40 SDD general personnel. By 00:30 on October 16, the second wave is cleared. A Sub-Prime addresses **"Captain-Prime Ariga"**: *"Kyoto received your shelter's status report."* Ariga and Kael exchange a knowing silence — nobody acknowledges the transmission was never a shelter report. Civilians to be evacuated to the Citadel; shelter to be recommissioned. To Kael: **"Stand down, civilian. Your work here is done."**
 
 ---
 
 ## 7. CURRENT STORY STATE (END OF CH 23)
 
-- **Place:** the clearing outside the Kyoto Shelter Complex, base town at Mount Myōken's foot, just before dawn, October 15/16 2120.
-- **Immediate scene:** the battle is over. A relief fleet (5 Juggernauts + 20 Leviathans) from the **Kyoto Black Citadel** is disembarking: medics, supply crates, and nearly a hundred soldiers in exoskeleton combat suits. A Sub-Prime is directing the operation. Civilians (~3,000 surviving shelter inhabitants) are being evacuated to the Citadel.
-- **Kael's state:** minor fresh wound (antler rake to the shoulder), exhausted after fighting without rotating off (re-shafted his spear twice, arms raw); Cherry blood-matted but alive.
+- **Place:** the clearing outside the Kyoto Shelter Complex, base town at Mount Myōken's foot, just after midnight, October 16, 2120.
+- **Immediate scene:** the battle is over. A relief fleet (5 Juggernauts + 20 Leviathans) from the **Kyoto Black Citadel** is disembarking: 94 combat troops in exoskeleton combat suits, plus 40 SDD general personnel (medics, engineers, logistics), supply crates, and replacement power cells. A Sub-Prime is directing the operation. Civilians (~3,000 surviving shelter inhabitants) are being evacuated to the Citadel.
+- **Kael's state:** minor fresh wound (antler rake to the right shoulder), exhausted after fighting without rotating off (re-shafted his spear twice, arms raw); Cherry blood-matted but alive.
 - **IRIS:** just executed an **unauthorized transmission** — a forged shelter status report in Kyoto's channel, built from the shelter's captured encryption keys, sent over her own connection. Only Kael (and by implication Ariga's guess) knows. This is a live liability.
 - **The party:** Ariga & the 14 SDD other ranks, the survivor group (Tanaka's son Nakamura, Maya, Emily, Hirota Ren, others), ~3,000 civilians, and the relief force. Tanaka's condition (gravely wounded at the Yodo, Ch 12) is unresolved on-page.
 - **Open question on the page:** Kael has been ordered to stand down. What happens to him, his group, and his unacknowledged secret under the eyes of a regional military power?
@@ -225,17 +225,18 @@ Visual hierarchy = social hierarchy in 2120 Earth.
 2. **Distance to Kyoto Black Citadel = 98 km.** Ch 18 canonical; Ch 20 "ninety-seven" → "ninety-eight".
 3. **Kael is 21.** Ch 1 "Twenty years old" → "Twenty-one years old".
 4. **Ch 2 header 15 → 17:30.**
-5. **Ch 20 header** now reads "September 15 – October 15, 2120" (month-long montage).
+5. **Ch 20 header** reads "September 15, 2120 | 3:30" (3:30 PM); the month-long montage runs to October 15.
 6. ~~Father/son naming fix~~ — **REVERTED on request**: the Ch 9 line intentionally stays as "my son,Aoi Nakamura" (missing space kept). Nakamura is the son and a Commander-Regent at Izumo Coastal Base, shimane; Tanaka is the retired father.
 7. **Ch 15 status block** "1.9s" → "1.9"; stray "s" removed.
+8. **Vehicle tech reconciled.** Ch 18.5's maglev/repulsor, hydrogen/fusion description applies to **modern** vehicles. Ch 21's wheeled, natural-gas HMVs are **pre-Great-War relics**; Ch 21's "electric-powered transportation" refers to the post-war **civilian** baseline.
 
 ### 9.2 Working rules for new chapters
 - Single-occurrence numbers/names are canon by default. On conflict between a lore doc and chapter text, **chapter text wins**.
 - `.md` chapter files are the canonical drafts; keep `.docx` exports in sync when time permits.
-- New hard numbers (distances, stats, counts, dates) — keep a mental ledger; a fresh session must not contradict Ch 19's stat report or the Ch 23 fleet numbers (5 Juggernauts / 20 Leviathans / 94+40 troops / ~3,000 civilians).
+- New hard numbers (distances, stats, counts, dates) — keep a mental ledger; a fresh session must not contradict Ch 19's stat report or the Ch 23 fleet numbers (5 Juggernauts / 20 Leviathans / 94 combat + 40 SDD general personnel / ~3,000 civilians).
 
 ### 9.3 Known intentionally-ignored inconsistencies (DO NOT "fix")
-1. **Infernal Phoenix (Nachi Waterfall) territory / the ≥100 km² destroyed area vs Ch 18's epicenter line** — the author chose to leave this unreconciled. Note only, never edit.
+1. **Infernal Phoenix (Nachi Waterfall) territory / Ch 18's ≥100 km destruction radius** — Ch 18's radius is correct and intentional. The prelude's "100km2 area" is not a competing radius figure. Do not reconcile or edit.
 2. **MasterLore "Tokyo Metaverse College" vs Ch 1 "Osaka Metaverse College"** — Osaka (story text) is canon. Note only, never edit.
 
 ---

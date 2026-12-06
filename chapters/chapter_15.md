@@ -448,11 +448,11 @@ It was also where Nakamura continued attempting to establish contact
 with the **Regional Joint Command** using the library\'s specialized
 emergency communication equipment.
 
-Three days passed.
+Nearly four days passed.
 
 The library remained as quiet as the day they had arrived.
 
-Not a single mutated animal had appeared during those three days. Even
+Not a single mutated animal had appeared during those four days. Even
 the surrounding forest remained eerily still, as if every living
 creature had instinctively avoided the area around the gigantic tree.
 

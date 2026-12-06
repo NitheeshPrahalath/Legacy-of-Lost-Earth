@@ -83,7 +83,7 @@ survivors. That assumption appears to be incorrect."
 
 Kael's focus sharpened.
 
-"Your initial strength increased by nearly forty percent after the
+"Your initial strength increased by over fifty percent after the
 apocalypse," Iris continued.\
 "However, the others show only minimal improvement. This suggests their
 initial mutation level was significantly lower---low enough that they
@@ -292,7 +292,7 @@ The group resumed their journey.
 For the next hour, they advanced cautiously, weaving through broken
 streets and half-burnt structures. Along the way, they encountered
 several mutated creatures---two dogs, a feral cat, a group of mutated
-birds (four Japanese serows), and a raccoon. Each threat was dealt with
+animals (four Japanese serows), and a raccoon. Each threat was dealt with
 quickly, Kael taking the lead with his spear while Nakamura, Maya, and
 Tanaka provided support and cover.
 

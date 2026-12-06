@@ -33,18 +33,18 @@ dissolved into mist, leaving behind clean, raw skin. He gritted his
 teeth through the sting.
 
 "Now," Iris continued, "check the med compartment beside you. There
-should be regeneration gel and antibiotic spray."
+should be minor regeneration gel and antibiotic spray."
 
 Kael opened the recessed panel. Rows of sleek silver tubes lined the
 inside, their labels glowing faintly. He picked up one marked Rapid
-Dermal Repair -- Gen II and another labeled Antiseptic Foam.
+Dermal Repair -- Gen II (Minor) and another labeled Antiseptic Foam.
 
 "Apply the foam first," Iris said. "It'll disinfect and seal the
 surface."
 
 He pressed the nozzle to his chest wound. The foam spread smoothly,
 cooling the skin before hardening into a thin, protective layer. Then he
-uncapped the regeneration gel and smeared it over the slash on his arm.
+uncapped the minor regeneration gel and smeared it over the slash on his arm.
 It shimmered faintly, a mix of silver and pale green light. The pain
 dulled to a low throb.
 

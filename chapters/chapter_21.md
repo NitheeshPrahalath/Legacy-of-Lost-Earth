@@ -582,7 +582,9 @@ Iris examined them.
 
 "The fuel was produced from natural gas, a resource that became almost completely exhausted during the Great War."
 
-"After the war, humanity transitioned almost entirely to electric-powered transportation."
+"The HMVs predated the Great War—wheeled, gas-burning relics of an older logistics doctrine."
+
+"After the war, humanity transitioned almost entirely to electric-powered transportation for civilian use."
 
 "These vehicles were considered obsolete."
 
