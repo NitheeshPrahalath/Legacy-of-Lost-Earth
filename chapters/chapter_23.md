@@ -82,7 +82,7 @@ Kael turned to Ariga.
 
 Before Kael could respond, a soldier rushed toward them.
 
-"Captain! Movement detected along the perimeter!"
+"Commander! Movement detected along the perimeter!"
 
 Outside, the mutated animals started attacking again.
 
@@ -254,7 +254,7 @@ Ariga looked along the line. His men were running out of strength and room to re
 
 Kael knew it was true. The second wave was too large, and the defenders were too exhausted to stop it.
 
-Then a low, rising howl rolled across the night sky.
+A low rising howl rolled across the night sky.
 
 The sound drowned out the snarls and clash of metal. Lights appeared above the treeline.
 
@@ -278,11 +278,13 @@ The Juggernauts opened fire.
 
 Twin-plasma cannons flashed, striking the densest clusters of mutated animals beyond the barricade. The blasts tore through the swarm, scattering the beasts and breaking the second wave's advance.
 
-The Leviathan hatches opened. Ninety-four SDD combat troops in exoskeleton suits deployed with pulse rifles raised, cutting down the remaining animals in controlled bursts. Behind them came forty SDD general personnel—medics, engineers, and logistics staff—hauling crates of medical supplies and replacement power cells.
+The Leviathan hatches opened. Ninety-four SDD combat troops in exoskeleton suits deployed with pulse rifles raised, cutting down the remaining animals in controlled bursts. They formed a full company as they advanced, their movements locking into a single, drilled formation. The relief unit was commanded by a Major-Tactical—rank three—tasked with rescuing and supporting the surviving bases in the sector.
+
+Behind them came forty SDD general personnel—medics, engineers, and logistics staff—hauling crates of medical supplies and evacuation equipment.
 
 Autonomous quadruped platforms leapt from the Juggernauts' rear ramps and surged into the clearing, engaging the larger beasts.
 
-The relief force dismantled what Kael, Cherry, and Ariga's exhausted soldiers had struggled to contain. The remaining animals broke. Some fled; others were cut down before they could escape.
+The arrival of the relief force turned the tide almost instantly. What Kael, Cherry, and Ariga's soldiers had struggled for hours to hold back was swept aside by the overwhelming firepower of the SDD reinforcements. The remaining mutated animals scattered, some fleeing into the darkness while others were cut down before they could escape.
 
 Within thirty minutes of the reinforcements' arrival, the gunfire stopped.
 
@@ -290,7 +292,7 @@ By 00:30 on October 16, the second wave had been completely cleared. Smoke drift
 
 Kael stood beside the barricade, his spear planted in the dirt, barely keeping himself upright. Cherry leaned against his leg, breathing hard.
 
-The lead Juggernaut lowered its ramp. A Sub-Prime in full field plate stepped out, scanning the ruined clearing.
+The lead Juggernaut lowered its ramp. A Captain-Prime in full field plate stepped out, scanning the ruined clearing. His gaze passed over the barricade—then stopped on Kael. Surprise crossed his face at the blood soaking the young man's clothes. When his eyes dropped to the white cat pressed against Kael's leg, something tighter moved behind them—a flicker of fright, quickly mastered. He straightened, smoothing his expression before anyone else could read it.
 
 "Captain-Prime Ariga!" he called. "Kyoto received your shelter's status report. Consider this your relief."
 
@@ -298,12 +300,12 @@ Ariga looked at Kael.
 
 Kael said nothing.
 
-Neither man acknowledged the transmission that had never been a shelter report at all.
-
-The Sub-Prime turned toward the battered defenders.
+The Captain-Prime turned toward the battered defenders.
 
 "All displaced civilians will be evacuated to the Citadel immediately. We're securing this shelter and rolling it back into active service."
 
-Then his eyes settled on Kael, the young man still standing at the center of the barricade with a bloodstained spear in his hand.
+Then his eyes returned to Kael—briefly, carefully. His voice dropped.
 
-"Stand down, civilian. Your work here is done."
+"The Company Commander would like to meet him," he said. "After the evacuation is underway."
+
+"Stand down. Your work here is done."
