@@ -278,7 +278,7 @@ The Juggernauts opened fire.
 
 Twin-plasma cannons flashed, striking the densest clusters of mutated animals beyond the barricade. The blasts tore through the swarm, scattering the beasts and breaking the second wave's advance.
 
-The Leviathan hatches opened. Ninety-four SDD combat troops in exoskeleton suits deployed with pulse rifles raised, cutting down the remaining animals in controlled bursts. They formed a full company as they advanced, their movements locking into a single, drilled formation. The relief unit was commanded by a Major-Tactical—rank three—tasked with rescuing and supporting the surviving bases in the sector.
+The Leviathan hatches opened. Ninety-four SDD combat troops in exoskeleton suits deployed with pulse rifles raised, cutting down the remaining animals in controlled bursts. They formed a full company as they advanced, their movements locking into a single, drilled formation. 
 
 Behind them came forty SDD general personnel—medics, engineers, and logistics staff—hauling crates of medical supplies and evacuation equipment.
 
@@ -292,20 +292,24 @@ By 00:30 on October 16, the second wave had been completely cleared. Smoke drift
 
 Kael stood beside the barricade, his spear planted in the dirt, barely keeping himself upright. Cherry leaned against his leg, breathing hard.
 
-The lead Juggernaut lowered its ramp. A Captain-Prime in full field plate stepped out, scanning the ruined clearing. His gaze passed over the barricade—then stopped on Kael. Surprise crossed his face at the blood soaking the young man's clothes. When his eyes dropped to the white cat pressed against Kael's leg, something tighter moved behind them—a flicker of fright, quickly mastered. He straightened, smoothing his expression before anyone else could read it.
+The lead Juggernaut lowered its ramp. A Captain-Prime in full field plate stepped out, scanning the ruined clearing. His gaze passed over the barricade—then stopped on Kael. Surprise crossed his face at the blood soaking the young man's clothes. When his eyes dropped to the white cat pressed against Kael's leg, his eyes flickered for a moment.
 
-"Captain-Prime Ariga!" he called. "Kyoto received your shelter's status report. Consider this your relief."
+He straightened and raised his voice across the clearing.
 
-Ariga looked at Kael.
+“I am Captain-Prime Hayase, second-in-command of the Kyoto Black Citadel relief detachment.”
 
-Kael said nothing.
+Then his gaze settled on Ariga.
 
-The Captain-Prime turned toward the battered defenders.
+"Captain-Prime Ariga."
 
-"All displaced civilians will be evacuated to the Citadel immediately. We're securing this shelter and rolling it back into active service."
+Ariga pushed himself away from the HMV. His body protested; the night's exhaustion pressed down on him. But he straightened his back and brought his boots together. Around him, the battered defenders saw their captain rise. One by one, the soldiers dragged themselves upright—arms wrapped around broken ribs, bloodied hands gripping whatever they could—and formed a ragged line behind him.
 
-Then his eyes returned to Kael—briefly, carefully. His voice dropped.
+Ariga saluted. The soldiers followed, their movements slow and uneven, but unmistakably military.
 
-"The Company Commander would like to meet him," he said. "After the evacuation is underway."
+Captain-Prime Hayase returned the salute.
 
-"Stand down. Your work here is done."
+"All civilians will be evacuated to the Base immediately," he ordered. "We're securing this shelter and rolling it back into active service. Your detail will assist the evacuation, then report to the medics. No one fights again until they've been cleared."
+
+For a moment, the exhausted defenders simply stood there, holding the line one last time. Then Ariga answered for them.
+
+"Yes, sir."
