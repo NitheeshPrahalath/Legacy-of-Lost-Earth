@@ -691,11 +691,9 @@ Junior commissioned command.
 
 Typical responsibilities:
 
-* platoon command
-* troop command
-* flight assignments
-* ship departments
-* junior bridge command
+* standard combat soldier / operator
+* specialist, weapons, technical, and support duties
+* squad member / individual operator
 
 ---
 
@@ -703,10 +701,11 @@ Typical responsibilities:
 
 Typical responsibilities:
 
-* company command
-* air squadron command
-* naval patrol-vessel command
-* special operations teams
+* platoon command
+* troop command
+* flight command
+* small naval-unit command
+* tactical coordination and field leadership
 
 ---
 
@@ -714,11 +713,10 @@ Typical responsibilities:
 
 Typical responsibilities:
 
-* battalion executive officer
-* operations officer
-* intelligence officer
-* tactical planning
-* mobile command operations
+* company command
+* operations-section command
+* operations planning
+* multi-platoon coordination
 
 ---
 
@@ -731,6 +729,7 @@ Typical responsibilities:
 * destroyer command
 * submarine command
 * special task-force command
+* tactical command and battle-group coordination
 
 Commander-Regent is a senior field-command rank.
 
@@ -741,9 +740,9 @@ Commander-Regent is a senior field-command rank.
 Typical responsibilities:
 
 * regiment command
-* major base command
-* carrier/cruiser command
-* logistics group command
+* naval squadron / logistics-group command
+* operational logistics
+* strategic coordination
 
 ---
 
@@ -752,8 +751,9 @@ Typical responsibilities:
 Typical responsibilities:
 
 * brigade command
-* major joint-base command
-* orbital logistics command
+* large joint-base command
+* orbital logistics-group command
+* multi-regiment operations
 
 The title reflects direct interaction with the strategic AI defense network.
 
@@ -764,9 +764,10 @@ The title reflects direct interaction with the strategic AI defense network.
 Typical responsibilities:
 
 * division command
+* fleet command
 * carrier strike-group command
-* strategic joint-base command
-* major territorial or maritime sectors
+* strategic-base command
+* strategic operations across a sector
 
 ---
 
@@ -775,8 +776,8 @@ Typical responsibilities:
 Typical responsibilities:
 
 * regional defense command
-* large geographical theaters
-* joint operations involving multiple branches
+* inter-branch strategic command
+* command of multiple divisions / large geographical theaters
 
 These officers command Regional Joint Commands. 
 
@@ -784,9 +785,10 @@ These officers command Regional Joint Commands.
 
 ## Rank 09 — HIGH GENERAL / HIGH ADMIRAL
 
-Typical responsibility:
+Typical responsibilities:
 
-**Chief of an entire national branch.**
+* branch command
+* national-level military administration
 
 The established headquarters assignments are:
 
@@ -804,7 +806,7 @@ The highest military rank.
 
 **Command:** Supreme Defense Command
 
-**Authority:** Supreme military command over the entire SDD
+**Authority:** Supreme military command over the entire SDD; strategic national defense authority.
 
 The rank structure and command relationships are established in the source material. 
 
@@ -812,7 +814,7 @@ The rank structure and command relationships are established in the source mater
 
 ## Rank Equivalents & Operational Notes
 
-Equivalent conventional ranks and additional operational detail.
+Equivalent conventional ranks and additional operational detail (per `Military/Military_Bases.xls`).
 
 | # | Rank | Equivalent | Operational Notes |
 | - | ---- | ---------- | ----------------- |
@@ -840,8 +842,9 @@ Equivalent conventional ranks and additional operational detail.
 | Standard Joint Base        | Brigadier-Matrix                  |
 | Regiment                   | Colonel-Logis                     |
 | Battalion                  | Commander-Regent                  |
-| Company / Squadron         | Captain-Prime                     |
-| Platoon                    | Sub-Prime                         |
+| Company / Squadron         | Major-Tactical                    |
+| Platoon                    | Captain-Prime                     |
+| Squad / Individual         | Sub-Prime                         |
 
 This provides the basic relationship between organizational scale and command rank. 
 

@@ -270,7 +270,7 @@ Ariga looked up.
 
 "Reinforcements..."
 
-Five TPV Juggernaut Strike-Cruisers swept over the treeline in the vanguard, their massive slabs of overlapping armor descending toward the battlefield. Behind them followed twenty Omni-Transit Leviathan cruisers, maintaining a tight formation as they approached the clearing.
+Three TPV Juggernaut Strike-Cruisers swept over the treeline in the vanguard, their massive slabs of overlapping armor descending toward the battlefield. Behind them followed twenty Omni-Transit Leviathan cruisers, maintaining a tight formation as they approached the clearing.
 
 The defenders stared upward, too exhausted to react.
 
@@ -296,7 +296,7 @@ The lead Juggernaut lowered its ramp. A Captain-Prime in full field plate steppe
 
 He straightened and raised his voice across the clearing.
 
-“I am Captain-Prime Hayase, second-in-command of the Kyoto Black Citadel relief detachment.”
+“I am Captain-Prime Hayase, Second-in-Command of the 14th Relief Detachment, stationed at Joint Base 24 – Kyoto Black Citadel.”
 
 Then his gaze settled on Ariga.
 
