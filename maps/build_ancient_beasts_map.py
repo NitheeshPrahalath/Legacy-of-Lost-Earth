@@ -11,29 +11,29 @@ OUT = Path(__file__).resolve().parent
 # name, lat, lon, star, survival rate, 100-120km population, raw survivors, final survivors, notes
 DEFAULT_BEASTS = [
     ("Great Jade Turtle", 36.2565, 117.1010, 53.0, "0.05%*", 13000000, 6500, 6500, "Mount Tai, China. Dense North China Plain settlements; 52.5-54 star cap applies."),
-    ("Mountain-God Titan", -3.0674, 37.3556, 57.0, "0.03%", 3000000, 900, 900, "Mount Kilimanjaro, Tanzania. Kilimanjaro/Arusha regional population."),
+    ("Mountain-God Titan", 49.8075, 86.59, 57.0, "0.03%", 20000, 6, 0, "Belukha Mountain, Altai (Russia-Kazakhstan border region). Remote Siberian/Altai highlands; below 40 threshold."),
     ("Ragnarok Gorgon", 40.0859, 22.3583, 54.0, "0.05%*", 1100000, 550, 550, "Mount Olympus, Greece. Northern Greece settlements; 52.5-54 star cap applies."),
-    ("Divine Pegasus", 46.5368, 7.9625, 58.0, "0.02%", 2500000, 500, 500, "Jungfrau Peak, Switzerland. Alpine valleys; overlaps Matterhorn and Mont Blanc zones."),
+    ("Divine Pegasus", 46.5368, 7.9625, 58.0, "0.02%", 2500000, 500, 500, "Jungfrau Peak, Switzerland. Alpine valleys; now the only Alpine arrival zone after Seraph and Griffin were relocated."),
     ("Leviathan of Black Depths", -4.8769, 29.6267, 57.5, "0.025%", 1500000, 375, 375, "Kigoma shoreline, Lake Tanganyika, Tanzania."),
     ("Volcanic Kraken", -6.1021, 105.4234, 59.0, "0.01%", 2800000, 280, 280, "Krakatau, Indonesia. Coastal Lampung/Banten exposure depending on radius."),
     ("Skyward Storm Behemoth", -32.6532, -70.0109, 58.0, "0.02%", 1300000, 260, 260, "Aconcagua, Argentina. Includes Mendoza-side settlements."),
-    ("Thunderclaw Griffin", 45.9763, 7.6586, 58.5, "0.015%", 900000, 135, 135, "Matterhorn, Switzerland-Italy. Alpine valleys; overlaps Mont Blanc and Jungfrau zones."),
-    ("Ouroboros Serpent", 31.3222, 45.6361, 59.0, "0.01%", 1200000, 120, 120, "Uruk Archaeological Site, Iraq. Includes Samawah/Nasiriyah-area populations."),
+    ("Thunderclaw Griffin", -43.5950, 170.1413, 58.5, "0.015%", 8000, 1.2, 0, "Aoraki / Mount Cook, New Zealand. Remote Mackenzie Basin; no settlement cluster within radius. Below 40 threshold."),
+    ("Ouroboros Serpent", 29.9792, 31.1342, 59.0, "0.01%", 20000000, 2000, 2000, "Giza / Nile, Egypt. Greater Cairo exposure; historic Nile corridor."),
     ("Infernal Phoenix", 33.6675, 135.8830, 55.5, "0.045%", 250000, 112.5, 113, "Nachi Waterfall, Japan. Kii Peninsula coastal settlements; Nachikatsuura local population ~13k."),
     ("Blood Moon Wolf", 43.7417, -110.8028, 56.5, "0.035%", 200000, 70, 70, "Grand Teton, USA. Jackson Hole / regional Wyoming-Idaho settlements."),
     ("Golden Lioness", -2.4333, 34.8333, 57.0, "0.03%", 200000, 60, 60, "Seronera Valley, Serengeti, Tanzania. Sparse regional settlements."),
     ("Abyssal Tiamat", 37.5, -32.0, 60.0, "0.001%", 250000, 2.5, 0, "Mid-Atlantic Ridge near the Azores (approximate reference point). Below 40 threshold."),
-    ("Thunder Seraph", 45.8326, 6.8652, 60.0, "0.001%", 2000000, 20, 0, "Mont Blanc, France-Italy. Snowstorm extends beyond 120 km; raw survivors inside radius are also killed. Below threshold regardless."),
-    ("Typhoon Leviathan", 24.4667, 123.0000, 55.0, "0.05%", 35000, 17.5, 0, "Yonaguni Island, Japan. Below 40 threshold."),
+    ("Thunder Seraph", 43.3499, 42.4453, 60.0, "0.001%", 1200000, 12, 0, "Mount Elbrus, Russia. Kabardino-Balkaria / Caucasian Mineral Waters exposure; 60★ storm extends beyond 120 km. Below threshold regardless."),
+    ("Typhoon Leviathan", 53.56, 108.17, 55.0, "0.05%", 25000, 12.5, 0, "Lake Baikal (central basin), Russia. Sparse Buryatia shoreline settlements; below 40 threshold."),
     ("Abyssal Hydra", 36.4000, 25.3960, 59.5, "0.0055%", 50000, 2.75, 0, "Santorini Caldera, Greece. Below 40 threshold."),
     ("Emerald Basilisk", -2.0, -62.5, 55.5, "0.045%", 50000, 22.5, 0, "Jau National Park, Brazil. Below 40 threshold."),
-    ("Ember King", 0.8000, -66.0056, 56.0, "0.04%", 50000, 20, 0, "Pico da Neblina, Brazil. Below 40 threshold."),
+    ("Fire Ape King", 15.335, 76.46, 56.0, "0.04%", 4000000, 1600, 1600, "Hampi, Karnataka, India. Historic Vijayanagara site (Kishkindha/Hanuman tradition); Ballari-Hospet region exposure."),
     ("Frostbeard Yeti", 53.1106, -119.1561, 56.0, "0.04%", 10000, 4, 0, "Mount Robson, Canada. Below 40 threshold."),
     ("Skyfire Dragon", 31.0672, 81.3119, 60.0, "0.001%", 10000, 0.1, 0, "Mount Kailash, Tibet. Below 40 threshold."),
     ("Celestial Wyvern", 63.0692, -151.0070, 52.5, "0.05%*", 5000, 2.5, 0, "Denali, Alaska, USA. Below 40 threshold; 52.5-54 star cap applies."),
     ("Mountain Mauler", 19.7936, 18.5512, 55.0, "0.05%", 5000, 2.5, 0, "Emi Koussi Volcano, Chad. Below 40 threshold."),
     ("Radiant Phoenix", -14.6667, 145.4500, 57.0, "0.03%", 3000, 0.9, 0, "Lizard Island, Australia. Below 40 threshold."),
-    ("Primal Roc", 20.0, 50.0, 60.0, "0.001%", 2000, 0.02, 0, "Rub' al Khali (Empty Quarter), Arabian Peninsula. Approximate desert-interior point; below threshold."),
+    ("Primal Roc", 68.9186, -29.8986, 60.0, "0.001%", 0, 0, 0, "Gunnbjorn Fjeld, Greenland (Denmark). Remote ice-sheet peak; no permanent residents."),
     ("Moonshadow Leviathan", -81.5, 175.0, 58.0, "0.02%", 0, 0, 0, "Ross Ice Shelf, Antarctica. No permanent residents."),
     ("Eclipsing Behemoth", -80.3667, 77.35, 60.0, "0.001%", 0, 0, 0, "Dome A (Argus Dome), East Antarctica. No permanent residents."),
     ("Celestial Kraken", 11.3733, 142.5917, 59.5, "0.0055%", 0, 0, 0, "Challenger Deep, Mariana Trench. Open ocean."),
@@ -241,7 +241,7 @@ info.onAdd = function () {{
     <h1>Ancient Beasts — Arrival Zones</h1>
     <p><strong>27 arrival zones only.</strong> Not a global survivor count.</p>
     <p>Inner filled ring = <strong>100 km</strong>; dashed outer ring = <strong>120 km max check</strong>.</p>
-    <p class="warn">Overlapping zones are not de-duplicated. Alpine circles overlap.</p>`;
+    <p class="warn">Overlapping zones are not de-duplicated. Alps: only Jungfrau remains.</p>`;
   return div;
 }};
 info.addTo(map);
