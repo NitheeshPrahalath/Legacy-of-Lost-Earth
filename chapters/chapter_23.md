@@ -270,19 +270,19 @@ Ariga looked up.
 
 "Reinforcements..."
 
-Three TPV Juggernaut Strike-Cruisers swept over the treeline in the vanguard, their massive slabs of overlapping armor descending toward the battlefield. Behind them followed twenty Omni-Transit Leviathan cruisers, maintaining a tight formation as they approached the clearing.
+A single TPV Juggernaut Strike-Cruiser swept over the treeline in the vanguard, its massive slabs of overlapping armor descending toward the battlefield. Behind it followed twenty Omni-Transit Leviathan cruisers, maintaining a tight formation as they approached the clearing.
 
 The defenders stared upward, too exhausted to react.
 
-The Juggernauts opened fire.
+The Juggernaut opened fire.
 
 Twin-plasma cannons flashed, striking the densest clusters of mutated animals beyond the barricade. The blasts tore through the swarm, scattering the beasts and breaking the second wave's advance.
 
-The Leviathan hatches opened. Ninety-four SDD combat troops in exoskeleton suits deployed with pulse rifles raised, cutting down the remaining animals in controlled bursts. They formed a full company as they advanced, their movements locking into a single, drilled formation. 
+The Leviathan hatches opened. Ninety-Three SDD combat troops in exoskeleton suits deployed with pulse rifles raised, cutting down the remaining animals in controlled bursts. They formed a full company as they advanced, their movements locking into a single, drilled formation. 
 
 Behind them came forty SDD general personnel—medics, engineers, and logistics staff—hauling crates of medical supplies and evacuation equipment.
 
-Autonomous quadruped platforms leapt from the Juggernauts' rear ramps and surged into the clearing, engaging the larger beasts.
+Autonomous quadruped platforms leapt from the Juggernaut's rear ramps and surged into the clearing, engaging the larger beasts.
 
 The arrival of the relief force turned the tide almost instantly. What Kael, Cherry, and Ariga's soldiers had struggled for hours to hold back was swept aside by the overwhelming firepower of the SDD reinforcements. The remaining mutated animals scattered, some fleeing into the darkness while others were cut down before they could escape.
 
@@ -292,9 +292,11 @@ By 00:30 on October 16, the second wave had been completely cleared. Smoke drift
 
 Kael stood beside the barricade, his spear planted in the dirt, barely keeping himself upright. Cherry leaned against his leg, breathing hard.
 
-The lead Juggernaut lowered its ramp. A Captain-Prime in full field plate stepped out, scanning the ruined clearing. His gaze passed over the barricade—then stopped on Kael. Surprise crossed his face at the blood soaking the young man's clothes. When his eyes dropped to the white cat pressed against Kael's leg, his eyes flickered for a moment.
+The Juggernaut lowered its ramp. A Captain-Prime in full field plate stepped out, scanning the ruined clearing. His gaze passed over the barricade—then stopped on Kael. Surprise crossed his face at the blood soaking the young man's clothes. When his eyes dropped to the white cat pressed against Kael's leg, his eyes flickered for a moment.
 
-He straightened and raised his voice across the clearing.
+Behind him, framed in the hatch, a Major-Tactical in a plain black coat waited without stepping down. The Juggernaut's hull was his to authorise and no one else's.
+
+Hayase straightened and raised his voice across the clearing.
 
 “I am Captain-Prime Hayase, Second-in-Command of the 14th Relief Detachment, stationed at Joint Base 24 – Kyoto Black Citadel.”
 

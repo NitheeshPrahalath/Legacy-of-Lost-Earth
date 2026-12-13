@@ -115,7 +115,38 @@ The protagonists are a small band of Japanese survivors fighting their way from 
 Visual hierarchy = social hierarchy in 2120 Earth.
 - **Ground (Bikes/Cars):** V-TEK "Drifter" Mk.II (industrial worker's hover-bike), TORRENT-8 (heavy hauler), OMNOVA "Sylph" 900 (sleek corporate pod), AURELIA "Zenith" V-TOL (luxury), AEGIS "Interceptor" Mk-IV (law-enforcement), KESTREL-V APEX (military predator), VEKTOR "Screaming Mantis" RS-9 (exotic purple-lit racer).
 - **Aero-Cruisers:** V-TEK "Hab-Crawler" (boxy micro-van), TORRENT "Nomad" (sporty cruiser), ATLAS "Behemoth" Cargo-Lifter, OMNI-TRANSIT "Leviathan" (public-transit cruiser — repurposed as war transports in Ch 23), OMNOVA "Regalia" (executive luxury, black + gold lines), AGRI-SEC "Ceres" (agricultural), AEGIS "Bastion" (police pursuit), VEKTOR "Wraith" GTR (illegal midnight-races look), AURELIA "Pantheon" (airborne palace), TPV "Juggernaut" Strike-Cruiser (armored assault fortress, twin-plasma cannons).
-- Featured in Ch 23 siege relief: 20 Leviathans (boarding-action paint) + 5 Juggernauts.
+- **Class I central command fortresses:** HRA "Abyss" (800 m, permanent deep-ocean HQ, 24 ICBM tubes, energy batteries, 120,000 m³/day desalination) and OSL "Argus" (1,000 m orbital HQ, stealth, global strike and universal monitoring, satellite mode, direct link to Keystone and SDC Nagano). Both are branch-level equivalents of the SDC at Nagano; hull access **Rank 08 — Theater-General / Theater-Admiral**.
+- **Class II theater command ships:** HRA "Maelstrom" (190 m amphibious command dreadnought, desalination) and OSL "Keystone" (180 m orbital command bastion, kinetic rods). Hull access **Rank 07 — Sector-General / Sector-Admiral**.
+- **Class III platforms:** TPV "Juggernaut" Strike-Cruiser (ground), ASC "Skybreaker" Stratospheric Command Carrier (air, drone mothership), HRA "Kraken" underwater cruiser, HRA "Barracuda" underwater striker, OSL "Comet" space cruiser (lightly armed, survival-focused), OSL "Needle" space striker. Hull access **Rank 03 — Major-Tactical — or above**.
+- **Carried craft (unclassed):** ASC "Shrike" light striker (small air combat vehicle), flown from Skybreakers and forward strips.
+- **ASC performance (2120):** Skybreaker cruises Mach 3.6, dashes Mach 7.2, ceiling 40,000 m; Shrike dashes Mach 3.2, ceiling 30,000 m; Kestrel-V Apex Mach 2.6 at 28,000 m (above the SR-71's sustained-altitude record). All civilian and small vehicles stay under Mach 1.
+- **Branch fleet registries (counts + full dossiers):** `Vehicles/FLEET_TPV.md`, `Vehicles/FLEET_HRA.md`, `Vehicles/FLEET_ASC.md`, `Vehicles/FLEET_OSL.md`.
+
+**Fleet counts (2120):**
+
+| Branch | Hull | Class | In service |
+| ------ | ---- | ----- | ---------- |
+| TPV | Juggernaut Strike-Cruiser | III | 143 |
+| TPV | Leviathan war conversion | — | 1,800 |
+| TPV | Bastion interceptor | — | 12,000 |
+| TPV | Behemoth cargo lifter | — | 4,000 |
+| TPV | VTOL utility | — | 900 |
+| HRA | Abyss deep-ocean fortress | I | 1 |
+| HRA | Maelstrom dreadnought | II | 10 |
+| HRA | Kraken underwater cruiser | III | 24 |
+| HRA | Barracuda underwater striker | III | 96 |
+| ASC | Skybreaker command carrier | III | 45 |
+| ASC | Shrike light striker | — | 480 |
+| ASC | Kestrel-V Apex fighter | — | 220 |
+| OSL | Argus orbital citadel | I | 1 |
+| OSL | Keystone orbital bastion | II | 6 |
+| OSL | Comet space cruiser | III | 22 |
+| OSL | Needle space striker | III | 96 |
+
+- Skybreaker allocation: 18 (one per ASC joint base) + 16 (two per Regional Command) + 5 (Nagano) + 6 (Chitose Branch HQ) = 45.
+- Featured in Ch 23 siege relief: 20 Leviathans (boarding-action paint) + 1 Juggernaut (of the 143 in service).
+- Juggernaut allocation: 3 × 21 TPV joint bases = 63; 5 × 8 Regional Commands = 40; 20 Camp Matsumoto (Branch HQ); 20 SDC Nagano (HQ). Full per-base calculation: `Vehicles/Fleet_Assignments.csv`.
+- HRA Class III hulls are held only at water-adjacent bases (Sasebo, Yokosuka, Tsuruga, Himeji, Naruto, Uruma); OSL assignments are not itemised.
 
 ### 4.6 Medical & weapons tech
 - Medical: sterilization bay, **nanofiller**, **Regeneration Gel**, **Antiseptic Foam**, compact field medical kits (compress patch used on Kael's shoulder, Ch 12).
@@ -177,14 +208,14 @@ Visual hierarchy = social hierarchy in 2120 Earth.
 - **Ch 20** — Sept 15, 15:30 – Oct 15 montage. IRIS narrates history: agriculture failed; Sovereign Nations centralized food; private farming illegal; fruit trees removed; livestock state-owned; regulation of crops; **generations of forgetting**. (Month of training/travel toward Kyoto inside the time skip.)
 - **Ch 21** — Foothills of Mount Myōken, Oct 15 12:30. A town appears ~4 km off through the haze; an elevated roadway, an abandoned hover-bike and other debris mark the edge of civilization.
 - **Ch 22** — Base town at the mountain's foot (header names it "Mountain Foothills Base Town, Kyoto"). The party follows **concentrated mutant-animal activity** to a **massive circular dome shelter** with a partially collapsed, malfunctioning entrance. **15 SDD soldiers in heavy combat suits** hold a defensive ring around it.
-- **Ch 23** — **Kyoto Shelter Complex, 15:40.** (Full reading → §7.) Kael & Cherry are admitted with Ariga leading; 14 soldiers hold the entrance. Three 52-meter floors: (1) hundreds of packed, dying civilians (mutation illness — air/water borne, not Beasts), (2) exhausted survivors, empty nutrient pods, a dead man in the aisle, (3) sealed SDD deck — dead biometric lock, corrupted breakers, one dying comms line. IRIS proposes **spoofing a shelter status report to Kyoto** on her own connection, in the shelter's identity, using the shelter's encryption keys — she needs Kael's explicit approval ("This is not an authorized use of my systems"). Kael says *"Do it."* The transmission leaves. At dusk the animals hit in two waves: the first wave includes a **blade-antlered mutated sika deer** that nearly breaks the line — Kael takes a rake across the right shoulder and kills it with an under-the-chin spear thrust — and the first lull comes at 22:00. The second, larger wave hits shortly before midnight. Relief arrives during that second wave: **20 repurposed Omni-Transit "Leviathan" cruisers + 5 TPV "Juggernaut" Strike-Cruisers** from the Kyoto Black Citadel, carrying 94 combat troops + 40 SDD general personnel. By 00:30 on October 16, the second wave is cleared. A Sub-Prime addresses **"Captain-Prime Ariga"**: *"Kyoto received your shelter's status report."* Ariga and Kael exchange a knowing silence — nobody acknowledges the transmission was never a shelter report. Civilians to be evacuated to the Citadel; shelter to be recommissioned. To Kael: **"Stand down, civilian. Your work here is done."**
+- **Ch 23** — **Kyoto Shelter Complex, 15:40.** (Full reading → §7.) Kael & Cherry are admitted with Ariga leading; 14 soldiers hold the entrance. Three 52-meter floors: (1) hundreds of packed, dying civilians (mutation illness — air/water borne, not Beasts), (2) exhausted survivors, empty nutrient pods, a dead man in the aisle, (3) sealed SDD deck — dead biometric lock, corrupted breakers, one dying comms line. IRIS proposes **spoofing a shelter status report to Kyoto** on her own connection, in the shelter's identity, using the shelter's encryption keys — she needs Kael's explicit approval ("This is not an authorized use of my systems"). Kael says *"Do it."* The transmission leaves. At dusk the animals hit in two waves: the first wave includes a **blade-antlered mutated sika deer** that nearly breaks the line — Kael takes a rake across the right shoulder and kills it with an under-the-chin spear thrust — and the first lull comes at 22:00. The second, larger wave hits shortly before midnight. Relief arrives during that second wave: **20 repurposed Omni-Transit "Leviathan" cruisers + 1 TPV "Juggernaut" Strike-Cruiser** from the Kyoto Black Citadel, carrying 94 combat troops + 40 SDD general personnel. By 00:30 on October 16, the second wave is cleared. A Sub-Prime addresses **"Captain-Prime Ariga"**: *"Kyoto received your shelter's status report."* Ariga and Kael exchange a knowing silence — nobody acknowledges the transmission was never a shelter report. Civilians to be evacuated to the Citadel; shelter to be recommissioned. To Kael: **"Stand down, civilian. Your work here is done."**
 
 ---
 
 ## 7. CURRENT STORY STATE (END OF CH 23)
 
 - **Place:** the clearing outside the Kyoto Shelter Complex, base town at Mount Myōken's foot, just after midnight, October 16, 2120.
-- **Immediate scene:** the battle is over. A relief fleet (5 Juggernauts + 20 Leviathans) from the **Kyoto Black Citadel** is disembarking: 94 combat troops in exoskeleton combat suits, plus 40 SDD general personnel (medics, engineers, logistics), supply crates, and replacement power cells. A Sub-Prime is directing the operation. Civilians (~3,000 surviving shelter inhabitants) are being evacuated to the Citadel.
+- **Immediate scene:** the battle is over. A relief fleet (1 Juggernaut + 20 Leviathans) from the **Kyoto Black Citadel** is disembarking: 94 combat troops in exoskeleton combat suits, plus 40 SDD general personnel (medics, engineers, logistics), supply crates, and replacement power cells. A Sub-Prime is directing the operation. Civilians (~3,000 surviving shelter inhabitants) are being evacuated to the Citadel.
 - **Kael's state:** minor fresh wound (antler rake to the right shoulder), exhausted after fighting without rotating off (re-shafted his spear twice, arms raw); Cherry blood-matted but alive.
 - **IRIS:** just executed an **unauthorized transmission** — a forged shelter status report in Kyoto's channel, built from the shelter's captured encryption keys, sent over her own connection. Only Kael (and by implication Ariga's guess) knows. This is a live liability.
 - **The party:** Ariga & the 14 SDD other ranks, the survivor group (Tanaka's son Nakamura, Maya, Emily, Hirota Ren, others), ~3,000 civilians, and the relief force. Tanaka's condition (gravely wounded at the Yodo, Ch 12) is unresolved on-page.
@@ -233,7 +264,7 @@ Visual hierarchy = social hierarchy in 2120 Earth.
 ### 9.2 Working rules for new chapters
 - Single-occurrence numbers/names are canon by default. On conflict between a lore doc and chapter text, **chapter text wins**.
 - `.md` chapter files are the canonical drafts; keep `.docx` exports in sync when time permits.
-- New hard numbers (distances, stats, counts, dates) — keep a mental ledger; a fresh session must not contradict Ch 19's stat report or the Ch 23 fleet numbers (5 Juggernauts / 20 Leviathans / 94 combat + 40 SDD general personnel / ~3,000 civilians).
+- New hard numbers (distances, stats, counts, dates) — keep a mental ledger; a fresh session must not contradict Ch 19's stat report or the Ch 23 fleet numbers (1 Juggernaut / 20 Leviathans / 94 combat + 40 SDD general personnel / ~3,000 civilians).
 
 ### 9.3 Known intentionally-ignored inconsistencies (DO NOT "fix")
 1. **Infernal Phoenix (Nachi Waterfall) territory / Ch 18's ≥100 km destruction radius** — Ch 18's radius is correct and intentional. The prelude's "100km2 area" is not a competing radius figure. Do not reconcile or edit.

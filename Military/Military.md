@@ -867,6 +867,70 @@ This provides the basic relationship between organizational scale and command ra
 
 ---
 
+# IX-B. CLASSED STRATEGIC PLATFORM ACCESS
+
+Some vehicles are not equipment. They are mobile command nodes: each carries theater-grade communications, strategic fires, a fusion plant, and an embarked staff. The SDD sorts them into classes.
+
+| Class | Definition | Current hulls | Minimum access |
+| ----- | ---------- | ------------- | -------------- |
+| **I** | Central Command Fortress. Permanent headquarters, 7,000+ crew, strategic fires, national-level communications. | HDV "Abyss" (HRA), OSV "Argus" (OSL) | **Rank 08** |
+| **II** | Theater command ship. Multi-domain command and power projection; the largest mobile hull below a fortress. | HRA "Maelstrom", OSL "Keystone" | **Rank 07** |
+| **III** | Mobile command and assault platform. | TPV "Juggernaut", ASC "Skybreaker", HRA "Kraken", HRA "Barracuda", OSL "Comet", OSL "Needle" | **Rank 03** |
+
+The Shrike is a carried craft, not a classed platform: its crews are qualified aircrew, and its weapons release under the authority of the parent vessel.
+
+## Class I — The Rank 08 Rule
+
+**A Class I fortress may only be accessed by personnel of Rank 08 — Theater-General / Theater-Admiral — or above.**
+
+It is the highest hull-access threshold in the SDD short of the SDC itself, because a Class I fortress *is* a command headquarters that happens to move. It applies to the hull, the command deck, the communications crypt, the magazines, and the release of strategic fires. Below Rank 08, personnel may be aboard only as embarked crew with a named sponsor, confined to the habitat sections.
+
+The two Class I fortresses report directly to the Supreme Defense Command at Nagano, in the same channel as the SDC itself. Their commanders hold Rank 09 — High Admiral for the HRA fortress, High General for the OSL citadel.
+
+## Class II — The Rank 07 Rule
+
+**A Class II theater command ship may only be accessed by personnel of Rank 07 — Sector-General / Sector-Admiral — or above.**
+
+The Maelstrom and the Keystone are the largest hulls below the fortresses: a 190 m amphibious command dreadnought and a 180 m orbital bastion. Both are commanded by a Sector-General and carry a theater staff. Officers below Rank 07 may be aboard only as embarked staff or crew, and may not take command, authorise fires, or open a sealed deck.
+
+## Class III — The Rank 03 Rule
+
+**A Class III platform may only be accessed by personnel of Rank 03 — Major-Tactical — or above.**
+
+This applies to:
+
+* boarding the hull (ramp, airlock, side hatches)
+* command authority over the vessel
+* authorisation of any weapon release
+* access to the reactor, capacitor bank, and magazines
+* access to the CIC, bridge, and strategic communications
+* override of any unit-locked or sealed compartment
+
+No Rank 02 — Captain-Prime — or below may take the helm, authorise fires, or open a sealed deck, regardless of branch or seniority within their own unit. A Captain-Prime may be aboard in command of embarked troops, but the platform itself answers to a Major-Tactical.
+
+## Enforcement
+
+* **Rank and clearance are read together.** A badge that clears Level 2 but holds only Rank 02 will open a troop hatch and nothing else.
+* **DNA locks.** Yokes, fire consoles, and cabin cradles are DNA-locked to their assigned operator.
+* **Every deck hatch logs.** Attempts, successes, and refusals are written to Command-00. A refused hatch is an administrative event, not a quiet one.
+* **Unit-locked compartments.** Every troop cabin, exosuit cradle, and personal locker is keyed to the unit and soldier assigned to it. A Marine cannot open an ASC cabin; an officer cannot draw another soldier's armour without a two-key override.
+* **Guest access.** A civilian or lower-ranked visitor may board only on a logged temporary authorisation sponsored by a Rank 03+ officer. The guest badge is amber, the command deck and magazines remain sealed for the duration, and the sponsor carries the liability.
+
+## Fleet registers
+
+Hull counts and the full dossiers are kept by branch:
+
+| Registry | Branch | Class I | Class II | Class III |
+| -------- | ------ | ------- | -------- | --------- |
+| `Vehicles/FLEET_TPV.md` | TPV | — | — | 143 Juggernaut |
+| `Vehicles/FLEET_HRA.md` | HRA | 1 Abyss | 10 Maelstrom | 24 Kraken, 96 Barracuda |
+| `Vehicles/FLEET_ASC.md` | ASC | — | — | 45 Skybreaker |
+| `Vehicles/FLEET_OSL.md` | OSL | 1 Argus | 6 Keystone | 22 Comet, 96 Needle |
+
+Per-base Juggernaut assignment (3 per TPV joint base, 5 per Regional Command, 20 Branch HQ, 20 Nagano) is itemised in `Vehicles/Fleet_Assignments.csv`. HRA Class III hulls are listed there only for water-adjacent bases; OSL assignments are not itemised.
+
+---
+
 # X. THE SDD MASTER BADGE
 
 # THE DIAMOND PARALLAX BADGE

@@ -1,0 +1,348 @@
+LEGACY OF LOST EARTH — VEHICLE VISUAL BIBLE
+IMAGE-GENERATION PROMPTS FOR ALL CLASSED PLATFORMS AND CARRIED CRAFT
+Year 2120 | SDD military hardware | Canon reference: Vehicles/FLEET_TPV.md, FLEET_HRA.md, FLEET_ASC.md, FLEET_OSL.md, description.md
+
+====================================================================
+HOW TO USE
+====================================================================
+
+Each entry has three parts:
+  1. DESCRIPTION — physical facts (scale, silhouette, materials, markings).
+  2. IMAGE PROMPT — paste this into the image model. It is self-contained.
+  3. NEGATIVE — what to suppress.
+
+Shared house style for the whole fleet:
+  - Photorealistic industrial concept art, not cartoon, not anime.
+  - Late-21st-century military hardware: welded plate, exposed conduit, patched paint.
+  - Every hull is visibly used: scuffs, heat staining, replacement panels, micrometeorite pitting.
+  - Lighting is overcast, dawn, or hard vacuum sunlight. No hero glow, no lens flares.
+  - Colours stay muted: graphite, deep navy, gunmetal, bone white, with one thin accent light per hull.
+  - Show scale with tiny human figures, deck crew, or ground vehicles.
+
+Global negative prompt:
+  "cartoon, anime, toy, plastic, chrome, glowing neon outline, sci-fi energy shields,
+  floating magic, oversaturated, lens flare, text, watermark, logo, low detail, blurry"
+
+====================================================================
+01 — TPV "JUGGERNAUT" STRIKE-CRUISER
+====================================================================
+Branch: TPV | Class III | 68.0 m long x 32.0 m wide x 18.0 m tall | hover clearance 8.0 m
+Role: heavy mechanised infantry transport and frontline assault fortress
+
+Description:
+  A hovering fortress shaped like a building that decided to move. The hull is a wedge of
+  overlapping graphite armour plates, each one layered over the next like the scales of an
+  armoured animal, so every angle reads as ridge after ridge rather than a flat panel. The
+  plates sit on shock frames; the gaps between them are deliberate vents, drains, and sensor
+  housings. A thin blue light strip runs the length of the lower edge and spills onto the
+  ground. The front is a blunt reinforced prow with a heavy armour brow over cockpit glass.
+  The rear narrows to a ramp that lowers like a drawbridge, flanked by smaller hatches for
+  quadruped machines. The dorsal spine carries a twin-plasma cannon in a low turret with a
+  cluster of targeting optics beneath and a ring of point-defence pods around the base.
+  Flush missile cells grid the rear deck. Underneath, a gravity-shear field makes the air
+  shimmer and bend; nothing mechanical touches the ground.
+
+IMAGE PROMPT:
+  "Photorealistic military concept render of a 68-metre hovering armoured assault fortress,
+  colossal wedge-shaped hull built from overlapping dark graphite armour plates like scales,
+  blunt reinforced prow with a heavy armour brow over narrow cockpit glass, low dorsal turret
+  with twin fat plasma cannon barrels, ring of small point-defence pods, flush missile-cell
+  grid on the rear deck, rear loading ramp lowered like a drawbridge, thin blue light strip
+  along the lower hull edge spilling onto wet ground, hovering eight metres above a ruined
+  highway on a shimmering gravity-shear field, tiny soldiers in exoskeleton suits at its base
+  for scale, overcast dawn, cold desaturated palette, ultra-detailed industrial surface with
+  scuffs and heat staining, cinematic three-quarter front view, 50mm lens"
+
+NEGATIVE: "wheels, tracks, tank treads, smooth sci-fi hull, chrome, energy shield bubble"
+
+====================================================================
+02 — HRA "ABYSS" DEEP-OCEAN COMMAND FORTRESS
+====================================================================
+Branch: HRA | Class I | 800 m long | 7,000 permanent crew | permanent submerged deployment
+Role: branch headquarters, strategic deterrent, deep-ocean command
+
+Description:
+  Eight hundred metres of flattened teardrop, ridged along the top and covered in hundreds of
+  anechoic tiles in slightly different shades where they have been replaced. No sail, no tower,
+  no lights. A low dorsal spine runs the aft two-thirds of the hull. The nose carries a ring of
+  passive sonar apertures set flush into the skin. Four shrouded pump-jets taper out of the tail.
+  To a passing sonar it reads as a seamount, and that is the point. Interior pressure vessels —
+  a central sphere, six cylinders, a connecting spine — sit inside a hydrodynamic shell with
+  seawater in the gaps. The command sphere has no windows, only a sonar dome above and a glass
+  floor over black water.
+
+IMAGE PROMPT:
+  "Photorealistic deep-sea documentary render of an 800-metre submarine fortress, flattened
+  teardrop hull with a low dorsal spine along the aft two-thirds, skin covered in hundreds of
+  patched anechoic tiles in subtly different dark greys, ring of flush passive sonar apertures
+  around the blunt nose, four shrouded pump-jets at the tapered tail, no sail and no lights,
+  drifting in absolute black water at 3,000 metres, faint teal bioluminescent particles,
+  one narrow shaft of survey light raking along the hull revealing rivets and tile seams,
+  immense scale, tiny submersible with floodlights in the foreground for comparison,
+  cold, silent, ominous mood, ultra-detailed"
+
+NEGATIVE: "windows, portholes, conning tower, propellers, bright colours, sunny water, fish"
+
+====================================================================
+03 — HRA "MAELSTROM" AMPHIBIOUS COMMAND DREADNOUGHT
+====================================================================
+Branch: HRA | Class II | 190 m long | 74,000 t | 300 crew | 60,000 m3/day desalination
+Role: offshore command fortress, water infrastructure control, amphibious support
+
+Description:
+  Long and low, shaped like a wave caught just before it breaks. The bow is a single curved
+  blade, and the hull behind it steps back in long horizontal decks, each slightly inset, so
+  the whole ship reads as a series of lines rather than a mass. Almost nothing is vertical;
+  even the bridge is a flattened wedge pressed into the superstructure. Deep navy paint, broken
+  by a single teal line at the waterline and along the flight deck edge. A sixty-metre ribbed
+  intake grille sits in the flank like a gill of something enormous, and heat haze rises off
+  the discharge ports at the stern. Aft is a flat flight deck wide enough for two VTOL craft,
+  with a retractable hangar lip. Beneath the stern, an inward-opening flooded dock holds four
+  submersible cradles and one cruiser berth. Forward of the superstructure: a sensor mast, two
+  155 mm railguns in shielded barbettes, vertical launch cells flush in the deck.
+
+IMAGE PROMPT:
+  "Photorealistic naval concept render of a 190-metre amphibious command dreadnought, long low
+  hull shaped like a wave frozen before it breaks, curved blade bow, hull stepping back in long
+  horizontal decks with almost no vertical surfaces, flattened wedge bridge, deep navy paint
+  with one thin teal stripe at the waterline, enormous sixty-metre ribbed intake grille set in
+  the flank like a gill, heat haze rising from stern discharge ports, flat aft flight deck with
+  two VTOL utility craft, two shielded 155 mm railgun barbettes forward, flush vertical launch
+  cells, anchored offshore at grey dawn with a misty coastline behind, desalination pipes running
+  to shore, deck crew in colour-coded vests for scale, weathered salt-stained steel, cinematic
+  broadside view"
+
+NEGATIVE: "sails, tall masts, cruise ship, white hull, glass skyscraper superstructure"
+
+====================================================================
+04 — HRA "KRAKEN" UNDERWATER CRUISER
+====================================================================
+Branch: HRA | Class III | 96 m long | 60 crew | 90-day endurance
+Role: underwater escort, sea denial, anti-submarine hunting
+
+Description:
+  The only HRA submersible with a sail, and the sail is a low swept fin faired into the hull
+  rather than a tower, adding almost nothing to the side silhouette. The hull is a long cylinder
+  with a rounded nose and tapered tail, finished in dark blue-grey tiles. Twelve vertical launch
+  cells sit in two rows along the dorsal spine behind the sail, hatches flush with the hull.
+  Forward of the sail, eight torpedo doors are arranged in two banks of four. The tail carries
+  a shrouded pump-jet, four control fins, and a towed-array housing on the upper stern like a
+  small hump. Clean, quiet, and meant to be.
+
+IMAGE PROMPT:
+  "Photorealistic submarine concept render of a 96-metre underwater cruiser, long cylindrical
+  hull with rounded nose and tapered tail in dark blue-grey tiles, low swept fin sail faired
+  into the hull, two rows of six flush vertical launch cell hatches along the dorsal spine,
+  eight torpedo doors in two banks of four forward of the sail, shrouded pump-jet and four
+  control fins at the tail, towed array housing hump on the upper stern, cruising at periscope
+  depth in deep blue-green water, rippling caustic light on the hull from above, faint hull
+  number stencilled in low-visibility grey, cold and clinical mood, three-quarter view"
+
+NEGATIVE: "conning tower, periscope, shiny metal, rust, diesel exhaust, bright yellow submarine"
+
+====================================================================
+05 — HRA "BARRACUDA" UNDERWATER STRIKER
+====================================================================
+Branch: HRA | Class III | 24 m long | 2 crew | 36-hour endurance
+Role: picket, anti-submarine screen, single torpedo run, special operations delivery
+
+Description:
+  A flattened teardrop with a blunt nose and a long taper aft, twenty-four metres of dark grey
+  hull with no tower and almost no profile, covered in the same worn anechoic tiles as the
+  Abyss. Two small windows sit at the nose, more for the crew than for visibility. Four torpedo
+  doors are slots along the flanks, flush and nearly invisible. The pump-jet at the tail is
+  shrouded in a ring of composite. A single retractable mast — sensors, communications, snorkel —
+  rises for a few seconds and vanishes. Crew call it "the blink."
+
+IMAGE PROMPT:
+  "Photorealistic render of a 24-metre two-crew underwater strike craft, flattened teardrop
+  hull with a blunt nose and long taper aft, dark grey patched anechoic tiles, no sail and
+  almost no profile, two small narrow windows at the nose, four nearly invisible flush torpedo
+  door slots along the flanks, composite-shrouded pump-jet ring at the tail, one thin retractable
+  sensor mast raised a few centimetres, moving silently through dark green coastal water with
+  suspended silt, diver with a torch beside it for scale, subdued lighting, tense mood"
+
+NEGATIVE: "cockpit canopy bubble, fins, propeller, bright markings, cartoon fish shape"
+
+====================================================================
+06 — ASC "SKYBREAKER" STRATOSPHERIC COMMAND CARRIER
+====================================================================
+Branch: ASC | Class III | 150 m long | 190 m wingspan | 150 crew | 40,000 m ceiling
+Role: airborne command carrier, drone mothership, air-battle management
+
+Description:
+  No fuselage. A single flying wing, a hundred and ninety metres across, with no vertical
+  surfaces anywhere, looking less like an aircraft than a blade sharpened on both sides and
+  left in the sky. The centrebody swells into a low dorsal spine, the only raised structure.
+  The wings taper to knife edges; the trailing edge steps in shallow notches where control
+  surfaces and drone recovery ports sit. Matte graphite skin, almost featureless except for
+  intake grilles along the wing roots and launch rails recessed into the underside. A pale cyan
+  light strip runs the length of each leading edge. From below it reads as one dark triangle.
+  When the bays open, the wings seem to split along seams that were invisible a moment before.
+
+IMAGE PROMPT:
+  "Photorealistic aviation concept render of a 190-metre-wingspan flying-wing command carrier,
+  no fuselage and no vertical tail surfaces, single vast dark triangle with knife-edge wings,
+  low swollen dorsal spine as the only raised structure, stepped notches and drone recovery
+  ports along the trailing edge, matte graphite skin with intake grilles at the wing roots,
+  recessed launch rails under the wings, thin pale cyan light strip along each leading edge,
+  open underside bay doors revealing drone cradles, flying at 30,000 metres above a sea of
+  cloud at sunrise, tiny escort fighters nearby for scale, cold high-altitude light"
+
+NEGATIVE: "cockpit canopy, jet engines under wings, vertical stabiliser, bomber fuselage, chrome"
+
+====================================================================
+07 — ASF "SHRIKE" LIGHT STRIKER
+====================================================================
+Branch: ASC (carried) | 11.5 m long | 8.4 m wingspan | 1 crew | Mach 3.2 dash
+Role: cheap networked swarm fighter, escort, armed reconnaissance, close air support
+
+Description:
+  Small enough to be mistaken for a drone until someone climbs in. A sharp little delta with
+  a pair of canards near the nose and a single canted tail, all angles and no curves. Narrow
+  fuselage, low cockpit blister set well back, engine intake on the spine like a raised scar.
+  Dark graphite skin with pale cyan identification strips along the wing roots. Panels fit, but
+  not perfectly. Landing gear is three thin struts. Hardpoints are visible, ugly, and always in
+  use. It looks like what it is: a weapon built to a price, in a hurry, by people who expected
+  to lose some.
+
+IMAGE PROMPT:
+  "Photorealistic render of an 11.5-metre single-seat light strike fighter, sharp compact delta
+  wing with small forward canards and one canted tail fin, narrow fuselage, low rear-set cockpit
+  blister, raised dorsal engine intake like a scar, dark graphite skin with thin pale cyan
+  identification strips at the wing roots, four loaded hardpoints with visible missiles, three
+  thin landing-gear struts, parked on a cracked concrete forward strip at dawn with ground crew
+  and fuel hoses, utilitarian and slightly worn, no glamour, low angle three-quarter view"
+
+NEGATIVE: "stealth sci-fi jet, glowing engine, chrome, twin tails, large bomber"
+
+====================================================================
+08 — OSL "ARGUS" ORBITAL COMMAND CITADEL
+====================================================================
+Branch: OSL | Class I | 1,000 m long | 7,000 crew + 3,000 transient | permanent orbit
+Role: orbital headquarters, stealth surveillance, global strike, satellite relay to Keystone and Nagano
+
+Description:
+  One kilometre of dark machinery: a segmented spine, three pale habitat rings turning at
+  different points, a crown of sensor domes at the head, and six radiator panels unfolding aft.
+  The skin is layer over layer of plate, each absorbing or scattering a different energy, so
+  that in sunlight the hull looks matte and dead and in the dark it looks like a hole in the sky.
+  Four Keystone docking cradles hang under the ventral spine. Running dark, it turns its
+  radiators edge-on, kills every light, and scatters decoy drones. Inside: the Well, a sunken
+  amphitheatre where the commander looks down at the Earth, and the Panopticon, a deck of screens
+  watching the whole planet at once.
+
+IMAGE PROMPT:
+  "Photorealistic orbital concept render of a one-kilometre military space citadel, long
+  segmented dark spine with three pale rotating habitat rings at different points, crown of
+  sensor domes at the forward head, six huge radiator panels unfolding aft like dead wings,
+  layered matte plate armour that absorbs light, four docking cradles beneath the ventral spine,
+  running dark with every light extinguished, seen against the black limb of Earth at night with
+  city lights far below, a thin crescent of sun catching one edge of the hull, no glowing engines,
+  immense scale, cold and silent, ultra-detailed greebles"
+
+NEGATIVE: "starship enterprise, glowing blue warp nacelles, smooth white hull, space opera"
+
+====================================================================
+09 — OSL "KEYSTONE" ORBITAL COMMAND BASTION
+====================================================================
+Branch: OSL | Class II | 180 m spine | 200 crew | 0.3 g ring | 400-900 km orbit
+Role: orbital command node, kinetic strike magazine, logistics depot, satellite hospital
+
+Description:
+  A machine that grew. The core is a single spine — a hundred and eighty metres of segmented
+  cylinder in dark blue, wrapped in handrails and conduit runs — with a pale habitat ring mounted
+  two-thirds along it, turning slowly. Two Comet cruisers ride in external dorsal cradles and
+  four Needle strikers cling to rails around the forward spine. Four long radiator panels unfold
+  from the spine, silver on one side and matte black on the other, always hunting for shade.
+  Everything is asymmetric: a docking cradle juts out on one side, a magazine cluster sits on
+  the other, drop-pod bays hang beneath the forward spine like the teeth of a jaw. Violet status
+  lights run along every edge; the whole structure is dusted with micrometeorite pitting. Not
+  beautiful — a cathedral built out of plumbing, radiators, and weapons.
+
+IMAGE PROMPT:
+  "Photorealistic orbital render of a 180-metre military space station bastion, segmented dark
+  blue cylindrical spine wrapped in handrails and conduits, one pale habitat ring two-thirds
+  along turning slowly, two small space cruisers docked in external dorsal cradles, four
+  interceptor craft on forward rails, four long radiator panels silver on one face and black on
+  the other, asymmetric docking cradle on one side and magazine cluster on the other, drop-pod
+  bay doors beneath the forward spine, violet status lights along every edge, micrometeorite
+  pitting on the plating, hard unfiltered sunlight from one side and absolute black shadow on
+  the other, Earth's horizon behind, used and practical, ultra-detailed"
+
+NEGATIVE: "smooth ring station, glowing hologram, clean white NASA look, symmetry, lens flare"
+
+====================================================================
+10 — OSL "COMET" SPACE CRUISER
+====================================================================
+Branch: OSL | Class III | 120 m long | 40 crew | 3-year endurance | 9 km/s delta-v
+Role: long-duration patrol, escort, search and rescue, courier
+Note: deliberately under-armed — built to survive, not to duel.
+
+Description:
+  A tool rather than a weapon. A central spine with a spherical command module at the forward
+  end and a cluster of cylindrical tanks aft. Two habitat modules bulge from the spine like
+  saddlebags, each wrapped in white thermal blanketing that has yellowed with age. Four long
+  radiators extend from the mid-body, silver on one face, black on the other. A single light
+  railgun runs along the dorsal line, its barrel almost as long as the forward module, and two
+  point-defence turrets sit on the flanks like small patient eyes. The hull is shielded rather
+  than armoured: spaced ceramic, aluminium, and Kevlar layers, the outer layer deliberately
+  sacrificial, pitted everywhere and patched with sprayed ceramic the colour of bone. No
+  aerodynamic shaping — the Comet has never entered an atmosphere and never will.
+
+IMAGE PROMPT:
+  "Photorealistic space vehicle render of a 120-metre long-duration patrol cruiser, central
+  spine with a spherical command module forward and clustered cylindrical fuel tanks aft, two
+  habitat modules like saddlebags wrapped in yellowed white thermal blanketing, four long
+  radiators silver on one side and black on the other, one slender dorsal railgun barrel almost
+  as long as the forward module, two small point-defence turrets on the flanks, Whipple shield
+  plating pitted by micrometeorites and patched with bone-coloured sprayed ceramic, no
+  aerodynamic shape, crossing a debris field in hard sunlight, utilitarian and patched, tiny
+  crew figure on a spacewalk for scale"
+
+NEGATIVE: "sleek fighter, wings, glowing engines, chrome, atmospheric flight"
+
+====================================================================
+11 — OSL "NEEDLE" SPACE STRIKER
+====================================================================
+Branch: OSL | Class III | 18 m long | 2 crew | 14-hour endurance | external rail launch
+Role: short-range interceptor, screen, inspection, emergency escape
+
+Description:
+  Almost all engine and weapon, with a small crew capsule bolted between them. A narrow cylinder
+  with a pointed nose, two stubby fins, and a cluster of four thruster bells at the tail. The
+  cockpit is a bubble set forward of the midpoint, giving a wide field of view and no protection
+  worth mentioning. Two missile pods sit on the flanks, and a rotary cannon is mounted under the
+  nose. It carries only a small dorsal radiator strip, because it is not meant to be away from
+  its dock for long. It runs hot, and everyone who flies one knows it. The hull is white — not
+  for stealth, but so a rescue crew can find it against the black.
+
+IMAGE PROMPT:
+  "Photorealistic render of an 18-metre two-seat space interceptor, narrow cylinder with a
+  pointed nose, two stubby fins and a cluster of four thruster bells at the tail, large bubble
+  cockpit set forward of the midpoint, two missile pods on the flanks, rotary cannon under the
+  nose, small dorsal radiator strip, plain white hull marked with low-visibility grey rescue
+  stripes, clinging to an external launch rail on the spine of a larger station, hard vacuum
+  sunlight and deep shadow, propellant frost venting from a port, cramped and dangerous,
+  ultra-detailed"
+
+NEGATIVE: "wings, aerodynamic fighter, glowing thrust, dark stealth paint, sleek curves"
+
+====================================================================
+QUICK REFERENCE — ONE-LINE SILHOUETTES
+====================================================================
+Juggernaut   : hovering scaled wedge, blunt brow, twin plasma turret, blue underglow
+Abyss        : 800 m tile-covered teardrop seamount, no sail, four shrouded pump-jets
+Maelstrom    : 190 m wave-shaped dreadnought, gill intake, teal waterline, aft flight deck
+Kraken       : 96 m blue-grey cylinder, low swept fin sail, two rows of VLS hatches
+Barracuda    : 24 m flat teardrop, no tower, four flush torpedo slots, pump-jet ring
+Skybreaker   : 190 m graphite flying wing, no verticals, cyan leading-edge strips
+Shrike       : 11.5 m angular delta, canards, canted tail, visible hardpoints
+Argus        : 1 km black spine, three pale rings, six radiators, running dark
+Keystone     : 180 m blue spine, one ring, four silver/black radiators, violet lights
+Comet        : 120 m spine-and-saddlebags, bone-patched shielding, single railgun
+Needle       : 18 m white cylinder, bubble cockpit, four thruster bells, missile pods
+
+====================================================================
+END OF FILE
+====================================================================

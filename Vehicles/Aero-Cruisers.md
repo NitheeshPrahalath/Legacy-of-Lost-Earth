@@ -101,9 +101,9 @@ The "Aero-Cruiser" classification encompasses all multi-point magnetic levitatio
 
 * **Model Name:** Aurelia "Pantheon" Flight-Yacht
 * **Purpose:** Transporting the absolute global elite (Class 1) between Eden Enclaves and command centers.
-* **Description:** It does not drive; it flies. A massive, teardrop-shaped vessel coated in radar-absorbent metamaterials. The interior is a palatial suite featuring real wood, silk, and a fully organic wet-bar. It utilizes an Aero-Plasma Deflector Cone to break the sound barrier without creating a sonic boom over the city.
+* **Description:** It does not drive; it flies. A massive, teardrop-shaped vessel coated in radar-absorbent metamaterials. The interior is a palatial suite featuring real wood, silk, and a fully organic wet-bar. It uses an Aero-Plasma Deflector Cone to ride just under the sound barrier without creating a sonic boom over the city.
 * **Energy Required:** Military-grade Helium-3 Fusion Core.
-* **Top Speed:** Mach 1.1 (1,350 km/h).
+* **Top Speed:** Mach 0.95 (about 1,160 km/h).
 * **Cost:** 12 Million Global Credits.
 * **Gov Controlled:** It *is* the government.
 * **Illegal Mods:** None. Modifying a Pantheon is considered treason.
@@ -111,10 +111,10 @@ The "Aero-Cruiser" classification encompasses all multi-point magnetic levitatio
 ## 10. The Main Battle Cruiser (Military / TPV)
 
 * **Model Name:** TPV "Juggernaut" Strike-Cruiser
-* **Purpose:** Heavy mechanized infantry transport and frontline border assault.
-* **Description:** A hovering fortress. It carries 12 heavily armed Conscript-Sentinels and is equipped with a roof-mounted twin-plasma cannon. It uses localized gravity-shearing fields to crush obstacles (or enemy vehicles) beneath it as it hovers.
+* **Purpose:** Heavy mechanized infantry transport, mobile battalion command, and frontline border assault.
+* **Description:** A hovering fortress. It carries a full company—50+ troops, each with a private cabin and a unit-locked exosuit cradle—and is equipped with a roof-mounted twin-plasma cannon plus automated point-defence batteries. It uses localized gravity-shearing fields to crush obstacles (or enemy vehicles) beneath it as it hovers. Its interior is a four-deck mobile base: CIC, field hospital, mess and galley, rest area, meeting cabin, and a 64-frame exosuit hangar. (Full interior: `Vehicles/description.md`.)
 * **Energy Required:** Military Micro-Fusion Core.
 * **Top Speed:** Mach 1.4 (1,700 km/h). *Note: At this speed, it deploys a forward kinetic-shield to survive atmospheric friction, turning it into a supersonic battering ram.*
 * **Cost:** 850 Million Global Credits.
 * **Gov Controlled:** Absolute military asset.
-* **Illegal Mods:** None. All weapons and steering yokes are DNA-locked to authorized Sub-Primes or higher.
+* **Illegal Mods:** None. All weapons, deck hatches, and steering yokes are DNA- and rank-locked. **Hull access is restricted to Rank 03 — Major-Tactical — or above.**

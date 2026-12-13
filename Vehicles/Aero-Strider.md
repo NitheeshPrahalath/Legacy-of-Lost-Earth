@@ -98,8 +98,8 @@ The civilian transit ecosystem is strictly stratified. Movement is a privilege, 
 * **Appearance:** Forged from Programmable Magneto-Rheological Smart-Alloy. Retractable aerodynamic winglets. Uses chameleon metamaterials for active optic and thermal cloaking.
 * **Technology/Power Source:** Micro-Fusion Isotope Core (Helium-3 / Deuterium).
 * **Performance:**
-* *Normal Top Speed:* Mach 1.2 (1,470 km/h).
-* *Hover Altitude:* Up to 5,000 meters (True flight).
+* *Normal Top Speed:* Mach 2.6 (about 2,800 km/h at altitude).
+* *Hover Altitude:* Up to 28,000 meters (true flight; sub-orbital hop ceiling).
 * **Cost:** 450 Million Global Credits.
 * **Who Can Own It:** Sovereign State Military tier 1 operatives.
 * **Illegal Modifications:** Black-market "Neuromancers" attempt to slice the haptic helmet to allow non-military minds to interface with the steering, often resulting in fatal cerebral hemorrhaging.
@@ -438,7 +438,7 @@ Aspect ratio: 16:9.
 
 ### The Phantom — Military / Top Tier
 
-The dossier places the Kestrel-V Apex beyond the civilian hierarchy: a stealth reconnaissance/sub-orbital flight bike using programmable magneto-rheological smart-alloy, retractable winglets, chameleon metamaterials, micro-fusion power, Mach 1.2 speed and flight up to 5,000 meters.
+The dossier places the Kestrel-V Apex beyond the civilian hierarchy: a stealth reconnaissance/sub-orbital flight bike using programmable magneto-rheological smart-alloy, retractable winglets, chameleon metamaterials, micro-fusion power, Mach 2.6 speed and flight up to 28,000 meters.
 
 Create an epic cinematic photorealistic image of the Kestrel-V Apex, a top-tier 2120 military sub-orbital mag-lev flight bike designed for stealth reconnaissance and high-altitude border patrol.
 

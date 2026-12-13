@@ -1,0 +1,51 @@
+﻿Section,Branch,Level,Command_ID,Location,Region,Prefecture,Vehicle,Class,Per_Unit,Units,Subtotal,Calculation,Notes
+A - Juggernaut assignment,TPV,Joint Base,JB-01,Chitose Joint Fortress,Hokkaido,Hokkaido,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-03,Kitakami Base,Tohoku,Iwate,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-04,Sendai Fortress,Tohoku,Miyagi,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-05,Daisen Base,Tohoku,Akita,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-06,Tendo Base,Tohoku,Yamagata,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-07,Koriyama Base,Tohoku,Fukushima,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-11,Kumagaya Logistics Base,Kanto,Saitama,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-12,Maebashi Mountain Base,Kanto,Gunma,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-13,Utsunomiya Armored Base,Kanto,Tochigi,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-19,Matsumoto Mountain Fortress,Chubu,Nagano,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-21,Seki Armored Arsenal,Chubu,Gifu,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-23,Nagoya Command Complex,Chubu,Aichi,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-25,Sakai Logistics Fortress,Kansai,Osaka,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-27,Hikone Defense Base,Kansai,Shiga,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-31,Higashihiroshima Fortress,Chugoku,Hiroshima,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-32,Kurashiki Logistics Base,Chugoku,Okayama,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-34,Kurayoshi Defense Base,Chugoku,Tottori,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-36,Toon Military Complex,Shikoku,Ehime,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-40,Iizuka Defense Base,Kyushu,Fukuoka,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-41,Tosu Logistics Base,Kyushu,Saga,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-43,Kikuyo Military Fortress,Kyushu,Kumamoto,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Regional Command,Regional Command-01,Chitose Joint Fortress,Hokkaido,Hokkaido,"TPV ""Juggernaut""",III,5,1,5,5 per Regional Command x 1 command = 5,Regional manoeuvre group
+A - Juggernaut assignment,TPV,Regional Command,Regional Command-02,Sendai Fortress,Tohoku,Miyagi,"TPV ""Juggernaut""",III,5,1,5,5 per Regional Command x 1 command = 5,Regional manoeuvre group
+A - Juggernaut assignment,TPV,Regional Command,Regional Command-03,Tachikawa Strategic Base,Kanto,Tokyo,"TPV ""Juggernaut""",III,5,1,5,5 per Regional Command x 1 command = 5,Regional manoeuvre group
+A - Juggernaut assignment,TPV,Regional Command,Regional Command-04,Nagoya Command Complex,Chubu,Aichi,"TPV ""Juggernaut""",III,5,1,5,5 per Regional Command x 1 command = 5,Regional manoeuvre group
+A - Juggernaut assignment,TPV,Regional Command,Regional Command-05,Kyoto Strategic Fortress,Kansai,Kyoto,"TPV ""Juggernaut""",III,5,1,5,5 per Regional Command x 1 command = 5,Regional manoeuvre group
+A - Juggernaut assignment,TPV,Regional Command,Regional Command-06,Higashihiroshima Fortress,Chugoku,Hiroshima,"TPV ""Juggernaut""",III,5,1,5,5 per Regional Command x 1 command = 5,Regional manoeuvre group
+A - Juggernaut assignment,TPV,Regional Command,Regional Command-07,Toon Military Complex,Shikoku,Ehime,"TPV ""Juggernaut""",III,5,1,5,5 per Regional Command x 1 command = 5,Regional manoeuvre group
+A - Juggernaut assignment,TPV,Regional Command,Regional Command-08,Kikuyo Military Fortress,Kyushu,Kumamoto,"TPV ""Juggernaut""",III,5,1,5,5 per Regional Command x 1 command = 5,Regional manoeuvre group
+A - Juggernaut assignment,TPV,Branch HQ,Branch Command-01,Camp Matsumoto,Chubu,Nagano,"TPV ""Juggernaut""",III,20,1,20,20 held at TPV Branch HQ = 20,"Depot, refit, and school hulls"
+A - Juggernaut assignment,TPV,Supreme HQ,Command-00,Nagano Strategic Citadel,Chubu,Nagano,"TPV ""Juggernaut""",III,20,1,20,20 held at SDC Nagano = 20,Supreme Commander's reserve
+A - Juggernaut assignment,TPV,TOTAL,,All TPV,,,"TPV ""Juggernaut""",III,,31,143,(3 x 21 bases) + (5 x 8 commands) + 20 + 20 = 63 + 40 + 20 + 20 = 143,Matches fleet registry FLEET_TPV.md
+B - Other TPV vehicles (x10),TPV,Fleet establishment,TPV-FL-01,SDD-wide,All,All,"OMNI-TRANSIT ""Leviathan"" (war conversion)",-,10,180,1800,"180 x 10 = 1,800",x10 multiplier applied to the previous registry count
+B - Other TPV vehicles (x10),TPV,Fleet establishment,TPV-FL-01,SDD-wide,All,All,"AEGIS ""Bastion""",-,10,1200,12000,"1200 x 10 = 12,000",x10 multiplier applied to the previous registry count
+B - Other TPV vehicles (x10),TPV,Fleet establishment,TPV-FL-01,SDD-wide,All,All,"ATLAS ""Behemoth""",-,10,400,4000,"400 x 10 = 4,000",x10 multiplier applied to the previous registry count
+B - Other TPV vehicles (x10),TPV,Fleet establishment,TPV-FL-01,SDD-wide,All,All,VTOL utility craft,-,10,90,900,90 x 10 = 900,x10 multiplier applied to the previous registry count
+C - HRA Class III (water-adjacent only),HRA,Joint Base,JB-09,Yokosuka Naval Citadel,Kanto,Kanagawa,"HDV ""Kraken""",III,2,1,2,water-adjacent base allocation (not itemised per doctrine),Open-water base only
+C - HRA Class III (water-adjacent only),HRA,Joint Base,JB-09,Yokosuka Naval Citadel,Kanto,Kanagawa,"HDV ""Barracuda""",III,8,1,8,water-adjacent base allocation (not itemised per doctrine),Open-water base only
+C - HRA Class III (water-adjacent only),HRA,Joint Base,JB-18,Tsuruga Naval Base,Chubu,Fukui,"HDV ""Kraken""",III,2,1,2,water-adjacent base allocation (not itemised per doctrine),Open-water base only
+C - HRA Class III (water-adjacent only),HRA,Joint Base,JB-18,Tsuruga Naval Base,Chubu,Fukui,"HDV ""Barracuda""",III,8,1,8,water-adjacent base allocation (not itemised per doctrine),Open-water base only
+C - HRA Class III (water-adjacent only),HRA,Joint Base,JB-26,Himeji Naval Fortress,Kansai,Hyogo,"HDV ""Kraken""",III,2,1,2,water-adjacent base allocation (not itemised per doctrine),Open-water base only
+C - HRA Class III (water-adjacent only),HRA,Joint Base,JB-26,Himeji Naval Fortress,Kansai,Hyogo,"HDV ""Barracuda""",III,8,1,8,water-adjacent base allocation (not itemised per doctrine),Open-water base only
+C - HRA Class III (water-adjacent only),HRA,Joint Base,JB-38,Naruto Coastal Base,Shikoku,Tokushima,"HDV ""Kraken""",III,2,1,2,water-adjacent base allocation (not itemised per doctrine),Open-water base only
+C - HRA Class III (water-adjacent only),HRA,Joint Base,JB-38,Naruto Coastal Base,Shikoku,Tokushima,"HDV ""Barracuda""",III,8,1,8,water-adjacent base allocation (not itemised per doctrine),Open-water base only
+C - HRA Class III (water-adjacent only),HRA,Joint Base,JB-42,Sasebo Grand Naval Base,Kyushu,Nagasaki,"HDV ""Kraken""",III,3,1,3,water-adjacent base allocation (not itemised per doctrine),Open-water base only
+C - HRA Class III (water-adjacent only),HRA,Joint Base,JB-42,Sasebo Grand Naval Base,Kyushu,Nagasaki,"HDV ""Barracuda""",III,12,1,12,water-adjacent base allocation (not itemised per doctrine),Open-water base only
+C - HRA Class III (water-adjacent only),HRA,Joint Base,JB-47,Uruma Island Defense Complex,Kyushu,Okinawa,"HDV ""Kraken""",III,2,1,2,water-adjacent base allocation (not itemised per doctrine),Open-water base only
+C - HRA Class III (water-adjacent only),HRA,Joint Base,JB-47,Uruma Island Defense Complex,Kyushu,Okinawa,"HDV ""Barracuda""",III,8,1,8,water-adjacent base allocation (not itemised per doctrine),Open-water base only
+C - HRA Class III (water-adjacent only),HRA,TOTAL,,6 coastal bases,,,"HDV ""Kraken""",III,,6,13,3 + 2 + 2 + 2 + 2 + 2 = 13,All non-embarked Krakens
+C - HRA Class III (water-adjacent only),HRA,TOTAL,,6 coastal bases,,,"HDV ""Barracuda""",III,,6,52,12 + 8 + 8 + 8 + 8 + 8 = 52,All non-embarked Barracudas
