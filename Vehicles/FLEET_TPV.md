@@ -13,25 +13,28 @@ The Territorial Pacification Vanguard is the SDD's ground branch and the largest
 
 | Vehicle | Class | Role | In service | Embarked | Notes |
 | ------- | ----- | ---- | ---------- | -------- | ----- |
-| **TPV "Juggernaut"** | III | Strike-cruiser / mobile battalion command | **143** | 72 exosuit frames, 4 quadrupeds | 3 per TPV joint base (21 bases) = 63; 5 per Regional Command (8) = 40; 20 at TPV Branch HQ; 20 at SDC Nagano |
+| **TPV "Juggernaut"** | III | Strike-cruiser / mobile battalion command | **169** | 72 exosuit frames, 4 quadrupeds | 3 per TPV joint base (21) = 63; 1 per non-TPV joint base (26) = 26; 5 per Regional Command (8) = 40; 20 at TPV Branch HQ; 20 at SDC Nagano |
 | **OMNI-TRANSIT "Leviathan"** (war conversion) | — | Armoured troop and civilian transport | **1,800** | 94 troops + 40 support | ×10 establishment |
 | **AEGIS "Bastion"** | — | Military police interceptor | **12,000** | 4 | ×10 establishment |
 | **ATLAS "Behemoth"** | — | Cargo lifter | **4,000** | — | ×10 establishment |
 | VTOL utility craft | — | Liaison, medevac, resupply | **900** | — | ×10 establishment |
 
-**Totals:** 143 Class III strike-cruisers · 1,800 Leviathan conversions · 12,000 Bastion · 4,000 Behemoth · 900 VTOL.
+**Totals:** 169 Class III strike-cruisers · 1,800 Leviathan conversions · 12,000 Bastion · 4,000 Behemoth · 900 VTOL.
 
 **Juggernaut allocation:**
 
 | Level | Allocation | Subtotal |
 | ----- | ---------- | -------- |
 | TPV joint bases (21) | 3 each | 63 |
+| Non-TPV joint bases (26) | 1 each | 26 |
 | Regional Commands (8) | 5 each | 40 |
 | TPV Branch HQ, Camp Matsumoto | 20 | 20 |
 | Supreme Defense Command, Nagano | 20 | 20 |
-| **Total** | | **143** |
+| **Total** | | **169** |
 
-**Doctrine.** Three Juggernauts per TPV joint base is the standing garrison: one ready, one in maintenance, one training. The five at each Regional Command are the commander's manoeuvre group, held for a breakthrough that matters more than a prefecture. Camp Matsumoto holds the depot, refit, and school hulls; the twenty at Nagano are the Supreme Commander's personal reserve. A Juggernaut is never deployed alone — it travels with a Leviathan lift group and a Bastion screen, and it is expected to arrive after the ASC has already found the fight.
+**Doctrine.** Three Juggernauts per TPV joint base is the standing garrison: one ready, one in maintenance, one training. Every one of the twenty-six joint bases whose primary branches are HRA, ASC, OSL, or the Verdant Guard also holds a single Juggernaut — a seconded TPV hull and its ground company, because every base has a perimeter to hold and civilians behind it, and the naval, air, orbital, and security branches have no heavy ground anchor of their own. The hull remains TPV property and answers to its own Major-Tactical; the host base provides the berth, the power, and the mission. This is why a TPV contingent can be found attached to a naval fortress like JB-26 Himeji, and why the relief force in Ch 23 came with a Juggernaut from the ostensibly Verdant Guard / OSL citadel at Kyoto. The five at each Regional Command are the commander's manoeuvre group, held for a breakthrough that matters more than a prefecture. Camp Matsumoto holds the depot, refit, and school hulls; the twenty at Nagano are the Supreme Commander's personal reserve. A Juggernaut is never deployed alone — it travels with a Leviathan lift group and a Bastion screen, and it is expected to arrive after the ASC has already found the fight.
+
+*Losses:* JB-25 Sakai (TPV, 3 hulls), JB-28 Tenri (Verdant Guard, 1 hull), and JB-29 Gobo (HRA, 1 hull) were destroyed inside the Infernal Phoenix radius — five hulls lost. **164 remain operational; 169 is the establishment figure.**
 
 ---
 

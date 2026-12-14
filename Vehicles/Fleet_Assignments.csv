@@ -20,6 +20,32 @@ A - Juggernaut assignment,TPV,Joint Base,JB-36,Toon Military Complex,Shikoku,Ehi
 A - Juggernaut assignment,TPV,Joint Base,JB-40,Iizuka Defense Base,Kyushu,Fukuoka,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
 A - Juggernaut assignment,TPV,Joint Base,JB-41,Tosu Logistics Base,Kyushu,Saga,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
 A - Juggernaut assignment,TPV,Joint Base,JB-43,Kikuyo Military Fortress,Kyushu,Kumamoto,"TPV ""Juggernaut""",III,3,1,3,3 per joint base x 1 base = 3,"One ready, one in maintenance, one training"
+A - Juggernaut assignment,TPV,Joint Base,JB-02,Towada Base,Tohoku,Aomori,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-08,Tachikawa Strategic Base,Kanto,Tokyo,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-09,Yokosuka Naval Citadel,Kanto,Kanagawa,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-10,Narita Air Fortress,Kanto,Chiba,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-14,Tsukuba Orbital Command,Kanto,Ibaraki,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-15,Nagaoka Coastal Base,Chubu,Niigata,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-16,Takaoka Naval Station,Chubu,Toyama,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-17,Komatsu Defense Base,Chubu,Ishikawa,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-18,Tsuruga Naval Base,Chubu,Fukui,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-20,Kofu Air Base,Chubu,Yamanashi,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-22,Hamamatsu Air Fortress,Chubu,Shizuoka,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-24,Kyoto Black Citadel,Kansai,Kyoto,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV); the Ch 23 relief hull
+A - Juggernaut assignment,TPV,Joint Base,JB-26,Himeji Naval Fortress,Kansai,Hyogo,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV); Ariga's parent formation
+A - Juggernaut assignment,TPV,Joint Base,JB-28,Tenri Security Base,Kansai,Nara,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV); hull lost with the base
+A - Juggernaut assignment,TPV,Joint Base,JB-29,Gobo Coastal Base,Kansai,Wakayama,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV); hull lost with the base
+A - Juggernaut assignment,TPV,Joint Base,JB-30,Matsusaka Naval Base,Kansai,Mie,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-33,Izumo Coastal Base,Chugoku,Shimane,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-35,Hofu Naval Fortress,Chugoku,Yamaguchi,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-37,Marugame Naval Station,Shikoku,Kagawa,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-38,Naruto Coastal Base,Shikoku,Tokushima,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-39,Nankoku Air & Naval Base,Shikoku,Kochi,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-42,Sasebo Grand Naval Base,Kyushu,Nagasaki,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-44,Beppu Air Base,Kyushu,Oita,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-45,Miyakonojo Air Station,Kyushu,Miyazaki,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-46,Kirishima Expeditionary Base,Kyushu,Kagoshima,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
+A - Juggernaut assignment,TPV,Joint Base,JB-47,Uruma Island Defense Complex,Kyushu,Okinawa,"TPV ""Juggernaut""",III,1,1,1,1 per non-TPV joint base x 1 base = 1,Seconded ground anchor (hull remains TPV)
 A - Juggernaut assignment,TPV,Regional Command,Regional Command-01,Chitose Joint Fortress,Hokkaido,Hokkaido,"TPV ""Juggernaut""",III,5,1,5,5 per Regional Command x 1 command = 5,Regional manoeuvre group
 A - Juggernaut assignment,TPV,Regional Command,Regional Command-02,Sendai Fortress,Tohoku,Miyagi,"TPV ""Juggernaut""",III,5,1,5,5 per Regional Command x 1 command = 5,Regional manoeuvre group
 A - Juggernaut assignment,TPV,Regional Command,Regional Command-03,Tachikawa Strategic Base,Kanto,Tokyo,"TPV ""Juggernaut""",III,5,1,5,5 per Regional Command x 1 command = 5,Regional manoeuvre group
@@ -30,7 +56,7 @@ A - Juggernaut assignment,TPV,Regional Command,Regional Command-07,Toon Military
 A - Juggernaut assignment,TPV,Regional Command,Regional Command-08,Kikuyo Military Fortress,Kyushu,Kumamoto,"TPV ""Juggernaut""",III,5,1,5,5 per Regional Command x 1 command = 5,Regional manoeuvre group
 A - Juggernaut assignment,TPV,Branch HQ,Branch Command-01,Camp Matsumoto,Chubu,Nagano,"TPV ""Juggernaut""",III,20,1,20,20 held at TPV Branch HQ = 20,"Depot, refit, and school hulls"
 A - Juggernaut assignment,TPV,Supreme HQ,Command-00,Nagano Strategic Citadel,Chubu,Nagano,"TPV ""Juggernaut""",III,20,1,20,20 held at SDC Nagano = 20,Supreme Commander's reserve
-A - Juggernaut assignment,TPV,TOTAL,,All TPV,,,"TPV ""Juggernaut""",III,,31,143,(3 x 21 bases) + (5 x 8 commands) + 20 + 20 = 63 + 40 + 20 + 20 = 143,Matches fleet registry FLEET_TPV.md
+A - Juggernaut assignment,TPV,TOTAL,,All TPV,,,"TPV ""Juggernaut""",III,,57,169,(3 x 21 TPV bases) + (1 x 26 non-TPV bases) + (5 x 8 commands) + 20 + 20 = 63 + 26 + 40 + 20 + 20 = 169,Matches fleet registry FLEET_TPV.md; 164 operational after 5 hulls lost at JB-25/28/29
 B - Other TPV vehicles (x10),TPV,Fleet establishment,TPV-FL-01,SDD-wide,All,All,"OMNI-TRANSIT ""Leviathan"" (war conversion)",-,10,180,1800,"180 x 10 = 1,800",x10 multiplier applied to the previous registry count
 B - Other TPV vehicles (x10),TPV,Fleet establishment,TPV-FL-01,SDD-wide,All,All,"AEGIS ""Bastion""",-,10,1200,12000,"1200 x 10 = 12,000",x10 multiplier applied to the previous registry count
 B - Other TPV vehicles (x10),TPV,Fleet establishment,TPV-FL-01,SDD-wide,All,All,"ATLAS ""Behemoth""",-,10,400,4000,"400 x 10 = 4,000",x10 multiplier applied to the previous registry count

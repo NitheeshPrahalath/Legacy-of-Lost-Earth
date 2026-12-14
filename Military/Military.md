@@ -922,12 +922,12 @@ Hull counts and the full dossiers are kept by branch:
 
 | Registry | Branch | Class I | Class II | Class III |
 | -------- | ------ | ------- | -------- | --------- |
-| `Vehicles/FLEET_TPV.md` | TPV | — | — | 143 Juggernaut |
+| `Vehicles/FLEET_TPV.md` | TPV | — | — | 169 Juggernaut |
 | `Vehicles/FLEET_HRA.md` | HRA | 1 Abyss | 10 Maelstrom | 24 Kraken, 96 Barracuda |
 | `Vehicles/FLEET_ASC.md` | ASC | — | — | 45 Skybreaker |
 | `Vehicles/FLEET_OSL.md` | OSL | 1 Argus | 6 Keystone | 22 Comet, 96 Needle |
 
-Per-base Juggernaut assignment (3 per TPV joint base, 5 per Regional Command, 20 Branch HQ, 20 Nagano) is itemised in `Vehicles/Fleet_Assignments.csv`. HRA Class III hulls are listed there only for water-adjacent bases; OSL assignments are not itemised.
+Per-base Juggernaut assignment (3 per TPV joint base, 1 per non-TPV joint base, 5 per Regional Command, 20 Branch HQ, 20 Nagano) is itemised in `Vehicles/Fleet_Assignments.csv`. HRA Class III hulls are listed there only for water-adjacent bases; OSL assignments are not itemised.
 
 ---
 

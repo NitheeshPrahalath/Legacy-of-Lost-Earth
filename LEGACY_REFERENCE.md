@@ -126,7 +126,7 @@ Visual hierarchy = social hierarchy in 2120 Earth.
 
 | Branch | Hull | Class | In service |
 | ------ | ---- | ----- | ---------- |
-| TPV | Juggernaut Strike-Cruiser | III | 143 |
+| TPV | Juggernaut Strike-Cruiser | III | 169 |
 | TPV | Leviathan war conversion | — | 1,800 |
 | TPV | Bastion interceptor | — | 12,000 |
 | TPV | Behemoth cargo lifter | — | 4,000 |
@@ -144,8 +144,8 @@ Visual hierarchy = social hierarchy in 2120 Earth.
 | OSL | Needle space striker | III | 96 |
 
 - Skybreaker allocation: 18 (one per ASC joint base) + 16 (two per Regional Command) + 5 (Nagano) + 6 (Chitose Branch HQ) = 45.
-- Featured in Ch 23 siege relief: 20 Leviathans (boarding-action paint) + 1 Juggernaut (of the 143 in service).
-- Juggernaut allocation: 3 × 21 TPV joint bases = 63; 5 × 8 Regional Commands = 40; 20 Camp Matsumoto (Branch HQ); 20 SDC Nagano (HQ). Full per-base calculation: `Vehicles/Fleet_Assignments.csv`.
+- Featured in Ch 23 siege relief: 20 Leviathans (boarding-action paint) + 1 Juggernaut (of the 169 in service).
+- Juggernaut allocation: 3 × 21 TPV joint bases = 63; 1 × 26 non-TPV joint bases = 26; 5 × 8 Regional Commands = 40; 20 Camp Matsumoto (Branch HQ); 20 SDC Nagano (HQ). Full per-base calculation: `Vehicles/Fleet_Assignments.csv`. 164 operational after 5 hulls lost at JB-25/28/29.
 - HRA Class III hulls are held only at water-adjacent bases (Sasebo, Yokosuka, Tsuruga, Himeji, Naruto, Uruma); OSL assignments are not itemised.
 
 ### 4.6 Medical & weapons tech
