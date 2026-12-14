@@ -10,7 +10,7 @@ Two Leviathans remained behind. Their crews had already begun converting the she
 
 Kael had initially planned on boarding the Leviathan along with the civilians. But an SDD Sub-Prime informed him that the company commander was calling for him.
 
-So Kael boarded the Juggernaut.
+So Kael boarded the Juggernaut along with Cherry, who was on his shoulder.
 
 The inside of the Juggernaut was nothing like its outer bulk—like a solid slab of black armour with a cannon bolted to its back. Inside, the ramp set him down in a lit, ordered world.
 
@@ -18,10 +18,22 @@ At the hatch, a mechanical voice spoke out. "Unauthorised person detected. Reque
 
 The Sub-Prime said, "You're not military. So you will need Guest authorisation from the Company commander to let you in."
 
+He looked at Cherry for a second, "You will need another for your cat as well."
+
+Few seconds later.
+
 The reader pulsed amber. Somewhere above them, a door acknowledged it.
 
 "Follow me," the Sub-Prime said. "The ship might mark you as a target if you roam into any unauthorised place with your guest access."
 
-"Kael, this is the Juggernaut, an SDD Aero-Cruiser...",Iris filled in Kael on the Juggernaut.
+"Kael, this is the Juggernaut, an SDD Aero-Cruiser...",Iris filled in Kael information on the Juggernaut.
 
 Kael kept his eyes forward.
+
+Soon Kael was led into a small cabin large enough for 5 people too sit. The room had a table and few chairs on one side off the table. 3 people sat one it. All of them were in formal SDD officer uniform . two among them had graphite color uniform, While another had olive grey, all of them had 2 stripes if silver on their shoulder.
+
+Iris spoke in his mind, ‘kael they are OSL and TPV SDD - Captain prime rank.’
+
+On the opposite side of the tables sat a SDD officer, his uniform was also in graphite colour, he had three stripes on his shoulder. He looked like a man in his early 30s.
+
+"This person should be the Company Commander, he is a Major-Tactical rank."
