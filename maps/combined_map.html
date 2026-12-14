@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SDD Bases & HRA Fleet + Ancient Beast Zones</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+  html, body, #map { height: 100%; margin: 0; background: #0b1020; }
+  .map-panel {
+    background: rgba(12, 18, 34, 0.95); color: #e8eefc;
+    border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.38);
+    font: 12px/1.45 system-ui, -apple-system, Segoe UI, sans-serif;
+  }
+  .info-box { max-width: 380px; overflow: hidden; }
+  .info-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 10px 12px; cursor: pointer; user-select: none;
+  }
+  .info-head strong { font-size: 13px; }
+  .info-head button {
+    border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.08);
+    color: #e8eefc; border-radius: 6px; width: 26px; height: 24px; cursor: pointer;
+    font-size: 15px; line-height: 1;
+  }
+  .info-body { padding: 0 12px 12px; color: #c7d2e8; }
+  .info-box.collapsed .info-body { display: none; }
+  .info-body p { margin: 4px 0 8px; }
+  .info-body .warn { color: #ffd166; }
+  .legend-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; margin-top: 8px; }
+  .legend-grid div { white-space: nowrap; }
+  .swatch {
+    display: inline-block; width: 11px; height: 11px; border-radius: 3px;
+    margin-right: 6px; vertical-align: -1px; border: 1px solid rgba(255,255,255,.25);
+  }
+  .dot {
+    display: inline-block; width: 9px; height: 9px; border-radius: 50%;
+    margin-right: 6px; vertical-align: 0; border: 1px solid rgba(255,255,255,.35);
+  }
+  .layers-panel { width: 250px; max-height: calc(100vh - 36px); overflow: auto; }
+  .layers-panel .panel-head { padding: 10px 12px 4px; font-weight: 700; font-size: 13px; }
+  .layers-panel .panel-actions { padding: 4px 12px 8px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .layers-panel .panel-actions button {
+    border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.07);
+    color: #dfe8fa; border-radius: 6px; padding: 3px 8px; cursor: pointer; font-size: 11px;
+  }
+  .layers-panel .panel-actions button:hover { background: rgba(255,255,255,.14); }
+  .layer-group { border-top: 1px solid rgba(255,255,255,.10); padding: 7px 12px 9px; }
+  .layer-group-title { color: #9fb0d0; text-transform: uppercase; letter-spacing: .06em; font-size: 10px; margin-bottom: 5px; }
+  .layer-row { display: flex; align-items: center; gap: 7px; padding: 2px 0; color: #dfe8fa; }
+  .layer-row input { accent-color: #5aa9ff; }
+  .layer-row label { cursor: pointer; }
+  .label {
+    background: rgba(12,18,34,.88); color:#e8eefc; border:1px solid rgba(255,255,255,.18);
+    border-radius: 4px; padding: 1px 5px; font: 10px/1.2 system-ui, sans-serif;
+    white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.35);
+  }
+  .leaflet-popup-content { font: 13px/1.45 system-ui, -apple-system, Segoe UI, sans-serif; min-width: 220px; }
+  .leaflet-popup-content table { border-collapse: collapse; width:100%; }
+  .leaflet-popup-content td { padding: 2px 6px 2px 0; vertical-align: top; }
+  .leaflet-popup-content td:first-child { color:#555; white-space: nowrap; width: 92px; }
+  .badges { margin-top: 4px; }
+  .badge { display:inline-block; padding:1px 6px; margin:0 4px 4px 0; border-radius: 999px; color:#fff; font-size:11px; font-weight:600; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const DATA = {"bases": [{"kind": "supreme", "id": "Command-00", "name": "Supreme Defense Command (SDC)", "lat": 36.238, "lon": 137.972, "region": "Chubu", "prefecture": "Nagano", "location": "Nagano Strategic Citadel", "branches": "TPV;HRA;ASC;OSL;VG", "notes": "National command authority", "branch_list": ["TPV", "HRA", "ASC", "OSL", "VG"], "branch_color": "#e4572e", "kind_label": "Supreme Command", "kind_color": "#d7191c"}, {"kind": "branch_hq", "id": "Branch Command-01", "name": "TPV Headquarters", "lat": 36.238, "lon": 137.972, "region": "Chubu", "prefecture": "Nagano", "location": "Camp Matsumoto", "branches": "TPV", "notes": "National Army Headquarters", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Branch HQ", "kind_color": "#fdae61"}, {"kind": "branch_hq", "id": "Branch Command-02", "name": "HRA Headquarters", "lat": 33.1592, "lon": 129.7228, "region": "Kyushu", "prefecture": "Nagasaki", "location": "Sasebo Grand Naval Base", "branches": "HRA", "notes": "National Navy Headquarters", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "Branch HQ", "kind_color": "#fdae61"}, {"kind": "branch_hq", "id": "Branch Command-03", "name": "ASC Headquarters", "lat": 42.7752, "lon": 141.6923, "region": "Hokkaido", "prefecture": "Hokkaido", "location": "Chitose Sky Fortress", "branches": "ASC", "notes": "National Air Force Headquarters", "branch_list": ["ASC"], "branch_color": "#7fb6ff", "kind_label": "Branch HQ", "kind_color": "#fdae61"}, {"kind": "branch_hq", "id": "Branch Command-04", "name": "OSL Headquarters", "lat": 36.0835, "lon": 140.0764, "region": "Kanto", "prefecture": "Ibaraki", "location": "Tsukuba Orbital Command", "branches": "OSL", "notes": "National Space Force Headquarters", "branch_list": ["OSL"], "branch_color": "#8e7cc3", "kind_label": "Branch HQ", "kind_color": "#fdae61"}, {"kind": "branch_hq", "id": "Branch Command-05", "name": "Verdant Guard Directorate", "lat": 35.0116, "lon": 135.7681, "region": "Kansai", "prefecture": "Kyoto", "location": "Kyoto Black Citadel", "branches": "VG", "notes": "National Special Operations Headquarters", "branch_list": ["VG"], "branch_color": "#111111", "kind_label": "Branch HQ", "kind_color": "#fdae61"}, {"kind": "regional_command", "id": "Regional Command-01", "name": "Northern Defense Command", "lat": 42.7752, "lon": 141.6923, "region": "Hokkaido", "prefecture": "Hokkaido", "location": "Chitose Joint Fortress", "branches": "TPV;HRA;ASC;OSL;VG", "notes": "Arctic Defense; Missile Early Warning; Northern Fleet", "branch_list": ["TPV", "HRA", "ASC", "OSL", "VG"], "branch_color": "#e4572e", "kind_label": "Regional Command", "kind_color": "#ffd166"}, {"kind": "regional_command", "id": "Regional Command-02", "name": "Tohoku Defense Command", "lat": 38.2682, "lon": 140.8694, "region": "Tohoku", "prefecture": "Miyagi", "location": "Sendai Fortress", "branches": "TPV;HRA;ASC;OSL;VG", "notes": "Regional Joint Operations", "branch_list": ["TPV", "HRA", "ASC", "OSL", "VG"], "branch_color": "#e4572e", "kind_label": "Regional Command", "kind_color": "#ffd166"}, {"kind": "regional_command", "id": "Regional Command-03", "name": "Eastern Defense Command", "lat": 35.6975, "lon": 139.413, "region": "Kanto", "prefecture": "Tokyo", "location": "Tachikawa Strategic Base", "branches": "TPV;HRA;ASC;OSL;VG", "notes": "Regional Joint Operations", "branch_list": ["TPV", "HRA", "ASC", "OSL", "VG"], "branch_color": "#e4572e", "kind_label": "Regional Command", "kind_color": "#ffd166"}, {"kind": "regional_command", "id": "Regional Command-04", "name": "Central Defense Command", "lat": 35.1815, "lon": 136.9066, "region": "Chubu", "prefecture": "Aichi", "location": "Nagoya Command Complex", "branches": "TPV;HRA;ASC;OSL;VG", "notes": "Regional Joint Operations", "branch_list": ["TPV", "HRA", "ASC", "OSL", "VG"], "branch_color": "#e4572e", "kind_label": "Regional Command", "kind_color": "#ffd166"}, {"kind": "regional_command", "id": "Regional Command-05", "name": "Western Defense Command", "lat": 35.0116, "lon": 135.7681, "region": "Kansai", "prefecture": "Kyoto", "location": "Kyoto Strategic Fortress", "branches": "TPV;HRA;ASC;OSL;VG", "notes": "Regional Joint Operations", "branch_list": ["TPV", "HRA", "ASC", "OSL", "VG"], "branch_color": "#e4572e", "kind_label": "Regional Command", "kind_color": "#ffd166"}, {"kind": "regional_command", "id": "Regional Command-06", "name": "Chugoku Defense Command", "lat": 34.4268, "lon": 132.7431, "region": "Chugoku", "prefecture": "Hiroshima", "location": "Higashihiroshima Fortress", "branches": "TPV;HRA;ASC;OSL;VG", "notes": "Regional Joint Operations", "branch_list": ["TPV", "HRA", "ASC", "OSL", "VG"], "branch_color": "#e4572e", "kind_label": "Regional Command", "kind_color": "#ffd166"}, {"kind": "regional_command", "id": "Regional Command-07", "name": "Shikoku Defense Command", "lat": 33.79, "lon": 132.872, "region": "Shikoku", "prefecture": "Ehime", "location": "Toon Military Complex", "branches": "TPV;HRA;ASC;OSL;VG", "notes": "Regional Joint Operations", "branch_list": ["TPV", "HRA", "ASC", "OSL", "VG"], "branch_color": "#e4572e", "kind_label": "Regional Command", "kind_color": "#ffd166"}, {"kind": "regional_command", "id": "Regional Command-08", "name": "Southern Defense Command", "lat": 32.885, "lon": 130.806, "region": "Kyushu", "prefecture": "Kumamoto", "location": "Kikuyo Military Fortress", "branches": "TPV;HRA;ASC;OSL;VG", "notes": "Regional Joint Operations", "branch_list": ["TPV", "HRA", "ASC", "OSL", "VG"], "branch_color": "#e4572e", "kind_label": "Regional Command", "kind_color": "#ffd166"}, {"kind": "joint_base", "id": "JB-01", "name": "Chitose Joint Fortress", "lat": 42.7752, "lon": 141.6923, "region": "Hokkaido", "prefecture": "Hokkaido", "location": "Chitose Joint Fortress", "branches": "TPV;ASC;HRA", "notes": "Major Strategic Joint Base", "branch_list": ["TPV", "ASC", "HRA"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-02", "name": "Towada Base", "lat": 40.6128, "lon": 141.205, "region": "Tohoku", "prefecture": "Aomori", "location": "Towada Base", "branches": "ASC;OSL", "notes": "Major Strategic Joint Base", "branch_list": ["ASC", "OSL"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-03", "name": "Kitakami Base", "lat": 39.2868, "lon": 141.1132, "region": "Tohoku", "prefecture": "Iwate", "location": "Kitakami Base", "branches": "TPV", "notes": "", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-04", "name": "Sendai Fortress", "lat": 38.2682, "lon": 140.8694, "region": "Tohoku", "prefecture": "Miyagi", "location": "Sendai Fortress", "branches": "TPV;ASC;OSL", "notes": "Regional command host", "branch_list": ["TPV", "ASC", "OSL"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-05", "name": "Daisen Base", "lat": 39.4531, "lon": 140.4753, "region": "Tohoku", "prefecture": "Akita", "location": "Daisen Base", "branches": "TPV", "notes": "", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-06", "name": "Tendo Base", "lat": 38.3622, "lon": 140.3783, "region": "Tohoku", "prefecture": "Yamagata", "location": "Tendo Base", "branches": "TPV", "notes": "", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-07", "name": "Koriyama Base", "lat": 37.4004, "lon": 140.3597, "region": "Tohoku", "prefecture": "Fukushima", "location": "Koriyama Base", "branches": "ASC;TPV", "notes": "", "branch_list": ["ASC", "TPV"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-08", "name": "Tachikawa Strategic Base", "lat": 35.6975, "lon": 139.413, "region": "Kanto", "prefecture": "Tokyo", "location": "Tachikawa Strategic Base", "branches": "ASC;VG;OSL", "notes": "Regional command host", "branch_list": ["ASC", "VG", "OSL"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-09", "name": "Yokosuka Naval Citadel", "lat": 35.2813, "lon": 139.6722, "region": "Kanto", "prefecture": "Kanagawa", "location": "Yokosuka Naval Citadel", "branches": "HRA;VG", "notes": "", "branch_list": ["HRA", "VG"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-10", "name": "Narita Air Fortress", "lat": 35.7767, "lon": 140.3189, "region": "Kanto", "prefecture": "Chiba", "location": "Narita Air Fortress", "branches": "ASC", "notes": "", "branch_list": ["ASC"], "branch_color": "#7fb6ff", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-11", "name": "Kumagaya Logistics Base", "lat": 36.1473, "lon": 139.3886, "region": "Kanto", "prefecture": "Saitama", "location": "Kumagaya Logistics Base", "branches": "TPV", "notes": "", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-12", "name": "Maebashi Mountain Base", "lat": 36.3895, "lon": 139.0634, "region": "Kanto", "prefecture": "Gunma", "location": "Maebashi Mountain Base", "branches": "TPV", "notes": "", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-13", "name": "Utsunomiya Armored Base", "lat": 36.5551, "lon": 139.8828, "region": "Kanto", "prefecture": "Tochigi", "location": "Utsunomiya Armored Base", "branches": "TPV", "notes": "", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-14", "name": "Tsukuba Orbital Command", "lat": 36.0835, "lon": 140.0764, "region": "Kanto", "prefecture": "Ibaraki", "location": "Tsukuba Orbital Command", "branches": "OSL;ASC", "notes": "OSL branch HQ host", "branch_list": ["OSL", "ASC"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-15", "name": "Nagaoka Coastal Base", "lat": 37.4463, "lon": 138.8513, "region": "Chubu", "prefecture": "Niigata", "location": "Nagaoka Coastal Base", "branches": "HRA", "notes": "Major Strategic Joint Base", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-16", "name": "Takaoka Naval Station", "lat": 36.7541, "lon": 137.0257, "region": "Chubu", "prefecture": "Toyama", "location": "Takaoka Naval Station", "branches": "HRA", "notes": "", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-17", "name": "Komatsu Defense Base", "lat": 36.4084, "lon": 136.4456, "region": "Chubu", "prefecture": "Ishikawa", "location": "Komatsu Defense Base", "branches": "ASC;HRA", "notes": "", "branch_list": ["ASC", "HRA"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-18", "name": "Tsuruga Naval Base", "lat": 35.6452, "lon": 136.0558, "region": "Chubu", "prefecture": "Fukui", "location": "Tsuruga Naval Base", "branches": "HRA", "notes": "", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-19", "name": "Matsumoto Mountain Fortress", "lat": 36.238, "lon": 137.972, "region": "Chubu", "prefecture": "Nagano", "location": "Matsumoto Mountain Fortress", "branches": "TPV", "notes": "TPV branch HQ / SDC host area", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-20", "name": "Kofu Air Base", "lat": 35.6623, "lon": 138.5683, "region": "Chubu", "prefecture": "Yamanashi", "location": "Kofu Air Base", "branches": "ASC", "notes": "", "branch_list": ["ASC"], "branch_color": "#7fb6ff", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-21", "name": "Seki Armored Arsenal", "lat": 35.4958, "lon": 136.9179, "region": "Chubu", "prefecture": "Gifu", "location": "Seki Armored Arsenal", "branches": "TPV", "notes": "", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-22", "name": "Hamamatsu Air Fortress", "lat": 34.7108, "lon": 137.7261, "region": "Chubu", "prefecture": "Shizuoka", "location": "Hamamatsu Air Fortress", "branches": "ASC", "notes": "", "branch_list": ["ASC"], "branch_color": "#7fb6ff", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-23", "name": "Nagoya Command Complex", "lat": 35.1815, "lon": 136.9066, "region": "Chubu", "prefecture": "Aichi", "location": "Nagoya Command Complex", "branches": "TPV;Logistics", "notes": "Regional command host", "branch_list": ["TPV", "Logistics"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-24", "name": "Kyoto Black Citadel", "lat": 35.0116, "lon": 135.7681, "region": "Kansai", "prefecture": "Kyoto", "location": "Kyoto Black Citadel", "branches": "VG;OSL", "notes": "Verdant Guard branch HQ / hidden Command-05", "branch_list": ["VG", "OSL"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-25", "name": "Sakai Logistics Fortress", "lat": 34.48, "lon": 135.42, "region": "Kansai", "prefecture": "Osaka", "location": "Sakai Logistics Fortress", "branches": "TPV;HRA", "notes": "Southern Sakai; inside the 100 km Infernal Phoenix radius", "branch_list": ["TPV", "HRA"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-26", "name": "Himeji Naval Fortress", "lat": 34.8154, "lon": 134.6855, "region": "Kansai", "prefecture": "Hyogo", "location": "Himeji Naval Fortress", "branches": "HRA", "notes": "Major Strategic Joint Base", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-27", "name": "Hikone Defense Base", "lat": 35.2744, "lon": 136.2596, "region": "Kansai", "prefecture": "Shiga", "location": "Hikone Defense Base", "branches": "TPV", "notes": "", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-28", "name": "Tenri Security Base", "lat": 34.55, "lon": 135.8, "region": "Kansai", "prefecture": "Nara", "location": "Tenri Security Base", "branches": "VG", "notes": "Southern Tenri; inside the 100 km Infernal Phoenix radius", "branch_list": ["VG"], "branch_color": "#111111", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-29", "name": "Gobo Coastal Base", "lat": 33.8815, "lon": 135.1524, "region": "Kansai", "prefecture": "Wakayama", "location": "Gobo Coastal Base", "branches": "HRA", "notes": "Inside the 100 km Infernal Phoenix radius", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-30", "name": "Matsusaka Naval Base", "lat": 34.5779, "lon": 136.5276, "region": "Kansai", "prefecture": "Mie", "location": "Matsusaka Naval Base", "branches": "HRA", "notes": "Outside the 100 km Infernal Phoenix radius; not affected", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-31", "name": "Higashihiroshima Fortress", "lat": 34.4268, "lon": 132.7431, "region": "Chugoku", "prefecture": "Hiroshima", "location": "Higashihiroshima Fortress", "branches": "TPV;ASC", "notes": "Regional command host", "branch_list": ["TPV", "ASC"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-32", "name": "Kurashiki Logistics Base", "lat": 34.585, "lon": 133.772, "region": "Chugoku", "prefecture": "Okayama", "location": "Kurashiki Logistics Base", "branches": "TPV", "notes": "", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-33", "name": "Izumo Coastal Base", "lat": 35.3669, "lon": 132.7556, "region": "Chugoku", "prefecture": "Shimane", "location": "Izumo Coastal Base", "branches": "HRA", "notes": "", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-34", "name": "Kurayoshi Defense Base", "lat": 35.4302, "lon": 133.8256, "region": "Chugoku", "prefecture": "Tottori", "location": "Kurayoshi Defense Base", "branches": "TPV", "notes": "", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-35", "name": "Hofu Naval Fortress", "lat": 34.0516, "lon": 131.5626, "region": "Chugoku", "prefecture": "Yamaguchi", "location": "Hofu Naval Fortress", "branches": "HRA;ASC", "notes": "Major Strategic Joint Base", "branch_list": ["HRA", "ASC"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-36", "name": "Toon Military Complex", "lat": 33.79, "lon": 132.872, "region": "Shikoku", "prefecture": "Ehime", "location": "Toon Military Complex", "branches": "HRA;TPV", "notes": "Regional command host", "branch_list": ["HRA", "TPV"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-37", "name": "Marugame Naval Station", "lat": 34.2895, "lon": 133.7977, "region": "Shikoku", "prefecture": "Kagawa", "location": "Marugame Naval Station", "branches": "HRA", "notes": "", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-38", "name": "Naruto Coastal Base", "lat": 34.1726, "lon": 134.6088, "region": "Shikoku", "prefecture": "Tokushima", "location": "Naruto Coastal Base", "branches": "HRA", "notes": "", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-39", "name": "Nankoku Air & Naval Base", "lat": 33.5757, "lon": 133.6415, "region": "Shikoku", "prefecture": "Kochi", "location": "Nankoku Air & Naval Base", "branches": "ASC;HRA", "notes": "", "branch_list": ["ASC", "HRA"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-40", "name": "Iizuka Defense Base", "lat": 33.6459, "lon": 130.6913, "region": "Kyushu", "prefecture": "Fukuoka", "location": "Iizuka Defense Base", "branches": "TPV", "notes": "Major Strategic Joint Base", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-41", "name": "Tosu Logistics Base", "lat": 33.3783, "lon": 130.5066, "region": "Kyushu", "prefecture": "Saga", "location": "Tosu Logistics Base", "branches": "TPV", "notes": "", "branch_list": ["TPV"], "branch_color": "#4b7f52", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-42", "name": "Sasebo Grand Naval Base", "lat": 33.1592, "lon": 129.7228, "region": "Kyushu", "prefecture": "Nagasaki", "location": "Sasebo Grand Naval Base", "branches": "HRA", "notes": "Major Strategic Joint Base / HRA HQ host", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-43", "name": "Kikuyo Military Fortress", "lat": 32.885, "lon": 130.806, "region": "Kyushu", "prefecture": "Kumamoto", "location": "Kikuyo Military Fortress", "branches": "TPV;ASC", "notes": "Regional command host", "branch_list": ["TPV", "ASC"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-44", "name": "Beppu Air Base", "lat": 33.2846, "lon": 131.4913, "region": "Kyushu", "prefecture": "Oita", "location": "Beppu Air Base", "branches": "ASC", "notes": "", "branch_list": ["ASC"], "branch_color": "#7fb6ff", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-45", "name": "Miyakonojo Air Station", "lat": 31.7195, "lon": 131.0614, "region": "Kyushu", "prefecture": "Miyazaki", "location": "Miyakonojo Air Station", "branches": "ASC", "notes": "", "branch_list": ["ASC"], "branch_color": "#7fb6ff", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-46", "name": "Kirishima Expeditionary Base", "lat": 31.741, "lon": 130.7631, "region": "Kyushu", "prefecture": "Kagoshima", "location": "Kirishima Expeditionary Base", "branches": "HRA;ASC", "notes": "", "branch_list": ["HRA", "ASC"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}, {"kind": "joint_base", "id": "JB-47", "name": "Uruma Island Defense Complex", "lat": 26.3792, "lon": 127.8578, "region": "Kyushu", "prefecture": "Okinawa", "location": "Uruma Island Defense Complex", "branches": "HRA;ASC;OSL", "notes": "Major Strategic Joint Base", "branch_list": ["HRA", "ASC", "OSL"], "branch_color": "#e4572e", "kind_label": "Joint Base", "kind_color": "#4daf4a"}], "fleet": [{"kind": "fleet_abyss", "id": "HRA-ABYSS", "name": "HDV Abyss (Class I) — Approx. Deployment Area", "lat": 28.5, "lon": 140.5, "region": "Pacific", "prefecture": "", "location": "Western Pacific (approximate)", "branches": "HRA", "notes": "Permanent submerged station; never docks; exact location classified/undisclosed. Marker is planning approximation only.", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "HRA Abyss (Class I)", "kind_color": "#7b3294"}, {"kind": "fleet_maelstrom", "id": "HRA-MAEL-01", "name": "HDV Maelstrom — Northern Defense Command", "lat": 42.8, "lon": 144.8, "region": "Hokkaido", "prefecture": "Hokkaido", "location": "Off Hokkaido Pacific coast (approx.)", "branches": "HRA", "notes": "Assigned to Regional Command-01 coastal operating area; approximate anchor/patrol area.", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "HRA Maelstrom (Class II)", "kind_color": "#00c2ff"}, {"kind": "fleet_maelstrom", "id": "HRA-MAEL-02", "name": "HDV Maelstrom — Tohoku Defense Command", "lat": 38.1, "lon": 142.2, "region": "Tohoku", "prefecture": "Miyagi", "location": "Off Sanriku/Sendai coast (approx.)", "branches": "HRA", "notes": "Assigned to Regional Command-02 coastal operating area; approximate anchor/patrol area.", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "HRA Maelstrom (Class II)", "kind_color": "#00c2ff"}, {"kind": "fleet_maelstrom", "id": "HRA-MAEL-03", "name": "HDV Maelstrom — Eastern Defense Command", "lat": 34.5, "lon": 139.9, "region": "Kanto", "prefecture": "Tokyo/Chiba", "location": "Off Boso Peninsula (approx.)", "branches": "HRA", "notes": "Assigned to Regional Command-03 coastal operating area; approximate anchor/patrol area.", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "HRA Maelstrom (Class II)", "kind_color": "#00c2ff"}, {"kind": "fleet_maelstrom", "id": "HRA-MAEL-04", "name": "HDV Maelstrom — Central Defense Command", "lat": 34.0, "lon": 137.2, "region": "Chubu", "prefecture": "Aichi/Mie", "location": "Off Enshu-nada (approx.)", "branches": "HRA", "notes": "Assigned to Regional Command-04 coastal operating area; approximate anchor/patrol area.", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "HRA Maelstrom (Class II)", "kind_color": "#00c2ff"}, {"kind": "fleet_maelstrom", "id": "HRA-MAEL-05", "name": "HDV Maelstrom — Western Defense Command", "lat": 33.3, "lon": 135.1, "region": "Kansai", "prefecture": "Wakayama", "location": "Off Kii Channel (approx.)", "branches": "HRA", "notes": "Assigned to Regional Command-05 coastal operating area; approximate anchor/patrol area.", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "HRA Maelstrom (Class II)", "kind_color": "#00c2ff"}, {"kind": "fleet_maelstrom", "id": "HRA-MAEL-06", "name": "HDV Maelstrom — Chugoku Defense Command", "lat": 33.9, "lon": 131.7, "region": "Chugoku", "prefecture": "Yamaguchi", "location": "Off western Seto Inland Sea approaches (approx.)", "branches": "HRA", "notes": "Assigned to Regional Command-06 coastal operating area; approximate anchor/patrol area.", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "HRA Maelstrom (Class II)", "kind_color": "#00c2ff"}, {"kind": "fleet_maelstrom", "id": "HRA-MAEL-07", "name": "HDV Maelstrom — Shikoku Defense Command", "lat": 32.7, "lon": 133.5, "region": "Shikoku", "prefecture": "Kochi", "location": "Off Tosa Bay (approx.)", "branches": "HRA", "notes": "Assigned to Regional Command-07 coastal operating area; approximate anchor/patrol area.", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "HRA Maelstrom (Class II)", "kind_color": "#00c2ff"}, {"kind": "fleet_maelstrom", "id": "HRA-MAEL-08", "name": "HDV Maelstrom — Southern Defense Command", "lat": 30.5, "lon": 129.5, "region": "Kyushu", "prefecture": "Kagoshima", "location": "Off Osumi/East China Sea approaches (approx.)", "branches": "HRA", "notes": "Assigned to Regional Command-08 coastal operating area; approximate anchor/patrol area.", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "HRA Maelstrom (Class II)", "kind_color": "#00c2ff"}, {"kind": "fleet_maelstrom", "id": "HRA-MAEL-09", "name": "HDV Maelstrom — Sasebo Reserve 1", "lat": 32.8, "lon": 129.2, "region": "Kyushu", "prefecture": "Nagasaki", "location": "Near Sasebo (reserve, approx.)", "branches": "HRA", "notes": "Sasebo reserve; approximate anchor/patrol area.", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "HRA Maelstrom (Class II)", "kind_color": "#00c2ff"}, {"kind": "fleet_maelstrom", "id": "HRA-MAEL-10", "name": "HDV Maelstrom — Sasebo Reserve 2", "lat": 32.5, "lon": 128.7, "region": "Kyushu", "prefecture": "Nagasaki", "location": "West of Sasebo (reserve, approx.)", "branches": "HRA", "notes": "Sasebo reserve; approximate anchor/patrol area.", "branch_list": ["HRA"], "branch_color": "#2b7fb8", "kind_label": "HRA Maelstrom (Class II)", "kind_color": "#00c2ff"}], "beasts": [{"name": "Great Jade Turtle", "lat": 36.2565, "lon": 117.101, "star": 53.0, "survival_rate": "0.05%*", "population_100_120km": 13000000, "raw_survivors": 6500.0, "final_survivors": 6500, "notes": "Mount Tai, China. Dense North China Plain settlements; 52.5-54 star cap applies.", "tier": "52.5-54.0", "color": "#2c7bb6"}, {"name": "Mountain-God Titan", "lat": 49.8075, "lon": 86.59, "star": 57.0, "survival_rate": "0.03%", "population_100_120km": 20000, "raw_survivors": 6.0, "final_survivors": 0, "notes": "Belukha Mountain, Altai (Russia-Kazakhstan border region). Remote Siberian/Altai highlands; below 40 threshold.", "tier": "57.0-58.5", "color": "#fdae61"}, {"name": "Ragnarok Gorgon", "lat": 40.0859, "lon": 22.3583, "star": 54.0, "survival_rate": "0.05%*", "population_100_120km": 1100000, "raw_survivors": 550.0, "final_survivors": 550, "notes": "Mount Olympus, Greece. Northern Greece settlements; 52.5-54 star cap applies.", "tier": "52.5-54.0", "color": "#2c7bb6"}, {"name": "Divine Pegasus", "lat": 46.5368, "lon": 7.9625, "star": 58.0, "survival_rate": "0.02%", "population_100_120km": 2500000, "raw_survivors": 500.0, "final_survivors": 500, "notes": "Jungfrau Peak, Switzerland. Alpine valleys; now the only Alpine arrival zone after Seraph and Griffin were relocated.", "tier": "57.0-58.5", "color": "#fdae61"}, {"name": "Leviathan of Black Depths", "lat": -4.8769, "lon": 29.6267, "star": 57.5, "survival_rate": "0.025%", "population_100_120km": 1500000, "raw_survivors": 375.0, "final_survivors": 375, "notes": "Kigoma shoreline, Lake Tanganyika, Tanzania.", "tier": "57.0-58.5", "color": "#fdae61"}, {"name": "Volcanic Kraken", "lat": -6.1021, "lon": 105.4234, "star": 59.0, "survival_rate": "0.01%", "population_100_120km": 2800000, "raw_survivors": 280.0, "final_survivors": 280, "notes": "Krakatau, Indonesia. Coastal Lampung/Banten exposure depending on radius.", "tier": "59.0-59.5", "color": "#d7191c"}, {"name": "Skyward Storm Behemoth", "lat": -32.6532, "lon": -70.0109, "star": 58.0, "survival_rate": "0.02%", "population_100_120km": 1300000, "raw_survivors": 260.0, "final_survivors": 260, "notes": "Aconcagua, Argentina. Includes Mendoza-side settlements.", "tier": "57.0-58.5", "color": "#fdae61"}, {"name": "Thunderclaw Griffin", "lat": -43.595, "lon": 170.1413, "star": 58.5, "survival_rate": "0.015%", "population_100_120km": 8000, "raw_survivors": 1.2, "final_survivors": 0, "notes": "Aoraki / Mount Cook, New Zealand. Remote Mackenzie Basin; no settlement cluster within radius. Below 40 threshold.", "tier": "57.0-58.5", "color": "#fdae61"}, {"name": "Ouroboros Serpent", "lat": 29.9792, "lon": 31.1342, "star": 59.0, "survival_rate": "0.01%", "population_100_120km": 20000000, "raw_survivors": 2000.0, "final_survivors": 2000, "notes": "Giza / Nile, Egypt. Greater Cairo exposure; historic Nile corridor.", "tier": "59.0-59.5", "color": "#d7191c"}, {"name": "Infernal Phoenix", "lat": 33.6675, "lon": 135.883, "star": 55.5, "survival_rate": "0.045%", "population_100_120km": 250000, "raw_survivors": 112.5, "final_survivors": 113, "notes": "Nachi Waterfall, Japan. Kii Peninsula coastal settlements; Nachikatsuura local population ~13k.", "tier": "54.5-56.5", "color": "#00a6a6"}, {"name": "Blood Moon Wolf", "lat": 43.7417, "lon": -110.8028, "star": 56.5, "survival_rate": "0.035%", "population_100_120km": 200000, "raw_survivors": 70.0, "final_survivors": 70, "notes": "Grand Teton, USA. Jackson Hole / regional Wyoming-Idaho settlements.", "tier": "54.5-56.5", "color": "#00a6a6"}, {"name": "Golden Lioness", "lat": -2.4333, "lon": 34.8333, "star": 57.0, "survival_rate": "0.03%", "population_100_120km": 200000, "raw_survivors": 60.0, "final_survivors": 60, "notes": "Seronera Valley, Serengeti, Tanzania. Sparse regional settlements.", "tier": "57.0-58.5", "color": "#fdae61"}, {"name": "Abyssal Tiamat", "lat": 37.5, "lon": -32.0, "star": 60.0, "survival_rate": "0.001%", "population_100_120km": 250000, "raw_survivors": 2.5, "final_survivors": 0, "notes": "Mid-Atlantic Ridge near the Azores (approximate reference point). Below 40 threshold.", "tier": "60.0", "color": "#7b3294"}, {"name": "Thunder Seraph", "lat": 43.3499, "lon": 42.4453, "star": 60.0, "survival_rate": "0.001%", "population_100_120km": 1200000, "raw_survivors": 12.0, "final_survivors": 0, "notes": "Mount Elbrus, Russia. Kabardino-Balkaria / Caucasian Mineral Waters exposure; 60★ storm extends beyond 120 km. Below threshold regardless.", "tier": "60.0", "color": "#7b3294"}, {"name": "Typhoon Leviathan", "lat": 53.56, "lon": 108.17, "star": 55.0, "survival_rate": "0.05%", "population_100_120km": 25000, "raw_survivors": 12.5, "final_survivors": 0, "notes": "Lake Baikal (central basin), Russia. Sparse Buryatia shoreline settlements; below 40 threshold.", "tier": "54.5-56.5", "color": "#00a6a6"}, {"name": "Abyssal Hydra", "lat": 36.4, "lon": 25.396, "star": 59.5, "survival_rate": "0.0055%", "population_100_120km": 50000, "raw_survivors": 2.75, "final_survivors": 0, "notes": "Santorini Caldera, Greece. Below 40 threshold.", "tier": "59.0-59.5", "color": "#d7191c"}, {"name": "Emerald Basilisk", "lat": -2.0, "lon": -62.5, "star": 55.5, "survival_rate": "0.045%", "population_100_120km": 50000, "raw_survivors": 22.5, "final_survivors": 0, "notes": "Jau National Park, Brazil. Below 40 threshold.", "tier": "54.5-56.5", "color": "#00a6a6"}, {"name": "Fire Ape King", "lat": 15.335, "lon": 76.46, "star": 56.0, "survival_rate": "0.04%", "population_100_120km": 4000000, "raw_survivors": 1600.0, "final_survivors": 1600, "notes": "Hampi, Karnataka, India. Historic Vijayanagara site (Kishkindha/Hanuman tradition); Ballari-Hospet region exposure.", "tier": "54.5-56.5", "color": "#00a6a6"}, {"name": "Frostbeard Yeti", "lat": 53.1106, "lon": -119.1561, "star": 56.0, "survival_rate": "0.04%", "population_100_120km": 10000, "raw_survivors": 4.0, "final_survivors": 0, "notes": "Mount Robson, Canada. Below 40 threshold.", "tier": "54.5-56.5", "color": "#00a6a6"}, {"name": "Skyfire Dragon", "lat": 31.0672, "lon": 81.3119, "star": 60.0, "survival_rate": "0.001%", "population_100_120km": 10000, "raw_survivors": 0.1, "final_survivors": 0, "notes": "Mount Kailash, Tibet. Below 40 threshold.", "tier": "60.0", "color": "#7b3294"}, {"name": "Celestial Wyvern", "lat": 63.0692, "lon": -151.007, "star": 52.5, "survival_rate": "0.05%*", "population_100_120km": 5000, "raw_survivors": 2.5, "final_survivors": 0, "notes": "Denali, Alaska, USA. Below 40 threshold; 52.5-54 star cap applies.", "tier": "52.5-54.0", "color": "#2c7bb6"}, {"name": "Mountain Mauler", "lat": 19.7936, "lon": 18.5512, "star": 55.0, "survival_rate": "0.05%", "population_100_120km": 5000, "raw_survivors": 2.5, "final_survivors": 0, "notes": "Emi Koussi Volcano, Chad. Below 40 threshold.", "tier": "54.5-56.5", "color": "#00a6a6"}, {"name": "Radiant Phoenix", "lat": -14.6667, "lon": 145.45, "star": 57.0, "survival_rate": "0.03%", "population_100_120km": 3000, "raw_survivors": 0.9, "final_survivors": 0, "notes": "Lizard Island, Australia. Below 40 threshold.", "tier": "57.0-58.5", "color": "#fdae61"}, {"name": "Primal Roc", "lat": 68.9186, "lon": -29.8986, "star": 60.0, "survival_rate": "0.001%", "population_100_120km": 0, "raw_survivors": 0.0, "final_survivors": 0, "notes": "Gunnbjorn Fjeld, Greenland (Denmark). Remote ice-sheet peak; no permanent residents.", "tier": "60.0", "color": "#7b3294"}, {"name": "Moonshadow Leviathan", "lat": -81.5, "lon": 175.0, "star": 58.0, "survival_rate": "0.02%", "population_100_120km": 0, "raw_survivors": 0.0, "final_survivors": 0, "notes": "Ross Ice Shelf, Antarctica. No permanent residents.", "tier": "57.0-58.5", "color": "#fdae61"}, {"name": "Eclipsing Behemoth", "lat": -80.3667, "lon": 77.35, "star": 60.0, "survival_rate": "0.001%", "population_100_120km": 0, "raw_survivors": 0.0, "final_survivors": 0, "notes": "Dome A (Argus Dome), East Antarctica. No permanent residents.", "tier": "60.0", "color": "#7b3294"}, {"name": "Celestial Kraken", "lat": 11.3733, "lon": 142.5917, "star": 59.5, "survival_rate": "0.0055%", "population_100_120km": 0, "raw_survivors": 0.0, "final_survivors": 0, "notes": "Challenger Deep, Mariana Trench. Open ocean.", "tier": "59.0-59.5", "color": "#d7191c"}], "branchColors": {"TPV": "#4b7f52", "HRA": "#2b7fb8", "ASC": "#7fb6ff", "OSL": "#8e7cc3", "VG": "#111111", "Logistics": "#b07d2b"}, "ancientTiers": [["52.5-54.0", "#2c7bb6"], ["54.5-56.5", "#00a6a6"], ["57.0-58.5", "#fdae61"], ["59.0-59.5", "#d7191c"], ["60.0", "#7b3294"]]};
+const BRANCH_COLORS = DATA.branchColors;
+const ANCIENT_TIERS = DATA.ancientTiers;
+const BASES = DATA.bases;
+const FLEET = DATA.fleet;
+const BEASTS = DATA.beasts;
+
+const map = L.map('map', { worldCopyJump: true, minZoom: 2 }).setView([30, 135], 4);
+
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+}).addTo(map);
+
+function destination(lat, lon, bearing, distanceKm) {
+  const R = 6371.0088;
+  const d = distanceKm / R;
+  const lat1 = lat * Math.PI / 180;
+  const lon1 = lon * Math.PI / 180;
+  const br = bearing * Math.PI / 180;
+  const lat2 = Math.asin(Math.sin(lat1) * Math.cos(d) + Math.cos(lat1) * Math.sin(d) * Math.cos(br));
+  const lon2 = lon1 + Math.atan2(Math.sin(br) * Math.sin(d) * Math.cos(lat1), Math.cos(d) - Math.sin(lat1) * Math.sin(lat2));
+  return [lat2 * 180 / Math.PI, ((lon2 * 180 / Math.PI) + 540) % 360 - 180];
+}
+function circle(lat, lon, radiusKm, steps = 96) {
+  const pts = [];
+  for (let i = 0; i < steps; i++) pts.push(destination(lat, lon, i * 360 / steps, radiusKm));
+  pts.push(pts[0]);
+  return pts;
+}
+function esc(s) { return String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function fmt(n) { return Number(n).toLocaleString(); }
+function pct(n) { return Number(n).toLocaleString(undefined, { maximumFractionDigits: 3 }); }
+function badges(list) {
+  if (!list || !list.length) return '';
+  return '<div class="badges">' + list.map(b => `<span class="badge" style="background:${BRANCH_COLORS[b] || '#666'}">${esc(b)}</span>`).join('') + '</div>';
+}
+
+const layers = {
+  ancient120: L.layerGroup(),
+  ancient100: L.layerGroup(),
+  ancientMarkers: L.layerGroup(),
+  ancientLabels: L.layerGroup(),
+  milSupreme: L.layerGroup(),
+  milBranch: L.layerGroup(),
+  milRegional: L.layerGroup(),
+  milBases: L.layerGroup(),
+  milMaelstrom: L.layerGroup(),
+  milAbyss: L.layerGroup(),
+  milLabels: L.layerGroup(),
+};
+
+const baseMarkers = {};
+const baseLabels = {};
+const baseBranches = {};
+BASES.forEach(r => { baseBranches[r.id] = r.branch_list || []; });
+
+function militaryPopup(r, extra = '') {
+  return `<strong>${esc(r.name)}</strong><br><em>${esc(r.id)} · ${esc(r.kind_label)}</em>
+    ${badges(r.branch_list)}
+    <table>
+      <tr><td>Region</td><td>${esc(r.region || '-')}</td></tr>
+      <tr><td>Prefecture</td><td>${esc(r.prefecture || '-')}</td></tr>
+      <tr><td>Location</td><td>${esc(r.location || '-')}</td></tr>
+      <tr><td>Branches</td><td>${esc((r.branch_list || []).join(', ') || '-')}</td></tr>
+      ${extra}
+    </table>
+    <p style="margin:6px 0 0;color:#555">${esc(r.notes || '')}</p>`;
+}
+
+function ancientPopup(b, extra = '') {
+  return `<strong>${esc(b.name)}</strong><br><em>${b.star}★ · ${esc(b.tier)} tier</em>
+    <table>
+      <tr><td>Survival rate</td><td>${esc(b.survival_rate)}</td></tr>
+      <tr><td>Population (100–120 km)</td><td>${fmt(b.population_100_120km)}</td></tr>
+      <tr><td>Raw survivors</td><td>${pct(b.raw_survivors)}</td></tr>
+      <tr><td>Final survivors</td><td><strong>${fmt(b.final_survivors)}</strong></td></tr>
+      ${extra}
+    </table>
+    <p style="margin:6px 0 0;color:#555">${esc(b.notes)}</p>`;
+}
+
+BEASTS.forEach(b => {
+  const outer = circle(b.lat, b.lon, 120);
+  const inner = circle(b.lat, b.lon, 100);
+
+  L.polygon(outer, {
+    color: b.color, weight: 1, opacity: 0.65,
+    fillColor: b.color, fillOpacity: 0.035
+  }).bindPopup(ancientPopup(b)).addTo(layers.ancient120);
+
+  L.polygon(inner, {
+    color: b.color, weight: 1.4, opacity: 0.85,
+    fillColor: b.color, fillOpacity: 0.10
+  }).bindPopup(ancientPopup(b)).addTo(layers.ancient100);
+
+  L.circleMarker([b.lat, b.lon], {
+    radius: 5.5, color: '#0b1020', weight: 1.5, fillColor: b.color, fillOpacity: 1
+  }).bindPopup(ancientPopup(b)).bindTooltip(`${b.name} — ${b.star}★`, { sticky: true }).addTo(layers.ancientMarkers);
+
+  L.marker([b.lat, b.lon], {
+    interactive: false,
+    icon: L.divIcon({ className: '', html: `<div class="label">${esc(b.name)}</div>`, iconSize: [0, 0], iconAnchor: [-8, 8] })
+  }).addTo(layers.ancientLabels);
+});
+
+function addBase(r) {
+  const radius = r.kind === 'supreme' ? 10 : (r.kind === 'regional_command' ? 8 : (r.kind === 'branch_hq' ? 8 : 6));
+  const color = r.kind === 'joint_base' ? r.branch_color : r.kind_color;
+  const marker = L.circleMarker([r.lat, r.lon], {
+    radius, color: '#0b1020', weight: 1.5, fillColor: color, fillOpacity: 0.95
+  }).bindPopup(militaryPopup(r));
+  marker.bindTooltip(`${r.id}: ${r.name}`, { sticky: true });
+  const target = r.kind === 'supreme' ? layers.milSupreme : r.kind === 'branch_hq' ? layers.milBranch : r.kind === 'regional_command' ? layers.milRegional : layers.milBases;
+  marker.addTo(target);
+  if (r.kind === 'joint_base') baseMarkers[r.id] = marker;
+
+  const label = L.marker([r.lat, r.lon], {
+    interactive: false,
+    icon: L.divIcon({ className: '', html: `<div class="label">${esc(r.id)}</div>`, iconSize: [0, 0], iconAnchor: [-8, 8] })
+  }).addTo(layers.milLabels);
+  if (r.kind === 'joint_base') baseLabels[r.id] = label;
+}
+
+function addFleet(r) {
+  const isAbyss = r.kind === 'fleet_abyss';
+  const color = isAbyss ? '#7b3294' : '#00c2ff';
+  const radiusKm = isAbyss ? 250 : 120;
+  const ring = L.polygon(circle(r.lat, r.lon, radiusKm), {
+    color, weight: isAbyss ? 2 : 1.4, opacity: 0.85,
+    dashArray: isAbyss ? '6 6' : '4 5',
+    fillColor: color, fillOpacity: isAbyss ? 0.06 : 0.08
+  }).bindPopup(militaryPopup(r, `<tr><td>Patrol radius</td><td>${radiusKm} km (approx.)</td></tr>`));
+  ring.addTo(isAbyss ? layers.milAbyss : layers.milMaelstrom);
+
+  L.marker([r.lat, r.lon], {
+    icon: L.divIcon({ className: '', html: `<div style="font:700 11px/1 system-ui,sans-serif;color:${color};text-shadow:0 1px 4px #000,0 0 10px #000;">${isAbyss ? '⬢ ABYSS' : '▲ MAELSTROM'}</div>`, iconSize: [0, 0], iconAnchor: [18, 6] })
+  }).bindPopup(militaryPopup(r, `<tr><td>Patrol radius</td><td>${radiusKm} km (approx.)</td></tr>`)).addTo(isAbyss ? layers.milAbyss : layers.milMaelstrom);
+
+  L.circleMarker([r.lat, r.lon], { radius: isAbyss ? 8 : 6, color: '#071018', weight: 1.5, fillColor: color, fillOpacity: 1 })
+    .bindPopup(militaryPopup(r, `<tr><td>Patrol radius</td><td>${radiusKm} km (approx.)</td></tr>`))
+    .addTo(isAbyss ? layers.milAbyss : layers.milMaelstrom);
+}
+
+BASES.forEach(addBase);
+FLEET.forEach(addFleet);
+
+Object.values(layers).forEach(l => l.addTo(map));
+map.removeLayer(layers.ancientLabels);
+map.removeLayer(layers.milLabels);
+
+function selectedBranches() {
+  return new Set([...document.querySelectorAll('input[data-branch]:checked')].map(i => i.dataset.branch));
+}
+
+function applyBranchFilter() {
+  const selected = selectedBranches();
+  Object.entries(baseMarkers).forEach(([id, marker]) => {
+    const branches = baseBranches[id] || [];
+    const match = selected.size === 0 || branches.some(b => selected.has(b));
+    if (match) {
+      if (!layers.milBases.hasLayer(marker)) layers.milBases.addLayer(marker);
+      if (baseLabels[id] && !layers.milLabels.hasLayer(baseLabels[id])) layers.milLabels.addLayer(baseLabels[id]);
+    } else {
+      layers.milBases.removeLayer(marker);
+      if (baseLabels[id]) layers.milLabels.removeLayer(baseLabels[id]);
+    }
+  });
+}
+
+const layerDefs = [
+  { section: 'Ancient Beasts', key: 'ancient120', label: '120 km max zones', checked: true },
+  { section: 'Ancient Beasts', key: 'ancient100', label: '100 km inner zones', checked: true },
+  { section: 'Ancient Beasts', key: 'ancientMarkers', label: 'Beast markers', checked: true },
+  { section: 'Ancient Beasts', key: 'ancientLabels', label: 'Beast labels', checked: false },
+  { section: 'Military', key: 'milSupreme', label: 'Supreme Command', checked: true },
+  { section: 'Military', key: 'milBranch', label: 'Branch HQs', checked: true },
+  { section: 'Military', key: 'milRegional', label: 'Regional Commands', checked: true },
+  { section: 'Military', key: 'milBases', label: 'Joint Bases (JB-01..47)', checked: true },
+  { section: 'Military', key: 'milMaelstrom', label: 'HRA Maelstroms (10)', checked: true },
+  { section: 'Military', key: 'milAbyss', label: 'HRA Abyss (approx.)', checked: true },
+  { section: 'Military', key: 'milLabels', label: 'Military labels', checked: false },
+];
+
+function buildLayerControl() {
+  const control = L.control({ position: 'topright' });
+  control.onAdd = function() {
+    const div = L.DomUtil.create('div', 'map-panel layers-panel');
+    L.DomEvent.disableClickPropagation(div);
+    L.DomEvent.disableScrollPropagation(div);
+
+    const sections = [...new Set(layerDefs.map(d => d.section))];
+    let html = `<div class="panel-head">Layers</div>
+      <div class="panel-actions">
+        <button data-action="all">All</button>
+        <button data-action="none">None</button>
+        <button data-action="japan">Fit Japan</button>
+        <button data-action="world">Fit World</button>
+      </div>`;
+
+    sections.forEach(section => {
+      html += `<div class="layer-group"><div class="layer-group-title">${esc(section)}</div>`;
+      layerDefs.filter(d => d.section === section).forEach(d => {
+        html += `<div class="layer-row"><input type="checkbox" id="layer-${d.key}" data-layer="${d.key}" ${d.checked ? 'checked' : ''}><label for="layer-${d.key}">${esc(d.label)}</label></div>`;
+      });
+      html += `</div>`;
+    });
+
+    html += `<div class="layer-group"><div class="layer-group-title">JB Branch Filter</div>`;
+    Object.keys(BRANCH_COLORS).forEach(branch => {
+      html += `<div class="layer-row"><input type="checkbox" id="branch-${branch}" data-branch="${branch}"><label for="branch-${branch}"><span class="swatch" style="background:${BRANCH_COLORS[branch]}"></span>${esc(branch)}</label></div>`;
+    });
+    html += `<div style="color:#9fb0d0;font-size:10px;margin-top:4px;">Any selected branch. Leave all unchecked for all JBs.</div></div>`;
+
+    div.innerHTML = html;
+
+    div.querySelectorAll('input[data-layer]').forEach(input => {
+      input.addEventListener('change', () => {
+        const layer = layers[input.dataset.layer];
+        if (!layer) return;
+        if (input.checked) layer.addTo(map); else map.removeLayer(layer);
+        if (input.dataset.layer === 'milBases' && input.checked) applyBranchFilter();
+      });
+    });
+
+    div.querySelectorAll('input[data-branch]').forEach(input => {
+      input.addEventListener('change', () => {
+        if (selectedBranches().size > 0) {
+          const jbInput = div.querySelector('input[data-layer="milBases"]');
+          if (jbInput) jbInput.checked = true;
+          layers.milBases.addTo(map);
+        }
+        applyBranchFilter();
+      });
+    });
+
+    div.querySelector('[data-action="all"]').addEventListener('click', () => {
+      div.querySelectorAll('input[data-layer]').forEach(input => { input.checked = true; layers[input.dataset.layer].addTo(map); });
+      applyBranchFilter();
+    });
+    div.querySelector('[data-action="none"]').addEventListener('click', () => {
+      div.querySelectorAll('input[data-layer]').forEach(input => { input.checked = false; map.removeLayer(layers[input.dataset.layer]); });
+    });
+    div.querySelector('[data-action="japan"]').addEventListener('click', () => {
+      const pts = BASES.map(b => [b.lat, b.lon]).concat(FLEET.filter(f => f.kind !== 'fleet_abyss').map(f => [f.lat, f.lon]));
+      map.fitBounds(L.latLngBounds(pts).pad(0.12));
+    });
+    div.querySelector('[data-action="world"]').addEventListener('click', () => {
+      const pts = BASES.map(b => [b.lat, b.lon])
+        .concat(FLEET.map(f => [f.lat, f.lon]))
+        .concat(BEASTS.map(b => [b.lat, b.lon]));
+      map.fitBounds(L.latLngBounds(pts).pad(0.12));
+    });
+
+    return div;
+  };
+  control.addTo(map);
+}
+buildLayerControl();
+
+const info = L.control({ position: 'topleft' });
+info.onAdd = function() {
+  const div = L.DomUtil.create('div', 'map-panel info-box collapsed');
+  L.DomEvent.disableClickPropagation(div);
+  L.DomEvent.disableScrollPropagation(div);
+  const tierRows = ANCIENT_TIERS.map(t => `<div><span class="swatch" style="background:${t[1]}"></span>${esc(t[0])}★</div>`).join('');
+  const branchRows = Object.entries(BRANCH_COLORS).map(([k, v]) => `<div><span class="swatch" style="background:${v}"></span>${esc(k)}</div>`).join('');
+  div.innerHTML = `
+    <div class="info-head" role="button" tabindex="0" aria-expanded="false">
+      <strong>SDD Bases / HRA Fleet + Ancient Beasts</strong>
+      <button type="button" aria-label="Toggle information">+</button>
+    </div>
+    <div class="info-body">
+      <p><strong>Military:</strong> SDC, branch HQs, 8 regional commands, JB-01–JB-47, 10 HRA Maelstroms, and HRA Abyss.</p>
+      <p><strong>JB Branch Filter:</strong> select one or more branches to show only Joint Bases that contain them.</p>
+      <p><strong>Ancient Beasts:</strong> 27 arrival zones only — not a global survivor count. Inner 100 km, outer 120 km max.</p>
+      <p class="warn">Fleet positions are approximate planning markers. Abyss exact location is undisclosed. Overlapping Ancient Beast zones are not de-duplicated.</p>
+      <div class="legend-grid">${tierRows}${branchRows}</div>
+    </div>`;
+  const head = div.querySelector('.info-head');
+  const btn = div.querySelector('button');
+  const toggle = () => {
+    div.classList.toggle('collapsed');
+    const collapsed = div.classList.contains('collapsed');
+    head.setAttribute('aria-expanded', String(!collapsed));
+    btn.textContent = collapsed ? '+' : '−';
+  };
+  head.addEventListener('click', toggle);
+  head.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+  return div;
+};
+info.addTo(map);
+
+const pts = BASES.map(b => [b.lat, b.lon])
+  .concat(FLEET.map(f => [f.lat, f.lon]))
+  .concat(BEASTS.map(b => [b.lat, b.lon]));
+map.fitBounds(L.latLngBounds(pts).pad(0.12));
+</script>
+</body>
+</html>

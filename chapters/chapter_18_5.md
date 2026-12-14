@@ -70,6 +70,9 @@ Three of those forty-seven bases now meant something to Kael:
 -   **Hikone Defense Base (Shiga)** --- **Territorial Pacification
     Vanguard** stronghold approximately **120 kilometers away**.
 
+The **Matsusaka Naval Base (Mie)** remained outside the 100 km
+destruction radius and was not affected.
+
 ## II. Societal Caste Hierarchy
 
 Long before the collapse, humanity had already stopped organizing itself

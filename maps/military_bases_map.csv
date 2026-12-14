@@ -1,0 +1,62 @@
+kind,id,name,lat,lon,region,prefecture,location,branches,notes
+supreme,Command-00,Supreme Defense Command (SDC),36.238,137.972,Chubu,Nagano,Nagano Strategic Citadel,TPV;HRA;ASC;OSL;VG,National command authority
+branch_hq,Branch Command-01,TPV Headquarters,36.238,137.972,Chubu,Nagano,Camp Matsumoto,TPV,National Army Headquarters
+branch_hq,Branch Command-02,HRA Headquarters,33.1592,129.7228,Kyushu,Nagasaki,Sasebo Grand Naval Base,HRA,National Navy Headquarters
+branch_hq,Branch Command-03,ASC Headquarters,42.7752,141.6923,Hokkaido,Hokkaido,Chitose Sky Fortress,ASC,National Air Force Headquarters
+branch_hq,Branch Command-04,OSL Headquarters,36.0835,140.0764,Kanto,Ibaraki,Tsukuba Orbital Command,OSL,National Space Force Headquarters
+branch_hq,Branch Command-05,Verdant Guard Directorate,35.0116,135.7681,Kansai,Kyoto,Kyoto Black Citadel,VG,National Special Operations Headquarters
+regional_command,Regional Command-01,Northern Defense Command,42.7752,141.6923,Hokkaido,Hokkaido,Chitose Joint Fortress,TPV;HRA;ASC;OSL;VG,Arctic Defense; Missile Early Warning; Northern Fleet
+regional_command,Regional Command-02,Tohoku Defense Command,38.2682,140.8694,Tohoku,Miyagi,Sendai Fortress,TPV;HRA;ASC;OSL;VG,Regional Joint Operations
+regional_command,Regional Command-03,Eastern Defense Command,35.6975,139.413,Kanto,Tokyo,Tachikawa Strategic Base,TPV;HRA;ASC;OSL;VG,Regional Joint Operations
+regional_command,Regional Command-04,Central Defense Command,35.1815,136.9066,Chubu,Aichi,Nagoya Command Complex,TPV;HRA;ASC;OSL;VG,Regional Joint Operations
+regional_command,Regional Command-05,Western Defense Command,35.0116,135.7681,Kansai,Kyoto,Kyoto Strategic Fortress,TPV;HRA;ASC;OSL;VG,Regional Joint Operations
+regional_command,Regional Command-06,Chugoku Defense Command,34.4268,132.7431,Chugoku,Hiroshima,Higashihiroshima Fortress,TPV;HRA;ASC;OSL;VG,Regional Joint Operations
+regional_command,Regional Command-07,Shikoku Defense Command,33.79,132.872,Shikoku,Ehime,Toon Military Complex,TPV;HRA;ASC;OSL;VG,Regional Joint Operations
+regional_command,Regional Command-08,Southern Defense Command,32.885,130.806,Kyushu,Kumamoto,Kikuyo Military Fortress,TPV;HRA;ASC;OSL;VG,Regional Joint Operations
+joint_base,JB-01,Chitose Joint Fortress,42.7752,141.6923,Hokkaido,Hokkaido,Chitose Joint Fortress,TPV;ASC;HRA,Major Strategic Joint Base
+joint_base,JB-02,Towada Base,40.6128,141.205,Tohoku,Aomori,Towada Base,ASC;OSL,Major Strategic Joint Base
+joint_base,JB-03,Kitakami Base,39.2868,141.1132,Tohoku,Iwate,Kitakami Base,TPV,
+joint_base,JB-04,Sendai Fortress,38.2682,140.8694,Tohoku,Miyagi,Sendai Fortress,TPV;ASC;OSL,Regional command host
+joint_base,JB-05,Daisen Base,39.4531,140.4753,Tohoku,Akita,Daisen Base,TPV,
+joint_base,JB-06,Tendo Base,38.3622,140.3783,Tohoku,Yamagata,Tendo Base,TPV,
+joint_base,JB-07,Koriyama Base,37.4004,140.3597,Tohoku,Fukushima,Koriyama Base,ASC;TPV,
+joint_base,JB-08,Tachikawa Strategic Base,35.6975,139.413,Kanto,Tokyo,Tachikawa Strategic Base,ASC;VG;OSL,Regional command host
+joint_base,JB-09,Yokosuka Naval Citadel,35.2813,139.6722,Kanto,Kanagawa,Yokosuka Naval Citadel,HRA;VG,
+joint_base,JB-10,Narita Air Fortress,35.7767,140.3189,Kanto,Chiba,Narita Air Fortress,ASC,
+joint_base,JB-11,Kumagaya Logistics Base,36.1473,139.3886,Kanto,Saitama,Kumagaya Logistics Base,TPV,
+joint_base,JB-12,Maebashi Mountain Base,36.3895,139.0634,Kanto,Gunma,Maebashi Mountain Base,TPV,
+joint_base,JB-13,Utsunomiya Armored Base,36.5551,139.8828,Kanto,Tochigi,Utsunomiya Armored Base,TPV,
+joint_base,JB-14,Tsukuba Orbital Command,36.0835,140.0764,Kanto,Ibaraki,Tsukuba Orbital Command,OSL;ASC,OSL branch HQ host
+joint_base,JB-15,Nagaoka Coastal Base,37.4463,138.8513,Chubu,Niigata,Nagaoka Coastal Base,HRA,Major Strategic Joint Base
+joint_base,JB-16,Takaoka Naval Station,36.7541,137.0257,Chubu,Toyama,Takaoka Naval Station,HRA,
+joint_base,JB-17,Komatsu Defense Base,36.4084,136.4456,Chubu,Ishikawa,Komatsu Defense Base,ASC;HRA,
+joint_base,JB-18,Tsuruga Naval Base,35.6452,136.0558,Chubu,Fukui,Tsuruga Naval Base,HRA,
+joint_base,JB-19,Matsumoto Mountain Fortress,36.238,137.972,Chubu,Nagano,Matsumoto Mountain Fortress,TPV,TPV branch HQ / SDC host area
+joint_base,JB-20,Kofu Air Base,35.6623,138.5683,Chubu,Yamanashi,Kofu Air Base,ASC,
+joint_base,JB-21,Seki Armored Arsenal,35.4958,136.9179,Chubu,Gifu,Seki Armored Arsenal,TPV,
+joint_base,JB-22,Hamamatsu Air Fortress,34.7108,137.7261,Chubu,Shizuoka,Hamamatsu Air Fortress,ASC,
+joint_base,JB-23,Nagoya Command Complex,35.1815,136.9066,Chubu,Aichi,Nagoya Command Complex,TPV;Logistics,Regional command host
+joint_base,JB-24,Kyoto Black Citadel,35.0116,135.7681,Kansai,Kyoto,Kyoto Black Citadel,VG;OSL,Verdant Guard branch HQ / hidden Command-05
+joint_base,JB-25,Sakai Logistics Fortress,34.48,135.42,Kansai,Osaka,Sakai Logistics Fortress,TPV;HRA,Southern Sakai; inside the 100 km Infernal Phoenix radius
+joint_base,JB-26,Himeji Naval Fortress,34.8154,134.6855,Kansai,Hyogo,Himeji Naval Fortress,HRA,Major Strategic Joint Base
+joint_base,JB-27,Hikone Defense Base,35.2744,136.2596,Kansai,Shiga,Hikone Defense Base,TPV,
+joint_base,JB-28,Tenri Security Base,34.55,135.8,Kansai,Nara,Tenri Security Base,VG,Southern Tenri; inside the 100 km Infernal Phoenix radius
+joint_base,JB-29,Gobo Coastal Base,33.8815,135.1524,Kansai,Wakayama,Gobo Coastal Base,HRA,Inside the 100 km Infernal Phoenix radius
+joint_base,JB-30,Matsusaka Naval Base,34.5779,136.5276,Kansai,Mie,Matsusaka Naval Base,HRA,Outside the 100 km Infernal Phoenix radius; not affected
+joint_base,JB-31,Higashihiroshima Fortress,34.4268,132.7431,Chugoku,Hiroshima,Higashihiroshima Fortress,TPV;ASC,Regional command host
+joint_base,JB-32,Kurashiki Logistics Base,34.585,133.772,Chugoku,Okayama,Kurashiki Logistics Base,TPV,
+joint_base,JB-33,Izumo Coastal Base,35.3669,132.7556,Chugoku,Shimane,Izumo Coastal Base,HRA,
+joint_base,JB-34,Kurayoshi Defense Base,35.4302,133.8256,Chugoku,Tottori,Kurayoshi Defense Base,TPV,
+joint_base,JB-35,Hofu Naval Fortress,34.0516,131.5626,Chugoku,Yamaguchi,Hofu Naval Fortress,HRA;ASC,Major Strategic Joint Base
+joint_base,JB-36,Toon Military Complex,33.79,132.872,Shikoku,Ehime,Toon Military Complex,HRA;TPV,Regional command host
+joint_base,JB-37,Marugame Naval Station,34.2895,133.7977,Shikoku,Kagawa,Marugame Naval Station,HRA,
+joint_base,JB-38,Naruto Coastal Base,34.1726,134.6088,Shikoku,Tokushima,Naruto Coastal Base,HRA,
+joint_base,JB-39,Nankoku Air & Naval Base,33.5757,133.6415,Shikoku,Kochi,Nankoku Air & Naval Base,ASC;HRA,
+joint_base,JB-40,Iizuka Defense Base,33.6459,130.6913,Kyushu,Fukuoka,Iizuka Defense Base,TPV,Major Strategic Joint Base
+joint_base,JB-41,Tosu Logistics Base,33.3783,130.5066,Kyushu,Saga,Tosu Logistics Base,TPV,
+joint_base,JB-42,Sasebo Grand Naval Base,33.1592,129.7228,Kyushu,Nagasaki,Sasebo Grand Naval Base,HRA,Major Strategic Joint Base / HRA HQ host
+joint_base,JB-43,Kikuyo Military Fortress,32.885,130.806,Kyushu,Kumamoto,Kikuyo Military Fortress,TPV;ASC,Regional command host
+joint_base,JB-44,Beppu Air Base,33.2846,131.4913,Kyushu,Oita,Beppu Air Base,ASC,
+joint_base,JB-45,Miyakonojo Air Station,31.7195,131.0614,Kyushu,Miyazaki,Miyakonojo Air Station,ASC,
+joint_base,JB-46,Kirishima Expeditionary Base,31.741,130.7631,Kyushu,Kagoshima,Kirishima Expeditionary Base,HRA;ASC,
+joint_base,JB-47,Uruma Island Defense Complex,26.3792,127.8578,Kyushu,Okinawa,Uruma Island Defense Complex,HRA;ASC;OSL,Major Strategic Joint Base

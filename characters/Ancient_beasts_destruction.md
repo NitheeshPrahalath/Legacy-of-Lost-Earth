@@ -108,5 +108,5 @@
 - **Thunder Seraph exception:** Mount Elbrus's 60★ storm kills survivors beyond the 120 km radius as well, so its final count is **0** even though the raw 120 km calculation gives 12.
 - **High-uncertainty locations:** Mid-Atlantic Ridge, Lake Baikal, Altai (Belukha), Ross Ice Shelf, Challenger Deep, and Dome A need exact coordinates for real GIS calculation.
 - **Relocation note:** Ouroboros Serpent (Giza) and Fire Ape King (Hampi) now sit inside dense historic population belts, adding ~2,000 and ~1,600 survivors respectively; Mountain-God Titan's move to remote Altai drops its 900 survivors to 0.
-- **Japan canon cue:** Infernal Phoenix (Nachi Waterfall, 55.5★) is the Japan-relevant entry; 100–120 km exposure ~250,000, estimated survivors **113**.
+- **Japan canon cue:** Infernal Phoenix (Nachi Waterfall, 55.5★) is the Japan-relevant entry; 100–120 km exposure ~250,000, estimated survivors **113**. **Kansai bases:** JB-25 (Sakai), JB-28 (Tenri), and JB-29 (Gobo) fall inside the 100 km radius; JB-30 (Matsusaka) remains outside.
 - Source references: `characters/Ancient_Beasts.xls` (names/locations) and `LostEarth_MasterLore.docx` (Ancient Beasts context; 60★ apex examples include Primal Roc, Skyfire Dragon, Thunder Seraph, Abyssal Tiamat, Eclipsing Behemoth).

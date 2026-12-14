@@ -1,0 +1,12 @@
+kind,id,name,lat,lon,region,prefecture,location,branches,notes
+fleet_abyss,HRA-ABYSS,HDV Abyss (Class I) — Approx. Deployment Area,28.5,140.5,Pacific,,Western Pacific (approximate),HRA,Permanent submerged station; never docks; exact location classified/undisclosed. Marker is planning approximation only.
+fleet_maelstrom,HRA-MAEL-01,HDV Maelstrom — Northern Defense Command,42.8,144.8,Hokkaido,Hokkaido,Off Hokkaido Pacific coast (approx.),HRA,Assigned to Regional Command-01 coastal operating area; approximate anchor/patrol area.
+fleet_maelstrom,HRA-MAEL-02,HDV Maelstrom — Tohoku Defense Command,38.1,142.2,Tohoku,Miyagi,Off Sanriku/Sendai coast (approx.),HRA,Assigned to Regional Command-02 coastal operating area; approximate anchor/patrol area.
+fleet_maelstrom,HRA-MAEL-03,HDV Maelstrom — Eastern Defense Command,34.5,139.9,Kanto,Tokyo/Chiba,Off Boso Peninsula (approx.),HRA,Assigned to Regional Command-03 coastal operating area; approximate anchor/patrol area.
+fleet_maelstrom,HRA-MAEL-04,HDV Maelstrom — Central Defense Command,34.0,137.2,Chubu,Aichi/Mie,Off Enshu-nada (approx.),HRA,Assigned to Regional Command-04 coastal operating area; approximate anchor/patrol area.
+fleet_maelstrom,HRA-MAEL-05,HDV Maelstrom — Western Defense Command,33.3,135.1,Kansai,Wakayama,Off Kii Channel (approx.),HRA,Assigned to Regional Command-05 coastal operating area; approximate anchor/patrol area.
+fleet_maelstrom,HRA-MAEL-06,HDV Maelstrom — Chugoku Defense Command,33.9,131.7,Chugoku,Yamaguchi,Off western Seto Inland Sea approaches (approx.),HRA,Assigned to Regional Command-06 coastal operating area; approximate anchor/patrol area.
+fleet_maelstrom,HRA-MAEL-07,HDV Maelstrom — Shikoku Defense Command,32.7,133.5,Shikoku,Kochi,Off Tosa Bay (approx.),HRA,Assigned to Regional Command-07 coastal operating area; approximate anchor/patrol area.
+fleet_maelstrom,HRA-MAEL-08,HDV Maelstrom — Southern Defense Command,30.5,129.5,Kyushu,Kagoshima,Off Osumi/East China Sea approaches (approx.),HRA,Assigned to Regional Command-08 coastal operating area; approximate anchor/patrol area.
+fleet_maelstrom,HRA-MAEL-09,HDV Maelstrom — Sasebo Reserve 1,32.8,129.2,Kyushu,Nagasaki,"Near Sasebo (reserve, approx.)",HRA,Sasebo reserve; approximate anchor/patrol area.
+fleet_maelstrom,HRA-MAEL-10,HDV Maelstrom — Sasebo Reserve 2,32.5,128.7,Kyushu,Nagasaki,"West of Sasebo (reserve, approx.)",HRA,Sasebo reserve; approximate anchor/patrol area.

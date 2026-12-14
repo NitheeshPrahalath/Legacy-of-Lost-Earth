@@ -267,7 +267,7 @@ Visual hierarchy = social hierarchy in 2120 Earth.
 - New hard numbers (distances, stats, counts, dates) — keep a mental ledger; a fresh session must not contradict Ch 19's stat report or the Ch 23 fleet numbers (1 Juggernaut / 20 Leviathans / 94 combat + 40 SDD general personnel / ~3,000 civilians).
 
 ### 9.3 Known intentionally-ignored inconsistencies (DO NOT "fix")
-1. **Infernal Phoenix (Nachi Waterfall) territory / Ch 18's ≥100 km destruction radius** — Ch 18's radius is correct and intentional. The prelude's "100km2 area" is not a competing radius figure. Do not reconcile or edit.
+1. **Infernal Phoenix (Nachi Waterfall) territory / Ch 18's ≥100 km destruction radius** — Ch 18's radius is correct and intentional. The prelude's "100km2 area" is not a competing radius figure. Do not reconcile or edit. **Base placement:** JB-25 (Sakai), JB-28 (Tenri), and JB-29 (Gobo) lie inside the 100 km radius and are destroyed; JB-30 (Matsusaka) lies outside it and remains operational.
 2. **MasterLore "Tokyo Metaverse College" vs Ch 1 "Osaka Metaverse College"** — Osaka (story text) is canon. Note only, never edit.
 
 ---
@@ -281,7 +281,7 @@ Visual hierarchy = social hierarchy in 2120 Earth.
 5. **Tanaka's family library / the forgetting.** An asset against the Sovereign Nations' food-and-history control.
 6. **Kael's parents.** Buried memories surfaced by the fruit; who were they, what happened?
 7. **The 27 Ancient Beasts & dwindling Viraya.** 4.4T → 1.18T units; someone must act before power runs out. Beast 27 (Eclipsing Behemoth, 60★) looms as a world-end.
-8. **Destroyed SDD bases** (`To-be-added-later`): JB-25 Osaka (Sakai Logistics Fortress), JB-28 Nara (Tenri Security Base), JB-29 Wakayama (Gobo Coastal Base), JB-30 Mie (Matsusaka Naval Base) — the trail of destruction adjacent to Kael's route.
+8. **Destroyed SDD bases** (`To-be-added-later`): JB-25 Osaka (Sakai Logistics Fortress), JB-28 Nara (Tenri Security Base), JB-29 Wakayama (Gobo Coastal Base) — the trail of destruction adjacent to Kael's route. JB-30 Mie (Matsusaka Naval Base) lies outside the 100 km radius and remains operational.
 9. **Emily's aftermath** of the Library seizure; **Tanaka's survival** post-Yodo.
 10. **Kael's awakening grade** climbing toward the Rainbow tier — what does the apex cost?
 

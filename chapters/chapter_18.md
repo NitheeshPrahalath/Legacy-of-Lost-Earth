@@ -339,14 +339,15 @@ kilometers.\"
 \"Nara Prefecture and Wakayama Prefecture have suffered near-total
 destruction.\"
 
-\"Large portions of Mie Prefecture continue burning beneath uncontrolled
-firestorms.\"
+\"Southern Mie Prefecture continues burning beneath uncontrolled
+firestorms, but the Matsusaka Naval Base remains outside the primary
+destruction radius.\"
 
 \"The situation throughout Osaka remains critical.\"
 
 \"Awaji Island in Hyogo Prefecture has also been completely devastated.
-Every major **Joint Base** within those regions has been lost. No
-confirmed survivors have been reported.\"
+Every major **Joint Base** in Nara, Wakayama, and Osaka has been lost.
+No confirmed survivors have been reported.\"
 
 \"The **Tenri Security Base** in Nara was also destroyed.\"
 
@@ -490,8 +491,11 @@ directions.\"
 
 \"There is one **Joint Defense Base** located within each prefecture.\"
 
-\"The **Joint Defense Bases** in **Nara**, **Wakayama**, **Mie**, and
-**Osaka** have all been confirmed destroyed.\"
+\"The **Joint Defense Bases** in **Nara**, **Wakayama**, and **Osaka**
+have all been confirmed destroyed.\"
+
+\"The **Matsusaka Naval Base** in **Mie** remains outside the primary
+destruction radius and is still operational.\"
 
 She paused briefly before continuing.
 
