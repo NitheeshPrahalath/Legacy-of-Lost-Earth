@@ -40,12 +40,26 @@ On the opposite side of the tables sat a SDD officer, his uniform was also in gr
 
 The person in picture spoke up.
 
-"Kael Ardyn. Son of the distinguished researchers, Mr. and Mrs. Ardyn. It is a pleasure to finally meet you, although I wish the circumstances had been considerably better.
+"Kael Ardyn. Son of the distinguished researchers, Mr. and Mrs. Ardyn. I am Ren ishida, Major-Tactical Rank, Company Commander of Relief Detachment, stationed at Joint Base 24 – Kyoto Black Citadel. It is a pleasure to finally meet you, although I wish the circumstances had been considerably better."
 
-First and foremost, I'm glad to see that you've made it through such an ordeal. Captain-Prime Ariga briefed me on your condition and the circumstances surrounding your survival over the past three months. I must say, you've endured quite a great deal.
+Kael was a bit amused about how they found his identity so easily. Then he remembered that they had access to all the citizens profiles and it was a easy matter to analyse a face and get the information needed.
 
-I also want to express my condolences for your loss. I understand that no words from me could possibly make that any easier.
+"Sit down first."
 
-I'm certain you have questions, perhaps more than a few. And, as it happens, I have some questions of my own. I suggest we take our time and address them one at a time. There's no need to rush. Sit down first."
+Kael sat down,
 
-Kael sat down
+"First and foremost, I'm glad to see that you've made it through such an ordeal. Captain-Prime Ariga briefed me on your condition and the circumstances surrounding your survival over the past three months. I must say, you've endured quite a great deal.
+
+I also want to express my condolences for your loss. 
+
+I'm certain you have questions, perhaps more than a few. And, as it happens, I have some questions of my own. I suggest we take our time and address them one at a time."
+
+"Is it true that you ate the meat of the mutated animals to survive?", The other three officers had a little glint over their eyes when this quesiton was asked.
+
+"Yes, I couldn't find anything to eat, I remembered that people used to have cooked meat from my mothers "
+
+Kael was silent for a moment. Then he asked a important question he had, "Has there been any cure for the mutation."
+
+His question stemmed from the fact of what he had seen in the past 3 months, not just humans, animals, birds and even insects. The environment itself was changing. He wanted to know if humans had any way to survive this ordeal.
+
+Ren expected this question, "The researchers have found something, it is not exactly a cure - They found that humans with stronger resistance and adaptability were able to survive more, so all people who are not able to handle the mutation were given with doses that could improve the adaptability of the body. The mutation rate of humans and other living animals was slower in regions away from the "

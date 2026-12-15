@@ -298,7 +298,7 @@ Behind him, framed in the hatch, a Major-Tactical in a plain black coat waited w
 
 Hayase straightened and raised his voice across the clearing.
 
-“I am Captain-Prime Hayase, Second-in-Command of the 14th Relief Detachment, stationed at Joint Base 24 – Kyoto Black Citadel.”
+“I am Captain-Prime Hayase, Second-in-Command of the Relief Detachment, stationed at Joint Base 24 – Kyoto Black Citadel.”
 
 Then his gaze settled on Ariga.
 
