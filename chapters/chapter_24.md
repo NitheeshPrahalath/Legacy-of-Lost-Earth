@@ -4,62 +4,188 @@
 
 By dawn, the clearing had become an evacuation site.
 
-The Leviathans sat in a wide ring, ramps down, while queues of civilians—blanketed, tagged, and stabilized—moved slowly into their holds. The Juggernaut took the SDD wounded and the shelter's surviving soldiers. Medics and automated stretcher platforms worked the lines between them.
+The Leviathans stood in a wide ring around the shelter, their ramps lowered as queues of civilians—blanketed, tagged, and medically stabilised—moved slowly into their holds. The Juggernaut was taking aboard the SDD wounded and the shelter's surviving soldiers. Medics moved between the lines, assisted by automated stretcher platforms that carried those too weak to walk.
 
-Two Leviathans remained behind. Their crews had already begun converting the shelter into a repair site. Robots and noncombatants hauled broken panels and power conduits through the lower floors. The shelter would function again.
+Two Leviathans remained behind. Their crews had already begun converting the damaged shelter into a temporary repair site. Robots and support personnel hauled broken panels and power conduits through the lower floors, while engineering teams assessed the structure. The shelter would not be abandoned. It would be brought back into operation.
 
-Kael had initially planned on boarding the Leviathan along with the civilians. But an SDD Sub-Prime informed him that the company commander was calling for him.
+Kael had initially intended to board one of the Leviathans with the other civilians. But before he could join the queue, an SDD Sub-Prime approached him.
 
-So Kael boarded the Juggernaut along with Cherry, who was on his shoulder.
+"The company commander has requested your presence."
 
-The inside of the Juggernaut was nothing like its outer bulk—like a solid slab of black armour with a cannon bolted to its back. Inside, the ramp set him down in a lit, ordered world.
+That was how Kael found himself boarding the Juggernaut instead, with Cherry perched quietly on his shoulder.
 
-At the hatch, a mechanical voice spoke out. "Unauthorised person detected. Requesting permission from Commander in charge."
+The interior was nothing like the vehicle's imposing exterior. From outside, the Juggernaut looked like a solid slab of black armour with a massive cannon mounted on its back. Inside, however, the ramp opened into a brightly lit, meticulously organised space. Everything appeared to have a designated place and purpose. There was no visible clutter, no unnecessary movement.
 
-The Sub-Prime said, "You're not military. So you will need Guest authorisation from the Company commander to let you in."
+At the entrance, a mechanical voice announced:
 
-He looked at Cherry for a second, "You will need one for your cat as well."
+"Unauthorised personnel detected. Requesting permission from the commanding officer."
 
-Few seconds later.
+The Sub-Prime stepped forward and placed his identification against the reader.
 
-The reader pulsed amber. Somewhere above them, a door acknowledged it.
+"You're a civilian, so you'll need guest authorisation from the company commander before the system allows you inside."
 
-"Follow me," the Sub-Prime said. "The ship might mark you as a target if you roam into any unauthorised place with your guest access."
+His gaze shifted briefly to Cherry.
 
-"Kael, this is the Juggernaut, an SDD Aero-Cruiser - 68m long...",Iris filled in Kael information on the Juggernaut.
+"Your cat will need separate authorisation as well."
 
-Kael kept his eyes forward.
+A few seconds passed.
 
-Soon Kael was led into a small cabin large enough for 5 people too sit. The room had a table and few chairs on one side off the table. 3 people sat one it. All of them were in formal SDD officer uniform . two among them had graphite color uniform, While another had olive grey, all of them had 2 stripes if silver on their shoulder. The one with the olive grey uniform was Hayase, whom he had met earlier.
+The reader pulsed amber. Somewhere deeper inside the vehicle, a mechanism clicked, followed by the muted sound of a door unlocking.
 
-Iris spoke in his mind, ‘kael they are OSL and TPV SDD - Captain prime rank.’
+"You're cleared," the Sub-Prime said. "Follow me."
 
-On the opposite side of the tables sat a SDD officer, his uniform was also in graphite colour, he had three stripes on his shoulder. He looked like a man in his early 30s.
+He turned and began walking.
 
-"This person should be the Company Commander, he is a Major-Tactical rank."
+"One more thing. Your guest access is restricted. Don't wander into areas you're not authorised to enter. If you do, the ship's security system may identify you as a potential threat."
 
-The person in picture spoke up.
+Kael nodded and followed him.
 
-"Kael Ardyn. Son of the distinguished researchers, Mr. and Mrs. Ardyn. I am Ren ishida, Major-Tactical Rank, Company Commander of Relief Detachment, stationed at Joint Base 24 – Kyoto Black Citadel. It is a pleasure to finally meet you, although I wish the circumstances had been considerably better."
+As they walked, IRIS began supplying information directly into his mind.
 
-Kael was a bit amused about how they found his identity so easily. Then he remembered that they had access to all the citizens profiles and it was a easy matter to analyse a face and get the information needed.
+*Kael, this is the TPV Juggernaut, a Class III SDD Aero-Cruiser. It is sixty-eight metres long and designed to function as a mobile military deployment platform.*
 
-"Sit down first."
+Kael kept his eyes forward, listening while taking in the unfamiliar surroundings.
 
-Kael sat down,
+The Sub-Prime led him through a series of corridors before stopping at a door. It opened automatically, revealing a compact briefing room with enough space for five people to sit comfortably.
 
-"First and foremost, I'm glad to see that you've made it through such an ordeal. Captain-Prime Ariga briefed me on your condition and the circumstances surrounding your survival over the past three months. I must say, you've endured quite a great deal.
+A table occupied the centre of the room, with several chairs arranged around it.
 
-I also want to express my condolences for your loss. 
+Three officers were seated on one side.
 
-I'm certain you have questions, perhaps more than a few. And, as it happens, I have some questions of my own. I suggest we take our time and address them one at a time."
+All wore formal SDD uniforms. Two had graphite-coloured coats, while the third wore olive-grey. Each had two silver stripes on their shoulders.
 
-"Is it true that you ate the meat of the mutated animals to survive?", The other three officers had a little glint over their eyes when this quesiton was asked.
+Kael recognised the officer in olive-grey.
 
-"Yes, I couldn't find anything to eat, I remembered that people used to have cooked meat from my mothers "
+Captain-Prime Hayase.
 
-Kael was silent for a moment. Then he asked a important question he had, "Has there been any cure for the mutation."
+On the opposite side of the table sat another officer. His uniform was also graphite, but unlike the others, he had three silver stripes on his shoulders. He appeared to be in his early thirties, with a composed expression and an air of quiet authority.
 
-His question stemmed from the fact of what he had seen in the past 3 months, not just humans, animals, birds and even insects. The environment itself was changing. He wanted to know if humans had any way to survive this ordeal.
+IRIS identified them before Kael could ask.
 
-Ren expected this question, "The researchers have found something, it is not exactly a cure - They found that humans with stronger resistance and adaptability were able to survive more, so all people who are not able to handle the mutation were given with doses that could improve the adaptability of the body. The mutation rate of humans and other living animals was slower in regions away from the "
+*The three officers are Captain-Prime rank. Hayase belongs to the TPV branch. The other two are from OSL.*
+
+Her attention shifted to the man opposite them.
+
+*The officer across the table is a Major-Tactical. Rank 03, belonging to OSL. Given his position and insignia, he is most likely the company commander.*
+
+The Major-Tactical looked up.
+
+"Kael Ardyn. Son of the distinguished researchers, Mr and Mrs Ardyn."
+
+He gave a slight nod.
+
+"I am Ren Ishida, Major-Tactical, company commander of the Relief Detachment stationed at Joint Base 24—Kyoto Black Citadel. It is a pleasure to finally meet you, although I wish the circumstances had been considerably better."
+
+Kael was momentarily amused by how easily they had identified him. Then he remembered that the SDD had access to the population registry. Matching his face against a citizen profile would hardly have been difficult.
+
+"Please, sit down," Ishida said.
+
+Kael took the empty chair.
+
+"First and foremost, I'm glad you've made it through such an ordeal. Captain-Prime Ariga briefed me on your condition and the circumstances surrounding your survival over the past three months."
+
+Ishida paused, studying him.
+
+"You've endured quite a great deal. I also want to express my condolences for your loss."
+
+Kael lowered his gaze for a moment.
+
+"I'm certain you have questions. Probably more than a few. And, as it happens, I have some questions of my own. I suggest we take our time and address them one at a time."
+
+One of the officers leaned forward slightly.
+
+"Is it true that you survived by eating the flesh of mutated animals?"
+
+There was a subtle change in the room. The other officers exchanged brief glances, and Kael noticed a faint glint of interest in their eyes.
+
+He answered without hesitation.
+
+"Yes. I couldn't find anything else to eat. I remembered reading about people eating cooked meat in one of my mother's old history books. At the time, I was desperate. I thought it might be my only chance."
+
+He paused, recalling the memory.
+
+"I found a dead mutated dog, tore off a piece of its flesh, and cooked it using the fire from a nearby burning robot. After eating it, I started feeling stronger."
+
+The officers remained silent.
+
+Kael couldn't tell whether they were surprised by his answer or by the implications of it.
+
+But he had a question of his own—one that had been troubling him far more than their curiosity.
+
+"Has anyone found a cure for the mutation?"
+
+His question came from everything he had witnessed over the past two months. It wasn't just humans and animals. Birds, insects, and even the environment itself were changing. The world he had known was slowly becoming something else.
+
+He wanted to know whether humanity had any way to survive it.
+
+Ishida seemed to have anticipated the question.
+
+"To answer that, I'll have to share information that is still restricted. However, given your circumstances, I believe you're entitled to understand at least the broad picture. Besides, sooner or later, this information will have to be made public."
+
+He folded his hands on the table.
+
+"Before the catastrophe, several research expeditions were investigating unexplored regions of the planet. One of them was operating in Challenger Deep, in the Mariana Trench. During their research, they unknowingly disturbed an ancient existence buried deep beneath the ocean."
+
+His expression grew more serious.
+
+"This disturbance triggered something far beyond the expedition itself. The awakening appears to have set off a chain reaction, causing similar entities across the world to awaken. At present, twenty-seven such creatures have been confirmed."
+
+He let that number settle before continuing.
+
+"The awakening of these creatures alone was enough to devastate enormous regions of the planet. But their arrival was only the beginning. Each awakening released an unfamiliar form of energy into the surrounding environment. It spread outward from the point of origin, eventually reaching every corner of the world."
+
+"This energy appears to have an effect on living organisms, and possibly on other forms of matter as well. We've also observed unusual changes in the surrounding environment. For now, we've designated it as 'Beast Energy.'"
+
+Ishida paused briefly.
+
+"This energy is responsible for the mutations. Animals exposed to it undergo physical changes, often becoming larger, stronger, and considerably more aggressive. Plants have shown different responses. Their genetic structures appear to be changing, becoming more resilient as time passes. The mutations are not limited to any single species."
+
+"But humans..."
+
+He stopped.
+
+"Human beings respond differently. Most are unable to adapt to the changes taking place inside their bodies. Their systems begin to fail as the mutation progresses. Some lose their mental faculties and become little more than violent, instinct-driven creatures. Even those cases are temporary. They rarely survive beyond a day."
+
+Ishida's voice remained steady, but his expression had hardened.
+
+"Those who manage to adapt are different. Their bodies don't simply survive the mutation. They change in ways that make them considerably stronger. Their entire genetic structure becomes more resilient."
+
+Kael listened without interrupting.
+
+"Initially, our researchers estimated that roughly fifteen per cent of humanity might survive the process. However, the latest projections are considerably worse. Based on the data collected so far, we may lose another substantial portion of the population before the mutation stabilises."
+
+Kael's fingers tightened slightly against the edge of the table.
+
+Another substantial portion.
+
+As if the billions who had already died were not enough.
+
+Ishida continued.
+
+"That brings us to the question of survival. Researchers have been studying why some people adapt while others don't. One of the strongest correlations they've found is between a person's natural resistance to the energy and their ability to withstand the mutation."
+
+He leaned back slightly.
+
+"Based on those findings, experimental compounds were developed to improve the body's adaptability. They were administered to people considered at risk, in the hope of increasing their chances of surviving the process."
+
+"Did they work?" Kael asked.
+
+"To an extent. The results have been encouraging, but far from conclusive. They don't guarantee survival, and they certainly aren't a cure. We still don't understand enough about the underlying process to call them one."
+
+Ishida glanced briefly at the other officers before continuing.
+
+"There's another factor. The intensity of the mutation varies depending on the region. The closer a location is to an awakening site, the stronger the energy concentration tends to be. Consequently, the survival rate in those areas is significantly lower."
+
+He looked directly at Kael.
+
+"People living farther from the epicentres have generally had a better chance of adapting. But the energy has spread worldwide. Distance is no longer a guarantee of safety."
+
+The room fell silent again.
+
+For the first time since entering the Juggernaut, Kael felt that he was beginning to understand the scale of what had happened.
+
+This wasn't an outbreak that could be contained by rebuilding a few cities or eliminating the creatures roaming the wilderness.
+
+The world itself was changing.
+
+And humanity was being forced to change with it.
