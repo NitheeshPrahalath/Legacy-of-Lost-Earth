@@ -142,50 +142,28 @@ Ishida paused briefly.
 
 "But humans..."
 
-He stopped.
+He paused, choosing his words carefully.
 
-"Human beings respond differently. Most are unable to adapt to the changes taking place inside their bodies. Their systems begin to fail as the mutation progresses. Some lose their mental faculties and become little more than violent, instinct-driven creatures. Even those cases are temporary. They rarely survive beyond a day."
+"Human beings responded differently. Most were unable to adapt to the changes taking place inside their bodies. Their systems began to fail as the mutation progressed. Some lost their mental faculties entirely, becoming little more than violent, instinct-driven creatures. Even then, their condition was temporary. They rarely survived beyond a day."
 
-Ishida's voice remained steady, but his expression had hardened.
+"Those of us who managed to adapt were different. The change wasn't obvious at first. It came slowly, settling into the body over time. Little by little, our bodies grew stronger, our physical capabilities improved, and our genetic structure became more resilient. In a sense, our bodies were evolving to withstand the energy."
 
-"Those who manage to adapt are different. Their bodies don't simply survive the mutation. They change in ways that make them considerably stronger. Their entire genetic structure becomes more resilient."
+"That brings us to the question of survival. Researchers have been studying why some people adapted while others didn't. So far, one of the strongest correlations they've identified is a person's ability to withstand the mutation. Those with greater adaptability had a significantly higher chance of surviving."
 
-Kael listened without interrupting.
+Ishida paused, allowing the information to sink in.
 
-"Initially, our researchers estimated that roughly fifteen per cent of humanity might survive the process. However, the latest projections are considerably worse. Based on the data collected so far, we may lose another substantial portion of the population before the mutation stabilises."
+"However, natural adaptability wasn't the only factor we could rely on. To improve the survival rate, researchers developed an experimental compound designed to enhance the body's ability to withstand the mutation. We refer to it as an adaptability enhancer."
 
-Kael's fingers tightened slightly against the edge of the table.
+"It stimulates certain biological responses, improving the body's resistance to the energy and helping it adapt more effectively. It isn't a cure, nor does it guarantee survival.e"
 
-Another substantial portion.
+"There's another factor you need to understand. The intensity of the mutation varies depending on the region. The closer a location is to an awakening site, the higher the concentration of energy tends to be. Consequently, the survival rate in those areas was significantly lower."
 
-As if the billions who had already died were not enough.
+"Most of humanity was fortunate enough to be far from the epicentres, which gave people a better chance of adapting. But even then, the losses were devastating."
 
-Ishida continued.
+His gaze settled on Kael.
 
-"That brings us to the question of survival. Researchers have been studying why some people adapt while others don't. One of the strongest correlations they've found is between a person's natural resistance to the energy and their ability to withstand the mutation."
+"The fact that you survived inside an affected zone is extraordinarily rare. Your chances should have been considerably lower than those of someone living farther away."
 
 He leaned back slightly.
 
-"Based on those findings, experimental compounds were developed to improve the body's adaptability. They were administered to people considered at risk, in the hope of increasing their chances of surviving the process."
-
-"Did they work?" Kael asked.
-
-"To an extent. The results have been encouraging, but far from conclusive. They don't guarantee survival, and they certainly aren't a cure. We still don't understand enough about the underlying process to call them one."
-
-Ishida glanced briefly at the other officers before continuing.
-
-"There's another factor. The intensity of the mutation varies depending on the region. The closer a location is to an awakening site, the stronger the energy concentration tends to be. Consequently, the survival rate in those areas is significantly lower."
-
-He looked directly at Kael.
-
-"People living farther from the epicentres have generally had a better chance of adapting. But the energy has spread worldwide. Distance is no longer a guarantee of safety."
-
-The room fell silent again.
-
-For the first time since entering the Juggernaut, Kael felt that he was beginning to understand the scale of what had happened.
-
-This wasn't an outbreak that could be contained by rebuilding a few cities or eliminating the creatures roaming the wilderness.
-
-The world itself was changing.
-
-And humanity was being forced to change with it.
+"And yet, here you are. The energy has already spread across the world, so distance is no longer a guarantee of safety. Wherever we live, humanity will have to learn to adapt."
