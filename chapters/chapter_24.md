@@ -122,7 +122,9 @@ Ishida seemed to have anticipated the question.
 
 "To answer that, I'll have to share information that is still restricted. However, given your circumstances, I believe you're entitled to understand at least the broad picture. Besides, sooner or later, this information will have to be made public."
 
-He folded his hands on the table.
+He folded his hands on the table. A small digital screen was embedded in its surface. Ishida tapped it once, and the display lit up.
+
+As he spoke, maps, site markers, and data from the reports appeared on the screen.
 
 "Before the catastrophe, several research expeditions were investigating unexplored regions of the planet. One of them was operating in Challenger Deep, in the Mariana Trench. During their research, they unknowingly disturbed an ancient existence buried deep beneath the ocean."
 
@@ -154,16 +156,52 @@ Ishida paused, allowing the information to sink in.
 
 "However, natural adaptability wasn't the only factor we could rely on. To improve the survival rate, researchers developed an experimental compound designed to enhance the body's ability to withstand the mutation. We refer to it as an adaptability enhancer."
 
-"It stimulates certain biological responses, improving the body's resistance to the energy and helping it adapt more effectively. It isn't a cure, nor does it guarantee survival.e"
+"It stimulates certain biological responses, improving the body's resistance to the energy and helping it adapt more effectively. It isn't a cure, nor does it guarantee survival."
 
 "There's another factor you need to understand. The intensity of the mutation varies depending on the region. The closer a location is to an awakening site, the higher the concentration of energy tends to be. Consequently, the survival rate in those areas was significantly lower."
 
-"Most of humanity was fortunate enough to be far from the epicentres, which gave people a better chance of adapting. But even then, the losses were devastating."
+"Most of us were far from the epicentres, which gave us a better chance of adapting. But even then, the losses were devastating."
 
 His gaze settled on Kael.
 
-"The fact that you survived inside an affected zone is extraordinarily rare. Your chances should have been considerably lower than those of someone living farther away."
+"The fact that you survived inside an affected zone is extraordinarily rare."
 
 He leaned back slightly.
 
-"And yet, here you are. The energy has already spread across the world, so distance is no longer a guarantee of safety. Wherever we live, humanity will have to learn to adapt."
+"The energy has already spread across the world, so distance is no longer a guarantee of safety. Wherever we live, humanity will have to learn to adapt."
+
+Kael already knew most of this from Iris, but he kept a faintly surprised expression on his face, letting Ishida believe it was news to him.
+
+One of the Captain-Primes leaned forward and pointed toward Cherry.
+
+"How did you manage to tame this—"
+
+"Captain-Prime Murone." Ishida's voice cut across the room, calm but firm. "That is outside the scope of this discussion. We were authorised to question this civilian only regarding his consumption of mutated animal flesh. Nothing beyond that."
+
+Murone straightened immediately.
+
+The room fell silent.
+
+Ishida turned back to Kael. "When you consumed the mutated flesh, how often did you eat it? And did you notice any adverse effects afterward?"
+
+Kael answered. "At first it was just to survive. Afterward, I felt stronger. My body recovered faster. I didn't notice any sickness from it. So, I had mutated flesh nearly all the time."
+
+Ishida listened without interruption, then gave a small nod.
+
+"At present, there is no established cure for mutation illness," he said. "What we have are only measures to improve the odds of survival. That is all."
+
+On the table screen, the display condensed the meeting into a short summary—Challenger Deep trigger, twenty-seven awakenings, Beast Energy, human adaptation, the enhancer, and Kael's testimony on mutated flesh.
+
+Ishida glanced at the summary once, then closed the screen.
+
+"That will be all for now. You've answered enough."
+
+Ishida looked to one of the officers near the door. "Arrange a waiting room for him. The cat stays with him. He can rest there until we reach the Citadel."
+
+"Yes, sir."
+
+Kael rose, lifting Cherry into his arms. The tension in his shoulders eased only slightly as he followed the officer out of the briefing room.
+
+The waiting room was small but bright, with a chair, a table, a narrow bed, and a clean wall light. It was more than enough for the short trip.
+
+Kael set Cherry down on the bed. She circled once, then curled up beside him.
