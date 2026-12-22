@@ -678,6 +678,29 @@ This separation is fundamental to the SDD system.
 
 ---
 
+## RANK INSIGNIA SHAPES
+
+The standard rank-insignia system uses **brushed silver geometry** across all branches. A collar version carries the compact shape; a shoulder version repeats the same shape at a larger scale.
+
+The SDD does not use conventional stars on its rank insignia. The star counts in Section IX are only external rank equivalents.
+
+| Rank | Insignia Shape |
+|---|---|
+| **Rank 01 — Sub-Prime** | One short horizontal silver bar |
+| **Rank 02 — Captain-Prime** | Two stacked horizontal silver bars |
+| **Rank 03 — Major-Tactical** | Three stacked horizontal silver bars |
+| **Rank 04 — Commander-Regent** | Four stacked horizontal silver bars |
+| **Rank 05 — Colonel-Logis** | Four stacked horizontal silver bars with one narrow vertical central spine |
+| **Rank 06 — Brigadier-Matrix** | One upward geometric chevron |
+| **Rank 07 — Sector-General / Sector-Admiral** | Two stacked geometric chevrons |
+| **Rank 08 — Theater-General / Theater-Admiral** | Three stacked geometric chevrons |
+| **Rank 09 — High General / High Admiral** | Four stacked geometric chevrons |
+| **Rank 10 — Grand Marshal of the State** | Closed four-sided command frame with one central vertical bar |
+
+Rank shapes are identical across all branches and are never placed on the front of the SDD Diamond Parallax Badge.
+
+---
+
 ## THE 2120 SOLDIER
 
 * Command in 2120 requires **advanced neural-processing cybernetics** and mastery of **multi-domain warfare**.

@@ -170,7 +170,7 @@ He leaned back slightly.
 
 "The energy has already spread across the world, so distance is no longer a guarantee of safety. Wherever we live, humanity will have to learn to adapt."
 
-Kael already knew most of this from Iris, but he kept a faintly surprised expression on his face, letting Ishida believe it was news to him.
+Kael already knew most of this from **Iris** and **The** **Ancient Tree**, but he kept a faintly surprised expression on his face, letting Ishida believe it was news to him.
 
 One of the Captain-Primes leaned forward and pointed toward Cherry.
 
