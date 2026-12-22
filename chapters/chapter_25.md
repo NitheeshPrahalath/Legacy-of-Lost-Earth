@@ -180,7 +180,7 @@ His usual composure hadn't changed, but even he seemed a little less reserved th
 
 "It is good to see you safe, Kael."
 
-"Likewise"
+"Likewise."
 
 For a few moments, the room was filled with the warmth of a reunion that none of them had been certain they would ever have.
 
@@ -224,7 +224,7 @@ Their backgrounds varied. Some appeared to be seated in offices, while others oc
 
 Hayashi straightened slightly.
 
-"Brigadier-Matrix Haru Hayashi, commanding officer of Joint Base 24—Kyoto Black Citadel. The scheduled briefing concerning civilian Kael Ardyn and the accompanying mutated feline, Cherry, is ready to commence"
+"Brigadier-Matrix Haru Hayashi, commanding officer of Joint Base 24—Kyoto Black Citadel. The scheduled briefing concerning civilian Kael Ardyn and the accompanying mutated feline, Cherry, is ready to commence."
 
 Kael remained silent, his attention shifting between Hayashi and the faces on the screen.
 
@@ -287,3 +287,42 @@ He turned towards Kael.
 The room fell silent.
 
 All attention turned towards him.
+
+Kael took a slow breath. He had told pieces of this story before, but never to a room like this.
+
+"I survived alone in Osaka for about a month," he began. "I had no food left. The only thing I found was a mutated dog. I cooked it over a fire and ate it because starving would have killed me faster."
+
+...
+
+"Not long after that, I found Cherry in a food distribution hub. She was trapped beneath a collapsed shelf and some broken machinery. I cleared the rubble and got her out. She bit me for it." A faint smile touched his mouth. "She has stayed with me since."
+
+...
+
+"The first time I ate it, I was too hungry to think about anything else. But afterward I felt stronger. My wounds closed faster. I recovered faster. I tested it again, and the change stayed. That was when I understood the meat was doing more than filling my stomach."
+
+...
+
+"In Osaka, I found a group of survivors in an automated retail store. Hirota Ren was with them. He recognized me. Aoi Tanaka was the one who let me join them. His son Nakamura, Maya, and her daughter Emily were there too."
+
+...
+
+"We left the city together. The main roads were gone, so we crossed the Yodo River on the cables of a broken bridge. We fought our way to an abandoned library."
+
+He paused. The next part had to be careful.
+
+"That night, something came through the library. The others got out. I didn't. It took Cherry and me. I never got a clear look at it. It became distracted while fighting, and I escaped. When I woke, I was alone in the forest."
+
+...
+
+"In the forest, I found leaves, seeds, and roots that worked as spices. I tested them in small amounts. With those, the meat was better than any synthetic food I had ever eaten."
+
+...
+
+"I made my way toward Kyoto after that. Eventually I reached the shelter."
+
+Silence followed.
+
+Hayashi had not interrupted once. Neither had the colonels. When Kael finished, the brigadier's gaze shifted slowly from him to Cherry.
+
+"I see," Hayashi said at last. "Then we have a great deal to discuss."
+
