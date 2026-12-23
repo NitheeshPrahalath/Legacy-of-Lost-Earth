@@ -252,7 +252,7 @@ Kael kept his gaze on the table.
 
 "What should I do?" he asked silently.
 
-"Do not reveal the existence or nature of the Giant Tree. If they ask about your encounter in the forest, keep your explanation limited to what is necessary. You can say that the creature that captured you became distracted while fighting another one, giving you an opportunity to escape with Cherry. Avoid inventing unnecessary details."
+"Do not reveal the existence or nature of the Giant Tree. If they ask about your encounter in the forest, keep your explanation limited to what is necessary. You can say that the creature that captured you became distracted, giving you an opportunity to escape with Cherry. Avoid inventing unnecessary details."
 
 Kael considered her words.
 
@@ -286,19 +286,16 @@ He turned towards Kael.
 
 The room fell silent.
 
-All attention turned towards him.
+Kael took a slow breath. 
 
-Kael took a slow breath. He had told pieces of this story before, but never to a room like this.
-
-"I survived alone in Osaka for about a month," he began. "I had no food left. The only thing I found was a mutated dog. I cooked it over a fire and ate it because starving would have killed me faster."
+"I survived alone in from Wakayama to Osaka for about a month," he began. "I had no food left. The only thing I found was a mutated dog. I once saw in one of my Mother's history books that people once used to eat animal meat once burned in fire. I had no other way to food, so I had to use it."
 
 ...
 
-"Not long after that, I found Cherry in a food distribution hub. She was trapped beneath a collapsed shelf and some broken machinery. I cleared the rubble and got her out. She bit me for it." A faint smile touched his mouth. "She has stayed with me since."
-
+"The first time I ate it, I was too hungry to think about anything else. But afterward I felt stronger. My wounds closed faster. I recovered faster. The change was initially barely noticable, only after several days of eating did I notice my change. That was when I understood the meat was doing more than filling my stomach."
 ...
 
-"The first time I ate it, I was too hungry to think about anything else. But afterward I felt stronger. My wounds closed faster. I recovered faster. I tested it again, and the change stayed. That was when I understood the meat was doing more than filling my stomach."
+"Not long after that, I found Cherry in a food distribution hub. She was trapped beneath a collapsed shelf and some broken machinery. I cleared the rubble and got her out. She was afraid of me unlike the other mutated animals. She bit me for it." A faint smile touched his mouth. "She has stayed with me since. I first believed her to be a normal cat."
 
 ...
 
@@ -306,11 +303,11 @@ Kael took a slow breath. He had told pieces of this story before, but never to a
 
 ...
 
-"We left the city together. The main roads were gone, so we crossed the Yodo River on the cables of a broken bridge. We fought our way to an abandoned library."
+"We left the city together. The main roads were gone, so we crossed the Yodo River on the cables of a broken bridge. We fought our way to an abandoned library. It was only during that time that I found that Cherry was way stronger and it was only with her help we are all alive."
 
 He paused. The next part had to be careful.
 
-"That night, something came through the library. The others got out. I didn't. It took Cherry and me. I never got a clear look at it. It became distracted while fighting, and I escaped. When I woke, I was alone in the forest."
+"That night, something came through the library - A giant Tree. The others got out. I didn't. It took Cherry and me. I never got a clear look at what it actually looked like. It became distracted , and I escaped. When I woke, I was alone in the forest."
 
 ...
 
@@ -322,7 +319,36 @@ He paused. The next part had to be careful.
 
 Silence followed.
 
-Hayashi had not interrupted once. Neither had the colonels. When Kael finished, the brigadier's gaze shifted slowly from him to Cherry.
+Hayashi had not interrupted once. When Kael finished, the brigadier's gaze shifted slowly from him to Cherry.
 
-"I see," Hayashi said at last. "Then we have a great deal to discuss."
+"Civilian Kael Ardyn, I once had the opportunity to work together with your parents. It is because of your Mother and Father along with several great minds that we have one of the greatest AI technology built on this planet. It fills me with heavy heart. I know it is not a great time but we need few important questions. The giant tree you speak of, how big and powerful was it? "
 
+One of the figure on the display, a sturdy male around 50 years old, his neck rank showed a three upward chevron in silver colour. He wore a standard SDD uniform.
+
+Iris spoke carefully, "Kael, this person is a Rank 8 individual. Such a rank is among the very top of the entire SDD. Be careful on what you say."
+
+Kael was visibly shaken among hearing this. To think that one of the top figures of the entire SDD was speaking with him. He was also shocked that his parents had worked with SDDs.
+
+"The giant tree was about 40 meters tall. Its trunk was about 15 meters or so. If we were to compare it to other mutated animals I saw during these 2 months...."
+
+"None."
+
+"None of them are a match for it."
+
+"Even if all the mutated beasts I encountered in the shelter were to attack it, it would win easily."
+
+The screens were silent for few seconds.
+
+Another one of the figure on the screen spoke,"Were you able to breath easily in front of it".
+
+The person speaking was a Female about 45+ yrs old, she was also a Rank 8 and she was also wearing standard SDD uniform.
+
+Kael replied,"Yes, I had no trouble breathing."
+
+The person spoke again with a bit of relief in the voice, "It seems this is not one of them."
+
+Another person spoke up, "Yes, we have concrete news from 2 different sources - humans are not able to even breath in front of them. Anyone in its range, Robot, Machine, Weapons, even nuclear power is useless in front of them."
+
+The same person spoke to Kael, "Now that the major part is cleared. Kael Ardyn, we want to know about this feline pet of yours. From what we know this feline is friendly and also a mutated. From what we know, this could be the only creature that is friendly. We want to know how you made it as a pet? Will it always obey you?"
+
+""
